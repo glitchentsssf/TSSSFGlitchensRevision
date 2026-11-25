@@ -1862,7 +1862,8 @@ const cardsList = [
     Timeline: "(None)",
     Keywords: "Wonderbolt",
     Character: "Spitfire",
-    Power: "Shipwrecked (Special): Discard 2 Ship cards from the shipping grid. Flavor: Sea, sun, and stealing! This was the life! Forget about those Wonderbolts; here she could really be herself! She flew over the length of her ship, her pride and joy. From the sails to the cannons, nothing could outmatch her. She stopped on the crow's nest. Looking out, she saw another ship headed directly toward her. “Must be that blasted Twilight. It'll be a cold day in Tartarus before I let her get ahold of me! Battle stations!” - Shiver Me Timbers",
+    Power: "Shipwrecked (Special): Discard 2 Ship cards from the shipping grid.",
+    Flavor: "Sea, sun, and stealing! This was the life! Forget about those Wonderbolts; here she could really be herself! She flew over the length of her ship, her pride and joy. From the sails to the cannons, nothing could outmatch her. She stopped on the crow's nest. Looking out, she saw another ship headed directly toward her. “Must be that blasted Twilight. It'll be a cold day in Tartarus before I let her get ahold of me! Battle stations!” - Shiver Me Timbers",
     Set: "Wonderbolt Nights",
     Art: "Arcadian Phoenix",
     Link:"https://docs.google.com/document/d/1dAIuc9s_MTRPZ6UxvV-iq6JjWHDplHhDnxig3FK39EM/edit?tab=t.1nzeojt062bk"
@@ -2598,11 +2599,102 @@ const cardsList = [
     Art: "Brenda Hickey",
     Link:"https://docs.google.com/document/d/1dAIuc9s_MTRPZ6UxvV-iq6JjWHDplHhDnxig3FK39EM/edit?tab=t.kjtd02ec2n13"
   },
+  //Cutie Mark Crusader: Discord
+  {
+    Image: "Images/Ponies/C/Cutie Mark Crusader_ Discord.jpg",
+    Type: "Pony",
+    MultiplePonies:"No / False",
+    Name: "What -type: of creature",
+    Gender: "Masc",
+    Species: "Alicorn",
+    Timeline: "(None)",
+    Keywords: "CMC, Draconequus, Elder",
+    Character: "Discord" ,
+    Power: "Snap of the Finger (Special): You may discard all active Goals and draw an equal number of Goals to replace them. This power cannot be copied.",
+    Flavor: "“I told you it felt good to do things for others,” the resplendent Celestia said with a little smirk. He loathed that smirk. Especially when she was right. AND ESPECIALLY considering the feelings it always brought back. - Delaying the Inevitable",
+    Set: "Panel of Ponies",
+    Art: "Brenda Hickey",
+    Link:"https://docs.google.com/document/d/1dAIuc9s_MTRPZ6UxvV-iq6JjWHDplHhDnxig3FK39EM/edit?tab=t.kjtd02ec2n13"
+  },
 
 
 
 
-  //#endsection
+  //#endregion
+  //#region Pony - D
+  //Dabs Seed
+  {
+    Image: "Images/Ponies/D/Dabs Seed.jpg",
+    Type: "Pony",
+    MultiplePonies:"No / False",
+    Name: "Dabs Seed" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Apple, Babs Seed, Uni ",
+    Character: "Babs Seed",
+    Power: "Victory Pose (Special): When Dabs Seed is played onto the grid, if she's used to achieve a Goal, you may draw 3 cards from the Ship and/or Pony decks, then discard 1 card from your hand. ",
+    Flavor: "Apple Bloom looked out onto the court as Babs scored the final goal of the Buckball Championship. A tear slowly trickled down her cheek. It should have been her. - Buckball Dreams ",
+    Set: "BuckBallers" ,
+    Art: "Darelith" ,
+    Link:"https://docs.google.com/document/d/1-eJgvIhURBRTOZ8Kti9zgcl7gIQivP8vxL11evQjARw/edit?tab=t.i2m6wdspr11y"
+  },
+  //Dagi and the Seahorses
+  {
+    Image: "Images/Ponies/D/Dagi and the Seahorses.jpg",
+    Type: "Pony",
+    MultiplePonies:"Yes / True",
+    Name: "Dagi and the Seahorses",
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Adagio Dazzle, Aria Blaze, Dazzlings, Singer, Siren, Sonata Dusk",
+    Character: "Adagio Dazzle, Sonata Dusk, Adagio Dazzle",
+    Power: "This card counts as 3 Ponies. Adagio Dazzle, Aria Blaze, and Sonata Dusk. Alternative Anthem (Special): You may shuffle all players' hands together and randomly deal cards to each player so that they each have the same number of cards as they had before. This power cannot be copied.",
+    Flavor: "Dagi and the Seahorses Long tails and fins for backs Guitars and sharps and flats Neat, sweet, a groovy song COME ON ARIA! PLAY ALONG! - The Odyssey",
+    Set: "Siren's Song",
+    Art: "Ashley Nichols",
+    Link:"https://docs.google.com/document/d/1-eJgvIhURBRTOZ8Kti9zgcl7gIQivP8vxL11evQjARw/edit?tab=t.f4qoq1g26zt1"
+  },
+  //Daring Doo
+  {
+    Image: "Images/Ponies/D/Daring Doo.jpg",
+    Type: "Pony",
+    MultiplePonies:"No / False",
+    Name: "Daring Doo" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "OC",
+    Character: "Daring Doo",
+    Power: "Inspiring Spirit (Search): You may search the Ship or Pony discard pile for 1 card of your choice and put it into your hand. If that card is still in your hand at the end of your turn, discard it.",
+    Flavor: "\"If you find yourself down in the dirt, you get your ass back up and be the god damn star you're supposed to be!\" - Dare to Doo Differently ",
+    Set: "Out of Work Derpy Expansion",
+    Art: "Out of Work Derpy" ,
+    Link:"https://docs.google.com/document/d/1-eJgvIhURBRTOZ8Kti9zgcl7gIQivP8vxL11evQjARw/edit?tab=t.9yf242ddfq9b"
+  },
+  //Delirious Flitter Feather
+  {
+    Image: "Images/Ponies/D/Delirious Flitter Feather.jpg",
+    Type: "Pony",
+    MultiplePonies:"No / False",
+    Name: "Delirious Flitter Feather" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "EQA, OC",
+    Character: "Flitter Feather",
+    Power: "Binge-Watcher (Search): You may search the Ship or Pony discard pile for 1 card of your choice and put it into your hand. If that card is still in your hand at the end of your turn, discard it. ",
+    Flavor: "\"Why the heck would I wanna work for a summer bod? I've got a tub of chocolate ice cream and a 30-day Netflix free trial calling my name.\" - Netflix and Chill.",
+    Set: "Equine Academy",
+    Art: "Fleet-Wing & Koonzy ",
+    Link:"https://docs.google.com/document/d/1-eJgvIhURBRTOZ8Kti9zgcl7gIQivP8vxL11evQjARw/edit?tab=t.vbo1yu610ynk"
+  },
+  
+  
+  
+  //#endregion
+
   //#endregion
   /*
   //Template
@@ -2741,8 +2833,9 @@ nameInput.addEventListener("keypress", function(event){
       let searchTerms = nameInput.value.toLowerCase();
         //We default to our current card being index 0 just to initialize it
         let currentCard = document.getElementById("card-0");
-        //Same reasoning for orSearchTerms. Just needs initialized first
+        //Same reasoning for orSearchTerms and notOperator. Just needs initialized first
         let orSearchTerms = ""
+        let notOperator = false;
         //Reset the number of shown cards to the total number of cards in the database
         shownCards = cardsList.length;
         //If the user has not input any search terms, we reveal all the cards
@@ -2772,41 +2865,59 @@ nameInput.addEventListener("keypress", function(event){
             for(let i = 0; i < cardsList.length; i++){
               //Our current card we are checking against the search terms
               let currentCard = document.getElementById("card-" + String(i));
-              //Initialize foundCriteria to false, so we assume that we are not going to find any matches
+              //Initialize foundCriteria to false, so we assume that we are not going to find any matches and also initialize notOperator to false becuase we assume they are doing a normal search
               let foundCriteria = false;
+              notOperator = false;
               for(let j = 0; j < orSearchTerms.length; j++){
-                let newSearchTerm = "";
+                let newSearchTerm = orSearchTerms[j];
+                let tempString = "";
                 //Type
                 if(orSearchTerms[j].toLowerCase().includes("type:") || orSearchTerms[j].toLowerCase().includes("t:")){
                   if(orSearchTerms[j].toLowerCase().includes("type:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("type:") + 5);
+                    if(orSearchTerms[j].toLowerCase().includes("-type:")){
+                      tempString = orSearchTerms[j].substring(0, 6);
+                      if(tempString == "-type:"){
+                         newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("-type:") + 6);
+                          notOperator = true;
+                      }
+                    }
+                    else{
+                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("type:") + 5);
+                    }
                   }
                   else if(orSearchTerms[j].toLowerCase().includes("t:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("t:") + 2);
+                    if(orSearchTerms[j].toLowerCase().includes("-t:")){
+                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("-t:") + 3);
+                      notOperator = true;
+                    }
+                    else{
+                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("t:") + 2);
+                    }
                   }
                   if(cardsList[i].Type.toLowerCase().includes(newSearchTerm)){
                     foundCriteria = true;
                   }
                 }
-                //Name
-                if(orSearchTerms[j].toLowerCase().includes("name:") || orSearchTerms[j].toLowerCase().includes("n:")){
-                  if(orSearchTerms[j].toLowerCase().includes("name:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("name:") + 5);
-                  }
-                  else if(orSearchTerms[j].toLowerCase().includes("n:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("n:") + 2);
-                  }
-                  if(cardsList[i].Name.toLowerCase().includes(newSearchTerm)){
-                    foundCriteria = true;
-                  }
-                }
                 //Gender
-                if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("gender:") || orSearchTerms[j].toLowerCase().includes("g:"))){
+                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("gender:") || orSearchTerms[j].toLowerCase().includes("g:"))){
                   if(orSearchTerms[j].toLowerCase().includes("gender:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("gender:") + 7);
+                    if(orSearchTerms[j].toLowerCase().includes("-gender:")){
+                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("-gender:") + 8);
+                      notOperator = true;
+                    }
+                    else{
+                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("gender:") + 7);
+                    }
+                    
                   }
                   else if(orSearchTerms[j].toLowerCase().includes("g:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("g:") + 2);
+                    if(orSearchTerms[j].toLowerCase().includes("-g:")){
+                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("-g:") + 3);
+                      notOperator = true;
+                    }
+                    else{
+                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("g:") + 2);
+                    }
                   }
                   if(cardsList[i].Gender.toLowerCase().includes(newSearchTerm)){
                     foundCriteria = true;
@@ -2814,7 +2925,7 @@ nameInput.addEventListener("keypress", function(event){
                 }
                 //Species
                 //Excludes Ships and Goals becuase they don't have a Species
-                if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("species:") || orSearchTerms[j].toLowerCase().includes("spe:"))){
+                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("species:") || orSearchTerms[j].toLowerCase().includes("spe:"))){
                   if(orSearchTerms[j].toLowerCase().includes("species:")){
                     newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("species:") + 8);
                   }
@@ -2827,12 +2938,12 @@ nameInput.addEventListener("keypress", function(event){
                 }
                 //Timeline
                 //Excludes Ships and Goals becuase they don't have a Timeline
-                if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("timeline:") || orSearchTerms[j].toLowerCase().includes("time:"))){
+                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("timeline:") || orSearchTerms[j].toLowerCase().includes("tl:"))){
                   if(orSearchTerms[j].toLowerCase().includes("timeline:")){
                     newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("timeline:") + 9);
                   }
-                  else if(orSearchTerms[j].toLowerCase().includes("time:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("time:") + 5);
+                  else if(orSearchTerms[j].toLowerCase().includes("tl:")){
+                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("tl:") + 3);
                   }
                   if(cardsList[i].Timeline.toLowerCase().includes(newSearchTerm)){
                     foundCriteria = true;
@@ -2840,7 +2951,7 @@ nameInput.addEventListener("keypress", function(event){
                 }
                 //Keywords
                 //Excludes Goals becuase they don't have keywords
-                if((!(cardsList[i].Type.toLowerCase() == "goal")) && (orSearchTerms[j].toLowerCase().includes("keyword:") || orSearchTerms[j].toLowerCase().includes("k:"))){
+                else if((!(cardsList[i].Type.toLowerCase() == "goal")) && (orSearchTerms[j].toLowerCase().includes("keyword:") || orSearchTerms[j].toLowerCase().includes("k:"))){
                   if(orSearchTerms[j].toLowerCase().includes("keyword:")){
                     newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("keyword:") + 8);
                   }
@@ -2853,7 +2964,7 @@ nameInput.addEventListener("keypress", function(event){
                 }
                 //Points
                 //Limits it to Goals becuase they are the only cards that have points
-                if(cardsList[i].Type.toLowerCase() == "goal" && (orSearchTerms[j].toLowerCase().includes("points:"))){
+                else if(cardsList[i].Type.toLowerCase() == "goal" && (orSearchTerms[j].toLowerCase().includes("points:"))){
                   if(orSearchTerms[j].toLowerCase().includes("points:")){
                     newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("points:") + 7);
                   }
@@ -2863,7 +2974,7 @@ nameInput.addEventListener("keypress", function(event){
                 }
                 //Multiple Ponies
                 //Excludes Ships and Goals becuase they don't have any Ponies
-                if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("multiple ponies:") || orSearchTerms[j].toLowerCase().includes("mp:"))){
+                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("multiple ponies:") || orSearchTerms[j].toLowerCase().includes("mp:"))){
                   if(orSearchTerms[j].toLowerCase().includes("multiple ponies:")){
                     newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("multiple ponies:") + 15);
                   }
@@ -2876,7 +2987,7 @@ nameInput.addEventListener("keypress", function(event){
                 }
                 //Character
                 //Excludes Ships and Goals becuase they don't have any Ponies
-                if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("character:") || orSearchTerms[j].toLowerCase().includes("char:"))){
+                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("character:") || orSearchTerms[j].toLowerCase().includes("char:"))){
                   if(orSearchTerms[j].toLowerCase().includes("character:")){
                     newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("character:") + 10);
                   }
@@ -2889,7 +3000,7 @@ nameInput.addEventListener("keypress", function(event){
                 }
                 //Power
                 //Excludes Goals becuase they don't have powers
-                if((!(cardsList[i].Type.toLowerCase() == "goal")) && (orSearchTerms[j].toLowerCase().includes("power:") || orSearchTerms[j].toLowerCase().includes("p:"))){
+                else if((!(cardsList[i].Type.toLowerCase() == "goal")) && (orSearchTerms[j].toLowerCase().includes("power:") || orSearchTerms[j].toLowerCase().includes("p:"))){
                   if(orSearchTerms[j].toLowerCase().includes("power:")){
                     newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("power:") + 6);
                   }
@@ -2902,7 +3013,7 @@ nameInput.addEventListener("keypress", function(event){
                 }
                 //Requirements
                 //Limits it to Goals becuase they are the only cards that have requirements
-                if(cardsList[i].Type.toLowerCase() == "goal" && (orSearchTerms[j].toLowerCase().includes("requirements:") || orSearchTerms[j].toLowerCase().includes("req:"))){
+                else if(cardsList[i].Type.toLowerCase() == "goal" && (orSearchTerms[j].toLowerCase().includes("requirements:") || orSearchTerms[j].toLowerCase().includes("req:"))){
                   if(orSearchTerms[j].toLowerCase().includes("requirements:")){
                     newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("requirements:") + 12);
                   }
@@ -2914,7 +3025,7 @@ nameInput.addEventListener("keypress", function(event){
                   }
                 }
                 //Flavor
-                if(orSearchTerms[j].toLowerCase().includes("flavor:") || orSearchTerms[j].toLowerCase().includes("f:")){
+                else if(orSearchTerms[j].toLowerCase().includes("flavor:") || orSearchTerms[j].toLowerCase().includes("f:")){
                   if(orSearchTerms[j].toLowerCase().includes("flavor:")){
                     newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("flavor:") + 7);
                   }
@@ -2926,7 +3037,7 @@ nameInput.addEventListener("keypress", function(event){
                   }
                 }
                 //Set
-                if(orSearchTerms[j].toLowerCase().includes("set:")){
+                else if(orSearchTerms[j].toLowerCase().includes("set:")){
                   if(orSearchTerms[j].toLowerCase().includes("set:")){
                     newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("set:") + 4);
                   }
@@ -2935,7 +3046,7 @@ nameInput.addEventListener("keypress", function(event){
                   }
                 }
                 //Art
-                if(orSearchTerms[j].toLowerCase().includes("art:")){
+                else if(orSearchTerms[j].toLowerCase().includes("art:")){
                   if(orSearchTerms[j].toLowerCase().includes("art:")){
                     newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("art:") + 4);
                   }
@@ -2943,8 +3054,28 @@ nameInput.addEventListener("keypress", function(event){
                     foundCriteria = true;
                   }
                 }
+                //Name
+                if(foundCriteria == false && notOperator == false){
+                  newSearchTerm = orSearchTerms[j]
+                  let checkNot = newSearchTerm.substring(1, -1);
+                  if(checkNot == "-"){
+                    newSearchTerm = newSearchTerm.substring(1, (newSearchTerm.length));
+                    if(!cardsList[i].Name.toLowerCase().includes(newSearchTerm)){
+                      foundCriteria = true;
+                    }
+                  }
+                  else{
+                    if(cardsList[i].Name.toLowerCase().includes(newSearchTerm)){
+                      foundCriteria = true;
+                    }
+                  }
+                }
               }
-              if(foundCriteria == false && !(currentCard.classList.contains("hidden-card"))){
+              if(foundCriteria == false && !(currentCard.classList.contains("hidden-card")) && notOperator == false){
+                currentCard.classList.toggle("hidden-card");
+                shownCards--;
+              }
+              if(foundCriteria == true && !(currentCard.classList.contains("hidden-card")) && notOperator == true){
                 currentCard.classList.toggle("hidden-card");
                 shownCards--;
               }
