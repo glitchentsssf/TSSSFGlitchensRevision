@@ -2834,8 +2834,6 @@ nameInput.addEventListener("keypress", function(event){
         //We default to our current card being index 0 just to initialize it
         let currentCard = document.getElementById("card-0");
         //Same reasoning for orSearchTerms and notOperator. Just needs initialized first
-        let orSearchTerms = ""
-        let notOperator = false;
         //Reset the number of shown cards to the total number of cards in the database
         shownCards = cardsList.length;
         //If the user has not input any search terms, we reveal all the cards
@@ -2861,221 +2859,240 @@ nameInput.addEventListener("keypress", function(event){
           for(let i = 0; i < splitSearchTerms.length; i++){
             //Splits our current search term and then checks each part of that array
             //If the user did not use the OR operator, this will just be an array of length 1
-            orSearchTerms = splitSearchTerms[i].split(" / ");
+            let orSearchTerms = splitSearchTerms[i].split(" / ");
             for(let i = 0; i < cardsList.length; i++){
               //Our current card we are checking against the search terms
               let currentCard = document.getElementById("card-" + String(i));
               //Initialize foundCriteria to false, so we assume that we are not going to find any matches and also initialize notOperator to false becuase we assume they are doing a normal search
               let foundCriteria = false;
-              notOperator = false;
               for(let j = 0; j < orSearchTerms.length; j++){
+                orSearchTerms[j] = orSearchTerms[j].toLowerCase()
                 let newSearchTerm = orSearchTerms[j];
-                let tempString = "";
+                let notOperator = false;
+                let checkNot = newSearchTerm.substring(1, -1);
+                if(checkNot == "-"){
+                  newSearchTerm = orSearchTerms[j].substring(1,orSearchTerms[j].length);
+                  notOperator = true;
+                }
                 //Type
-                if(orSearchTerms[j].toLowerCase().includes("type:") || orSearchTerms[j].toLowerCase().includes("t:")){
-                  if(orSearchTerms[j].toLowerCase().includes("type:")){
-                    if(orSearchTerms[j].toLowerCase().includes("-type:")){
-                      tempString = orSearchTerms[j].substring(0, 6);
-                      if(tempString == "-type:"){
-                         newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("-type:") + 6);
-                          notOperator = true;
-                      }
-                    }
-                    else{
-                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("type:") + 5);
-                    }
+                if((newSearchTerm.indexOf("type:") == 0 || newSearchTerm.indexOf("t:") == 0)){
+                  if(newSearchTerm.indexOf("type:") == 0){
+                    newSearchTerm = newSearchTerm.substring(5);
                   }
-                  else if(orSearchTerms[j].toLowerCase().includes("t:")){
-                    if(orSearchTerms[j].toLowerCase().includes("-t:")){
-                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("-t:") + 3);
-                      notOperator = true;
-                    }
-                    else{
-                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("t:") + 2);
-                    }
+                  else if(newSearchTerm.indexOf("t:") == 0){
+                    newSearchTerm = newSearchTerm.substring(2);
                   }
-                  if(cardsList[i].Type.toLowerCase().includes(newSearchTerm)){
+                  if(cardsList[i].Type.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].Type.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Gender
-                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("gender:") || orSearchTerms[j].toLowerCase().includes("g:"))){
-                  if(orSearchTerms[j].toLowerCase().includes("gender:")){
-                    if(orSearchTerms[j].toLowerCase().includes("-gender:")){
-                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("-gender:") + 8);
-                      notOperator = true;
-                    }
-                    else{
-                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("gender:") + 7);
-                    }
-                    
+                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (newSearchTerm.indexOf("gender:") == 0 || newSearchTerm.indexOf("g:") == 0)){
+                  if(newSearchTerm.indexOf("gender:") == 0){
+                    newSearchTerm = newSearchTerm.substring(7);
                   }
-                  else if(orSearchTerms[j].toLowerCase().includes("g:")){
-                    if(orSearchTerms[j].toLowerCase().includes("-g:")){
-                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("-g:") + 3);
-                      notOperator = true;
-                    }
-                    else{
-                      newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("g:") + 2);
-                    }
+                  else if(newSearchTerm.indexOf("g:") == 0){
+                    newSearchTerm = newSearchTerm.substring(2);
                   }
-                  if(cardsList[i].Gender.toLowerCase().includes(newSearchTerm)){
+                  if(cardsList[i].Gender.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].Gender.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Species
                 //Excludes Ships and Goals becuase they don't have a Species
-                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("species:") || orSearchTerms[j].toLowerCase().includes("spe:"))){
-                  if(orSearchTerms[j].toLowerCase().includes("species:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("species:") + 8);
+                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (newSearchTerm.indexOf("species:") == 0 || newSearchTerm.indexOf("s:") == 0)){
+                  if(newSearchTerm.indexOf("species:") == 0){
+                    newSearchTerm = newSearchTerm.substring(8);
                   }
-                  else if(orSearchTerms[j].toLowerCase().includes("spe:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("spe:") + 4);
+                  else if(newSearchTerm.indexOf("s:") == 0){
+                    newSearchTerm = newSearchTerm.substring(2);
                   }
-                  if(cardsList[i].Species.toLowerCase().includes(newSearchTerm)){
+                  if(cardsList[i].Gender.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].Gender.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Timeline
                 //Excludes Ships and Goals becuase they don't have a Timeline
-                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("timeline:") || orSearchTerms[j].toLowerCase().includes("tl:"))){
-                  if(orSearchTerms[j].toLowerCase().includes("timeline:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("timeline:") + 9);
+                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (newSearchTerm.indexOf("timeline:") == 0 || newSearchTerm.indexOf("tl:") == 0)){
+                  if(newSearchTerm.indexOf("timeline:") == 0){
+                    newSearchTerm = newSearchTerm.substring(9);
                   }
-                  else if(orSearchTerms[j].toLowerCase().includes("tl:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("tl:") + 3);
+                  else if(newSearchTerm.indexOf("tl:") == 0){
+                    newSearchTerm = newSearchTerm.substring(3);
                   }
-                  if(cardsList[i].Timeline.toLowerCase().includes(newSearchTerm)){
+                  if(cardsList[i].Timeline.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].Timeline.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Keywords
                 //Excludes Goals becuase they don't have keywords
-                else if((!(cardsList[i].Type.toLowerCase() == "goal")) && (orSearchTerms[j].toLowerCase().includes("keyword:") || orSearchTerms[j].toLowerCase().includes("k:"))){
-                  if(orSearchTerms[j].toLowerCase().includes("keyword:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("keyword:") + 8);
+                else if((!(cardsList[i].Type.toLowerCase() == "goal")) && (newSearchTerm.indexOf("keyword:") == 0 || newSearchTerm.indexOf("k:") == 0)){
+                  if(newSearchTerm.indexOf("keyword:") == 0){
+                    newSearchTerm = newSearchTerm.substring(8);
                   }
-                  else if(orSearchTerms[j].toLowerCase().includes("k:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("k:") + 2);
+                  else if(newSearchTerm.indexOf("k:") == 0){
+                    newSearchTerm = newSearchTerm.substring(2);
                   }
-                  if(cardsList[i].Keywords.toLowerCase().includes(newSearchTerm)){
+                  if(cardsList[i].Keywords.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].Keywords.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Points
                 //Limits it to Goals becuase they are the only cards that have points
-                else if(cardsList[i].Type.toLowerCase() == "goal" && (orSearchTerms[j].toLowerCase().includes("points:"))){
-                  if(orSearchTerms[j].toLowerCase().includes("points:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("points:") + 7);
+                else if(cardsList[i].Type.toLowerCase() == "goal" && (newSearchTerm.indexOf("points:") == 0 || newSearchTerm.indexOf("pt:") == 0)){
+                  if(newSearchTerm.indexOf("points:") == 0){
+                    newSearchTerm = newSearchTerm.substring(9);
                   }
-                  if(cardsList[i].Points.toLowerCase().includes(newSearchTerm)){
+                  else if(newSearchTerm.indexOf("pt:") == 0){
+                    newSearchTerm = newSearchTerm.substring(3);
+                  }
+                  if(cardsList[i].Points.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].Points.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Multiple Ponies
                 //Excludes Ships and Goals becuase they don't have any Ponies
-                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("multiple ponies:") || orSearchTerms[j].toLowerCase().includes("mp:"))){
-                  if(orSearchTerms[j].toLowerCase().includes("multiple ponies:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("multiple ponies:") + 15);
+                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (newSearchTerm.indexOf("multiple ponies:") == 0 || newSearchTerm.indexOf("mp:") == 0)){
+                  if(newSearchTerm.indexOf("multiple ponies:") == 0){
+                    newSearchTerm = newSearchTerm.substring(15);
                   }
-                  else if(orSearchTerms[j].toLowerCase().includes("mp:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("mp:") + 3);
+                  else if(newSearchTerm.indexOf("mp:") == 0){
+                    newSearchTerm = newSearchTerm.substring(3);
                   }
-                  if(cardsList[i].MultiplePonies.toLowerCase().includes(newSearchTerm)){
+                  if(cardsList[i].MultiplePonies.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].MultiplePonies.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Character
                 //Excludes Ships and Goals becuase they don't have any Ponies
-                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (orSearchTerms[j].toLowerCase().includes("character:") || orSearchTerms[j].toLowerCase().includes("char:"))){
-                  if(orSearchTerms[j].toLowerCase().includes("character:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("character:") + 10);
+                else if((cardsList[i].Type.toLowerCase() == "pony" || cardsList[i].Type.toLowerCase() == "start") && (newSearchTerm.indexOf("character:") == 0 || newSearchTerm.indexOf("ch:") == 0)){
+                  if(newSearchTerm.indexOf("character:") == 0){
+                    newSearchTerm = newSearchTerm.substring(10);
                   }
-                  else if(orSearchTerms[j].toLowerCase().includes("char:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("char:") + 5);
+                  else if(newSearchTerm.indexOf("ch:") == 0){
+                    newSearchTerm = newSearchTerm.substring(3);
                   }
-                  if(cardsList[i].Character.toLowerCase().includes(newSearchTerm)){
+                  if(cardsList[i].Character.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].Character.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Power
                 //Excludes Goals becuase they don't have powers
-                else if((!(cardsList[i].Type.toLowerCase() == "goal")) && (orSearchTerms[j].toLowerCase().includes("power:") || orSearchTerms[j].toLowerCase().includes("p:"))){
-                  if(orSearchTerms[j].toLowerCase().includes("power:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("power:") + 6);
+                else if(!(cardsList[i].Type.toLowerCase() == "goal") && (newSearchTerm.indexOf("power:") == 0 || newSearchTerm.indexOf("p:") == 0)){
+                  if(newSearchTerm.indexOf("power:") == 0){
+                    newSearchTerm = newSearchTerm.substring(6);
                   }
-                  else if(orSearchTerms[j].toLowerCase().includes("p:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("p:") + 2);
+                  else if(newSearchTerm.indexOf("p:") == 0){
+                    newSearchTerm = newSearchTerm.substring(2);
                   }
-                  if(cardsList[i].Power.toLowerCase().includes(newSearchTerm)){
+                  if(cardsList[i].Power.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].Power.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Requirements
                 //Limits it to Goals becuase they are the only cards that have requirements
-                else if(cardsList[i].Type.toLowerCase() == "goal" && (orSearchTerms[j].toLowerCase().includes("requirements:") || orSearchTerms[j].toLowerCase().includes("req:"))){
-                  if(orSearchTerms[j].toLowerCase().includes("requirements:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("requirements:") + 12);
+                else if((cardsList[i].Type.toLowerCase() == "goal") && (newSearchTerm.indexOf("requirements:") == 0 || newSearchTerm.indexOf("rq:") == 0)){
+                  if(newSearchTerm.indexOf("requirements:") == 0){
+                    newSearchTerm = newSearchTerm.substring(12);
                   }
-                  else if(orSearchTerms[j].toLowerCase().includes("req:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("req:") + 4);
+                  else if(newSearchTerm.indexOf("rq:") == 0){
+                    newSearchTerm = newSearchTerm.substring(3);
                   }
-                  if(cardsList[i].Requirements.toLowerCase().includes(newSearchTerm)){
+                  if(cardsList[i].Requirements.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].Requirements.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Flavor
-                else if(orSearchTerms[j].toLowerCase().includes("flavor:") || orSearchTerms[j].toLowerCase().includes("f:")){
-                  if(orSearchTerms[j].toLowerCase().includes("flavor:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("flavor:") + 7);
+                else if(newSearchTerm.indexOf("flavor:") == 0 || newSearchTerm.indexOf("f:") == 0){
+                  if(newSearchTerm.indexOf("flavor:") == 0){
+                    newSearchTerm = newSearchTerm.substring(7);
                   }
-                  else if(orSearchTerms[j].toLowerCase().includes("f:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("f:") + 2);
+                  else if(newSearchTerm.indexOf("f:") == 0){
+                    newSearchTerm = newSearchTerm.substring(2);
                   }
-                  if(cardsList[i].Flavor.toLowerCase().includes(newSearchTerm)){
+                  if(cardsList[i].Flavor.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].Flavor.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Set
-                else if(orSearchTerms[j].toLowerCase().includes("set:")){
-                  if(orSearchTerms[j].toLowerCase().includes("set:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("set:") + 4);
-                  }
-                  if(cardsList[i].Set.toLowerCase().includes(newSearchTerm)){
+                else if(newSearchTerm.indexOf("set:") == 0){
+                  newSearchTerm = newSearchTerm.substring(4);
+                  if(cardsList[i].Set.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].Set.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Art
-                else if(orSearchTerms[j].toLowerCase().includes("art:")){
-                  if(orSearchTerms[j].toLowerCase().includes("art:")){
-                    newSearchTerm = orSearchTerms[j].substring(orSearchTerms[j].indexOf("art:") + 4);
-                  }
-                  if(cardsList[i].Art.toLowerCase().includes(newSearchTerm)){
+                else if(newSearchTerm.indexOf("art:") == 0){
+                  newSearchTerm = newSearchTerm.substring(4);
+                  if(cardsList[i].Set.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
+                  else if(!cardsList[i].Art.toLowerCase().includes(newSearchTerm) && notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
                 }
                 //Name
-                if(foundCriteria == false && notOperator == false){
-                  newSearchTerm = orSearchTerms[j]
-                  let checkNot = newSearchTerm.substring(1, -1);
-                  if(checkNot == "-"){
-                    newSearchTerm = newSearchTerm.substring(1, (newSearchTerm.length));
-                    if(!cardsList[i].Name.toLowerCase().includes(newSearchTerm)){
-                      foundCriteria = true;
+                else if(foundCriteria == false){
+                  if(notOperator == false && cardsList[i].Name.toLowerCase().includes(newSearchTerm)){
+                    foundCriteria = true;
                     }
-                  }
-                  else{
-                    if(cardsList[i].Name.toLowerCase().includes(newSearchTerm)){
-                      foundCriteria = true;
+                  else if(notOperator ==  true && !cardsList[i].Name.toLowerCase().includes(newSearchTerm)){
+                    foundCriteria = true;
                     }
-                  }
                 }
+                    
+                    
               }
-              if(foundCriteria == false && !(currentCard.classList.contains("hidden-card")) && notOperator == false){
-                currentCard.classList.toggle("hidden-card");
-                shownCards--;
-              }
-              if(foundCriteria == true && !(currentCard.classList.contains("hidden-card")) && notOperator == true){
+              if(foundCriteria == false && !(currentCard.classList.contains("hidden-card"))){
                 currentCard.classList.toggle("hidden-card");
                 shownCards--;
               }
