@@ -6,7 +6,7 @@ let cardCount = document.getElementById("card-count");
 let shownCards = cardsList.length;
 cardCount.textContent = shownCards;
 
-//We get the total number of cards in the database and display it to the user
+//For me during the development. Current number of imported cards divided by the total goal and then display it as a percentage
 let numerator = document.getElementById("card-percent-numerator");
 numerator.textContent = cardsList.length;
 let denominator = document.getElementById("card-percent-denominator");

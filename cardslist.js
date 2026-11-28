@@ -3732,8 +3732,210 @@ export const cardsList = [
     Art: "unknown" ,
     Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.mj1gea4pu74s"
   },
-
-
+  //Gilda
+  {
+    Image: "Images/Ponies/G/Gilda.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Gilda" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Griffon, Villain",
+    Character: "Gilda" ,
+    Power: "Bye Losers! (New Goal): You may discard 1 active Goal and draw 1 new Goal to replace it. ",
+    Flavor: "For the third time today, Gilda did not look at the fading picture of Rainbow Dash, and she certainly did not cry. - Fading Memories",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.t78640ft88wo"
+  },
+  //Gleaming Shield
+  {
+    Image: "Images/Ponies/G/Gleaming Shield.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Gleaming Shield" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "Dimension 63",
+    Keywords: "Shining Armor",
+    Character: "Shining Armor",
+    Power: "Technically a Princess (Swap): You may swap 2 Pony cards on the shipping grid. ",
+    Flavor: "Shining Armor entered his quarters to see what appeared to be a female version of himself on the bed. “Well, Chrysalis, this is certainly new...” - The 63rd Dimension ",
+    Set: "The 63rd Dimension" ,
+    Art: "Evilfrenzy" ,
+    Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.o22idb27ilt3"
+  },
+  //Gleamy Dreams
+  {
+    Image: "Images/Ponies/G/Gleamy Dreams.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Gleamy Dreams" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "OC",
+    Character: "Gleamy Dreams",
+    Power: "Mine! (Special): Pony cards shipped with Gleamy Dreams, other than the Start card, cannot have additional Ships cards attached to them and cannot be moved or removed from the shipping grid by powers. ",
+    Flavor: "As he felt her hot breath on the side of his face, he knew that there was no imaginable way for him to leave. She had led him right into her trap. The predator caught her prey. - A Fishy Situation ",
+    Set: "Card by EquusStorm ",
+    Art: "GleamyDreams" ,
+    Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.kkmgtlpgghjd"
+  },
+  //Template
+  {
+    Image: "Images/Ponies/G/Glittershell.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Glitttershell" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "Snails",
+    Character: "Snails",
+    Power: "Surprise Revelation (Special): You may swap 2 Pony cards on the shipping grid. If you do, you may have 1 of those Pony cards become the opposite gender until the end of your turn. ",
+    Flavor: "She thought that reading Daring Do would help because Rainbow Dash loved Daring Do, and anything that Rainbow Dash deemed awesome made other ponies more awesome by association. Her shaking legs were a solid indication that it didn't work too well. - All That Glitters ",
+    Set: "Card by Kryptchild" ,
+    Art: "Kryptchild" ,
+    Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.sv8iev94xq9m",
+  },
+  //Golden Gates, All-Around-Bestest Convention Mascot
+  {
+    Image: "Images/Ponies/G/Golden Gates, All-Around-Bestest Convention Mascot.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Golden Gates, All-Around-Bestest Convention Mascot ",
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Mascot, OC",
+    Character: "Golden Gates",
+    Power: "All Aboard The Hype Train! (Special): While this card is in your hand, you may discard a Pony card with the Mascot and/or OC keyword, other than Poniko, from the grid and play this card in its place. ",
+    Flavor: "“My dear sweet senpai,” Golden Gates murmured as she nuzzled up closer to Poniko. “As we both well know, there are no brakes on the hype train~desu.” - A Lovely Day with Poniko Sensei, Chapter 2 ",
+    Set: "BABScon 2015 Exclusive" ,
+    Art: "Ashley Nichols" ,
+    Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.wvl20417a3xd"
+  },
+  //Golden Tone
+  {
+    Image: "Images/Ponies/G/Golden Tone.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Golden Tone" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "OC",
+    Character: "Golden Tone",
+    Power: "Dirty Little Secret (Special): Golden Tone's gender cannot be changed. ",
+    Flavor: "Everypony has their own little secret. Some ponies exaggerate their age, some collect small porcelain figures of cats in provocative positions, and some ponies undergo a drastic gender change spell so that they can become pretty little fillies that will have stallions drooling. - The Secret Lives of Ponies Exposed ",
+    Set: "Card by EmkayMLP" ,
+    Art: "EmkayMLP" , 
+    Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.67fqt9uedkiq"
+  },
+  //Good King Sombra
+  {
+    Image: "Images/Ponies/G/Good King Sombra.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Good King Sombra" ,
+    Gender: "Masc",
+    Species: "Unicorn",
+    Timeline: "Mirror-Universe",
+    Keywords: "King, Umbrum",
+    Character: "Sombra" ,
+    Power: "Always (Search): You may search the Ship or Pony discard pile for 1 card of your choice and put it into your hand. If that card is still in your hand at the end of your turn, discard it. ",
+    Flavor: "\"I've never had much use for this place... I've never wanted anything...until you. I wanted to bring you here to help me write my wish.\" - Reflections Part 3: I'll Be Your Mirror ",
+    Set: "Panel of Ponies" ,
+    Art: "Andy Price" ,
+    Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.relqgpxh29lo"
+  },
+  //Google Chrome Pony
+  {
+    Image: "Images/Ponies/G/Google Chrome Pony.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Google Chrome Pony", 
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Browser, OC",
+    Character: "Google Chrome Pony",
+    Power: "Browse the Deck (Special): You may draw 3 cards from the Ship and/or Pony decks, then discard 2 cards from your hand. ",
+    Flavor: "“No.... NO!” cried Internet Explorer, her hooves pounding helplessly on the cold September ground. But it was too late, for a new browser was created, one who would topple her from her long-held throne. - The Rise of the Google Empire ",
+    Set: "Browser Expansion" ,
+    Art: "10art1" ,
+    Link: ""
+  },
+  //Gote
+  {
+    Image: "Images/Ponies/G/Gote.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Gote" ,
+    Gender: "Masc",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "Draft Horses, Goat, OC",
+    Character: "Gote" ,
+    Power: "Sunjackers Updated (New Goal): You may discard 1 active Goal and draw 1 new Goal to replace it. ",
+    Flavor: "“While you were having Christmas dinner, I studied the blade.” - Captain Hoers A Christmas Carol But It's Our Pony OCs ",
+    Set: "youtube.com/@DraftHorses" ,
+    Art: "CaptainHoers" ,
+    Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.5tatoeq4zui0"
+  },
+  //Granny Smith
+  {
+    Image: "Images/Ponies/G/Granny Smith.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Granny Smith" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Apple, Elder",
+    Character: "Granny Smith",
+    Power: "When I Was Your Age (Search): You may search the Ship or Pony discard pile for 1 card of your choice and put it into your hand. If that card is still in your hand at the end of your turn, discard it. ",
+    Flavor: "Very few ponies saw past the wrinkles and doddering remarks of Granny Smith. But for those that did... they would find a heart full of powerful wit and a burning passion. A passion... for LIFE! And maybe... love? - A Wrinkle In Time ",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.yikn77ebvdb2"
+  },
+  //Greedy Batty Ignic Rhythm
+  {
+    Image: "Images/Ponies/G/Greedy Batty Ignic Rhythm.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Greedy Batty Ignic Rhythm", 
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Batpony, OC",
+    Character: "Ignic Rhythm",
+    Power: "Doesn't Share Well With Others (Replace): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place. ",
+    Flavor: "What's mine is mine, and what's yours is also mine! - Too Much is Never Enough ",
+    Set: "Card by Koonzy" ,
+    Art: "Koonzy" ,
+    Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.ryx3zp95uleb"
+  },
+  //Gunslinging Duo Scoutshine & Demo Reel
+  {
+    Image: "Images/Ponies/G/Gunslinging Duo Scoutshine & Demo Reel.jpg",
+    Type: "Pony",
+    MultiplePonies: "Yes / True",
+    Name: "Gunslinging Duo Scoutshine & Demo Reel",
+    Gender: "Masc, Femme",
+    Species: "Earth Pony, Pegasus",
+    Timeline: "Dystopian Future",
+    Keywords: "OC, Villain, Wastelander",
+    Character: "Scoutshine, Demo Reel",
+    Power: "This card counts as 2 Ponies. One [Femme] [Unicorn] and one [Masc] [Earth Pony]. Dynamic Duo (Special): You may place 1 active Goal on the bottom of the Goal deck and draw 1 new Goal to replace it.",
+    Flavor: "“The two were inseparable since that fateful day the balefire bombs fell. One with twin pistols, the other, a long rifle. Together they would own the wasteland.” - Fallout: Equestria, The Green Hay Chronicles" ,
+    Set: "Card by RinMitzuki" ,
+    Art: "RinMitzuki" ,
+    Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.axe4nreiraa2"
+  },
 
 
   //#endregion
