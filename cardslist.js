@@ -4438,10 +4438,386 @@ export const cardsList = [
   },
   //#endregion
   //#region Pony - J
+  //Jam Vendor Eventide Blossom
+  {
+    Image: "Images/Ponies/J/Jam Vendor Eventide Blossom.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Jam Vendor Eventide Blossom" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Batpony, OC",
+    Character: "Eventide Blossom",
+    Power: "Copycat (Special): Jam Vendor Eventide Blossom is allowed to be swapped with the Start card while using Swap powers, even if the Start card could otherwise not be moved. ",
+    Flavor: "“Totally better than Echo.” - Rise Above" ,
+    Set: "Nocturnal Adventures" ,
+    Art: "Koonzy",
+    Link: "https://docs.google.com/document/d/1n5ZQsGhBEwThwx8C1KlCmLRxUDDewAE5JtLJNVNMOkc/edit?tab=t.93pujd2ei4vm"
+  },
+  //Jim the Dog
+  {
+    Image: "Images/Ponies/J/Jim The Dog.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Jim the Dog" ,
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Diamond Dog",
+    Character: "Jim the Dog",
+    Power: "Loyal Service (Draw): You may draw 1 card from the Ship or Pony deck. ",
+    Flavor: "He served his queen with undying devotion. They had never had one like her before... and will never have one again. She was more beautiful than the greatest diamond, more precious than an entire horde of gems. And yet...he knew in the depths of his aching soul that Queen Trixianna would never be his. - A Dog’s Life, A Dog’s Love ",
+    Set: "Panel of Ponies ",
+    Art: "Pony-Berserker" ,
+    Link: "https://docs.google.com/document/d/1n5ZQsGhBEwThwx8C1KlCmLRxUDDewAE5JtLJNVNMOkc/edit?tab=t.e33qier9hrgw"
+  },
+  //Jubilant
+  {
+    Image: "Images/Ponies/J/Jubilant.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Jubilant" ,
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "Dimension 63",
+    Keywords: "Cheerilee",
+    Character: "Cheerilee",
+    Power: "This Is Too Weird Even For Me (Special): You may discard this card from your hand to draw 2 cards from the Ship and/or Pony decks." ,
+    Flavor: "TWILIGHT! WHAT HAVE YOU DONE TO ME NOW!?!? I SWEAR I WILL GET YOU BACK FOR THIS!!!!! - Unknown ",
+    Set: "The 63rd Dimension" ,
+    Art: "Itorun-The-Platypus" ,
+    Link: ""
+  },
+  //Jumpin’ Jack Flash Sentry
+  {
+    Image: "Images/Ponies/J/Jumpin' Jack Flash Sentry.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Jumpin’ Jack Flash Sentry ",
+    Gender: "Masc",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Jerk",
+    Character: "Flash Sentry",
+    Power: "19th Nervous Breakup (Special): As long as Jumpin’ Jack Flash Sentry is on the grid, at the end of each player’s turn, that player may move Jumpin’ Jack Flash Sentry and a Ship card attached to him to another position on the grid. ",
+    Flavor: "“Are you okay?” she asked the handsome stallion with the guitar. “I heard about the breakup and...” she started. “Oh, it’s alright now, babe.” He put a hoof around her hips and pulled her close. “In fact, it’s a gas.” - Braggart’s Banquet ",
+    Set: "Gracious Givers Set 2 ",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1n5ZQsGhBEwThwx8C1KlCmLRxUDDewAE5JtLJNVNMOkc/edit?tab=t.ogoz7quo9iz"
+  },
+  //#endregion
+  //#region Pony - K
+  //Kefentse
+  {
+    Image: "Images/Ponies/K/Kefentse.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Kefentse", 
+    Gender: "Femme",
+    Species: "Alicorn",
+    Timeline: "(None)",
+    Keywords:  "OC",
+    Character: "Kefentse" ,
+    Power: "Overpowered Self-Insert (Copy): You may copy the power of any Pony card currently on the shipping grid. ",
+    Flavor: "Kefentse gazed down into her dark, crimson wine, sighing dejectedly in the shadows of the unsavory bar. The daughter of a friendly pony-raised dragon and a zebra sage... but she had been utterly shamed. No. She had been framed! There was no blood on her claws! - Blood and Darkness, Chapter 4 ",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1PcBfuKkZ6kMe1bhOu3QQ70LGjweRfZ0qe1tc8NFrJ6Y/edit?tab=t.faauswv15g"
+  },
+  //Kefentse, Original Character
+  {
+    Image: "Images/Ponies/K/Kefentse, Original Character.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Kefentse, Original Character",
+    Gender: "Femme",
+    Species: "Alicorn",
+    Timeline: "(None)",
+    Keywords:  "G3, OC",
+    Character: "Kefentse",
+    Power: "Mary Sue (Copy): You may copy the power of any Pony card currently on the shipping grid.",
+    Flavor: "Kefentse gazed down into her bright, berry cordial, sighing dejectedly in the rainbow shadows of the bright and sparkly bar. The daughter of a friendly pony-raised dragon and a zebra sage... but she had been utterly shamed. No. She had been framed! There was no cake on her claws! - Cake and Darkness, Chapter 4",
+    Set: "New New Core",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1PcBfuKkZ6kMe1bhOu3QQ70LGjweRfZ0qe1tc8NFrJ6Y/edit?tab=t.irvwrw12r4m0"
+  },
+  //Kettle Master
+  {
+    Image: "Images/Ponies/K/Kettle Master.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Kettle Master" ,
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords:  "Draft Horses, OC",
+    Character: "Kettle Master",
+    Power: "Extremely British Move (Replace): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place. ",
+    Flavor:"“I don’t even remember what happened this morning.”  - BobTheDalek Artists Draw Random Ships from Twilight Sparkle’s Secret Shipfic Folder ",
+    Set: "youtube.com/@DraftHorses" ,
+    Art: "BobTheDalek" ,
+    Link: "https://docs.google.com/document/d/1PcBfuKkZ6kMe1bhOu3QQ70LGjweRfZ0qe1tc8NFrJ6Y/edit?tab=t.ptabizawx5od"
+  },
+  //King Aspen
+  {
+    Image: "Images/Ponies/K/King Aspen.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "King Aspen" ,
+    Gender: "Masc",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords:  "Deer, King",
+    Character: "Aspen",
+    Power: "The Forest Heart (Search): You may search the Ship or Pony discard pile for 1 card of your choice and put it into your hand. If that card is still in your hand at the end of your turn, discard it. ",
+    Flavor: "“I’ll do anything for my people,” Aspen growled at the alabaster Alicorn. “Just as you would. Now... what must I do to end this madness?” Celestia only smiled. - Deerly Beloved" ,
+    Set: "Panel of Ponies" ,
+    Art: "Andy Price" ,
+    Link: "https://docs.google.com/document/d/1PcBfuKkZ6kMe1bhOu3QQ70LGjweRfZ0qe1tc8NFrJ6Y/edit?tab=t.au61rx2c0y4z"
+  },
+  //King Thorax
+  {
+    Image: "Images/Ponies/K/King Thorax.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "King Thorax" ,
+    Gender: "Masc",
+    Species: "Changeling",
+    Timeline: "(None)",
+    Keywords:  "King",
+    Character: "Thorax",
+    Power: "Long Live the King (Shapeshift): King Thorax gains the name, symbols, and keywords of any Non-Pony of your choice until the end of your turn. This power also activates when King Thorax is moved to a new place on the grid. This power cannot be copied. ",
+    Flavor: "“I hate to be the one to tell you this, Your Majesty...” The changeling advisor who had once been Chrysalis’ gulped. “But while the title of 'King' may be slightly more fitting to you in particular, you’re still expected to take on the maternal duties...” - El Goonish Hive ",
+    Set: "Card by Str8aura" ,
+    Art: "Str8aura" ,
+    Link: "https://docs.google.com/document/d/1PcBfuKkZ6kMe1bhOu3QQ70LGjweRfZ0qe1tc8NFrJ6Y/edit?tab=t.sqibb1byw2n"
+  },
+  //King Vespid
+  {
+    Image: "Images/Ponies/K/King Vespid.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",   
+    Name: "King Vespid" ,
+    Gender: "Masc",
+    Species: "Changeling",
+    Timeline: "(None)",
+    Keywords:  "OC",
+    Character: "Vespid" ,
+    Power: "This Form is Nice (Special): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place. If you do, King Vespid gains the name, symbols, and keywords of the card he replaced until the end of your turn. ",
+    Flavor: "Only a smirk revealed Vespid’s true nature. - Torn ",
+    Set: "No Hold Barred: Card by Vigilant Watch" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1PcBfuKkZ6kMe1bhOu3QQ70LGjweRfZ0qe1tc8NFrJ6Y/edit?tab=t.f2nfp8mt5mdp"
+  },
+  //Kirinu Leaves
+  {
+    Image: "Images/Ponies/K/Kirinu Leaves.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Kirinu Leaves" ,
+    Gender: "Masc",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords:  "Celebrity, Kirin, OC" ,
+    Character: "Kirinu Leaves",
+    Power: "Wyld Stallyn (Special): Until the end of your turn, you may play [Alicorns] or Pony cards with the Princess keyword from the Pony discard pile onto the grid using Ship cards in your hand. ",
+    Flavor: "“You’re breathtaking!” - A Long Night in Night City ",
+    Set: "Operation S.H.I.P.F.I.C. Bronycon ‘19 ",
+    Art: "Bumblebun" ,
+    Link: "https://docs.google.com/document/d/1PcBfuKkZ6kMe1bhOu3QQ70LGjweRfZ0qe1tc8NFrJ6Y/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Pony - L
+  //Lab Assistant Jaygor
+  {
+    Image: "Images/Ponies/L/Lab Assistant Jaygor.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Lab Assistant Jaygor" ,
+    Gender: "Masc",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Batpony, OC",
+    Character: "Jaygor" ,
+    Power: "Catastrophic Results (Special): You may discard 1 Ship card from the shipping grid.",
+    Flavor: "“EEEEEEEEEEEEEEEE!” - Ancient Batpony War Chant",
+    Set: "Nocturnal Adventures",
+    Art: "Koonzy",
+    Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.swa1cylaf0j0"
+  },
+  //Lady Snow
+  {
+    Image: "Images/Ponies/L/Lady Snow.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Lady Snow" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "Kirin, OC",
+    Character: "Lady Snow",
+    Power: "Vessel of the Water Dragon (Replace): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place.",
+    Flavor: "The Shrine Priestess stared at the strange and foreign confectionery that Pinkie Pie brought. Its strange fluffiness, as well as the sweet smell it gave off, tickled her senses. Her mouth was watering from anticipation. - Tales of the Priestess",
+    Set: "Equestria Expanded Neighpon",
+    Art: "MingRaine",
+    Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.kcswgai7pzu7"
+  },
+  //Ladykiller Gyro Tech
+  {
+    Image: "Images/Ponies/L/Ladykiller Gyro Tech.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Ladykiller Gyro Tech" ,
+    Gender: "Masc",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "OC",
+    Character: "Gyro Tech",
+    Power: "Flavor of the Week (Special): During each player’s turn, that player may discard a Pony card that is shipped with Ladykiller Gyro Tech and play a Pony card from their hand in its place. That card’s power does not activate." ,
+    Flavor: "Gyro gazed about the bar with a charming smile. So many beautiful mares and he could only take one home. His vibrant eyes settled on a lilac batpony in the corner. Yes, she would do.  - One Thousand One-Night Stands ",
+    Set: "No Holds Barred: Card by TecknoJock" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.atnwzkxounj9"
+  },
+  //Láska
+  {
+    Image: "Images/Ponies/L/Láska.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Láska" ,
+    Gender: "Femme",
+    Species: "Changeling",
+    Timeline: "(None)",
+    Keywords: "OC",
+    Character: "Láska" ,
+    Power: "Get On With It Already (Shapeshift): Láska gains the name, symbols, and keywords of any [Pegasus] of your choice until the end of your turn. This power also activates when Láska is moved to a new place on the grid. This power cannot be copied." ,
+    Flavor: "“I’ve got plenty of holes, just freakin’ pick one already.” - The Hive Mind ",
+    Set: "TwitterPonies" ,
+    Art: "glorifiedmop" ,
+    Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.rl5l8ppqlwcp"
+  },
+  //Lead Pony Lightning Dust
+  {
+    Image: "Images/Ponies/L/Lead Pony Lightning Dust.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Lead Pony Lightning Dust" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Wonderbolt",
+    Character: "Lightning Dust",
+    Power: "Showstopper (Special): You may randomly take 1 card from the player to your left’s hand and put it into your own hand. This power cannot be copied. ",
+    Flavor: "It had taken her moons, but she was finally here on the biggest stage in Equestria! Her lines? Second nature. Her acting? First rate. Her fellow performers? Zero talent. She was about to shine brighter than anypony ever shone. Curtains up, spotlight on, showtime! - All the World’s a Stage ",
+    Set: "Wonderbolt Nights" ,
+    Art: "Arcadian Phoenix" ,
+    Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.2pfj13xwy5fq"
+  },
+  //Level 1 Fluttershy
+  {
+    Image: "Images/Ponies/L/Level 1 Fluttershy.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Level 1 Fluttershy" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Mane 6, RPG",
+    Character: "Fluttershy" ,
+    Power: "Time to Run! (Swap): You may swap 2 Pony cards on the shipping grid. ",
+    Flavor: "Fluttershy stared down at her character sheet, then up at Twilight. “Level one?” she asked timidly. “Of course,” Twilight replied. “New characters start at level one.” Fluttershy peeked around. “But... isn’t everyone else... level nine?” - The Bloody Spires of X’natka’rak" ,
+    Set: "Dungeon Delvers" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.91z7ta9k4y2k"
+  },
+  //Lieutenant Biohazard Skies
+  {
+    Image: "Images/Ponies/L/Lieutenant Biohazard Skies.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",  
+    Name: "Lieutenant Biohazard Skies" ,
+    Gender: "Masc",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Batpony, OC, Royal Guard",
+    Character: "Biohazard Skies",
+    Power: "Ready the Troops (Draw): You may draw 1 card from the Ship or Pony deck. ",
+    Flavor: "“Trying to fight love is always a losing battle.” - Bound to Lose ",
+    Set: "Nocturnal Adventures ",
+    Art: "Koonzy" ,
+    Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.f0xpz0mwz0gm"
+  },
+  //Little Helper Ginger Snap
+  {
+    Image: "Images/Ponies/L/Little Helper Ginger Snap.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Little Helper Ginger Snap" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "OC",
+    Character: "Ginger Snap",
+    Power: "Hearth’s Warming Bonus (Special): If Little Helper Ginger Snap is used to achieve a Goal, you may remove her from the grid and put her with your achieved Goals. She counts as a Goal that is worth 1 Point. ",
+    Flavor: "“Feel free to take a cookie too!” she motioned towards the plate on her desk. They never take the cookies. When the room was empty, she buried her face in her paperwork with a groan. Maybe tomorrow would be better? She felt she already knew the answer. - The Way the Cookie Crumbles ",
+    Set: "Made Our Mark" ,
+    Art: "Arcadian Phoenix" ,
+    Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.jftlgqv8yc5t"
+  },
+  //Littlepip
+  {
+    Image: "Images/Ponies/L/Littlepip.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Littlepip" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "Dystopian Future",
+    Keywords: "OC, Stabledweller, Wastelander" ,
+    Character: "Dystopian Future",
+    Power: "Lightbringer (New Goal): You may discard 1 active Goal and draw 1 new Goal to replace it. ",
+    Flavor: "The mirror had shown me my virtue, but I had not seen it, distracted by the image of what I would become. All the lives I had saved couldn’t wash the blood off my hooves or stop the nightmares borne from all the horrors I had witnessed. When the Overmare had invited me back into Stable Two, I walked away. I knew the truth. That day I truly tasted the virtue of Sacrifice... - Fallout: Equestria, Ch. 45 ",
+    Set: "Card by DJ Jack" ,
+    Art: "Vector-Brony" ,
+    Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.3qp2vgn99194"
+  },
+  //Littlepip, Wasteland Survivor
+  {
+    Image: "Images/Ponies/L/Littlepip, Wasteland Survivor.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Littlepip, Wasteland Survivor" ,
+    Gender: "Masc",
+    Species: "Unicorn",
+    Timeline: "Dystopian Future",
+    Keywords: "OC, Wastelander",
+    Character: "Littlepip",
+    Power: "Wasteland Heroine (Special): Draw 1 new Temporary Goal. (Temporary Goals do not prevent regular Goals from being drawn at start of turn and are not replaced after being achieved.) At the end of this turn, if that Goal is still active, discard it. ",
+    Flavor: "“Gooooood evening wastelanders! It’s DJ Pon-3 bringin’ you the truth, no matter how bad it hurts...” - Fallout: Equestria, Behind the Radio ",
+    Set: "Card by Hobbes_maxwell" ,
+    Art: "Boiler3" ,
+    Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.v5v0hp7th51n"
+  },
+  //Logic Gate
+  {
+    Image: "Images/Ponies/L/Logic Gate.jpg",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Logic Gate" ,
+    Gender: "Masc",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "OC",
+    Character: "Logic Gate",
+    Power: "Continuity (Special): If Logic Gate is discarded, put him into the hand of the player who caused him to be discarded. ",
+    Flavor: "“CL-1224,” the stallion said impassively. “The Adjutants have determined you to be a self-contained paradox loop not at risk of causing timeline disruption. That doesn’t mean you have free rein to go gallivanting about history as you please.” - No Time Like the Present ",
+    Set: "No Holds Barred: Card by Makuru" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.dg7b09qyn6j2"
+  },
 
 
-
-  
   //#endregion
 
 
@@ -4459,22 +4835,6 @@ export const cardsList = [
   
   /*
 
-  {
-    Image: "Images/Ponies/Kefentse.png",
-    Type: "Pony",
-    MultiplePonies: "No / False",
-    Name: "Kefentse",
-    Gender: "Femme",
-    Species: "Alicorn",
-    Timeline: "(None)",
-    Keywords: "OC",
-    MultiplePonies: "No",
-    Character: "Kefentse",
-    Power: "Overpowered Self-Insert (Copy): You may copy the power of any Pony card currently on the shipping grid.",
-    Flavor: "Kefentse gazed down into her dark, crimson wine, sighing dejectedly in the shadows of the unsavory bar. The daughter of a friendly pony-raised dragon and a zebra sage... but she had been utterly shamed. No. She had been framed! There was no blood on her claws! - Blood and Darkness, Chapter 4",
-    Set: "Core Deck",
-    Art: "Pixel Prism"
-  },
   {
     Image: "Images/Ponies/Vinyl Scratch.png",
     Type: "Pony",
