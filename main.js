@@ -73,12 +73,12 @@ nameInput.addEventListener("keypress", function(event){
                 }
               }
           //We split the search into seperate terms so we search each one individually. The OR operator is " / " and the AND operator is " | ". We split by the AND operator first, then the OR operator
-          let splitSearchTerms = searchTerms.split(" | ");
+          let splitSearchTerms = searchTerms.split(" && ");
           //Loop through the search terms and check if the current card matches any of the criteria. If it does not, we hide it
           for(let i = 0; i < splitSearchTerms.length; i++){
             //Splits our current search term and then checks each part of that array
             //If the user did not use the OR operator, this will just be an array of length 1
-            let orSearchTerms = splitSearchTerms[i].split(" / ");
+            let orSearchTerms = splitSearchTerms[i].split(" || ");
             for(let i = 0; i < cardsList.length; i++){
               //Our current card we are checking against the search terms
               let currentCard = document.getElementById("card-" + String(i));
@@ -223,10 +223,12 @@ nameInput.addEventListener("keypress", function(event){
                   if(!(cardsList[i].Keywords == "(None)")){
                     splitNumKeywords = cardsList[i].Keywords.split(",");
                   }
-                  if(!cardsList[i].Keywords.toLowerCase().includes("oc") && !cardsList[i].Keywords.toLowerCase().includes("mane 6") && splitNumKeywords.length < 2 && notOperator == false){
-                    foundCriteria = true;
+                  if((!cardsList[i].Keywords.toLowerCase().includes("oc") && !cardsList[i].Keywords.toLowerCase().includes("mane 6") && splitNumKeywords.length < 2) && notOperator == false){
+                    if(notOperator == false){
+                      foundCriteria = true;
+                    }
                   }
-                  else if(notOperator == true){
+                  else if(!(!cardsList[i].Keywords.toLowerCase().includes("oc") && !cardsList[i].Keywords.toLowerCase().includes("mane 6") && splitNumKeywords.length < 2) && notOperator == true){
                     foundCriteria = true;
                   }
                   newSearchTerm = orSearchTerms[j];
@@ -332,6 +334,18 @@ nameInput.addEventListener("keypress", function(event){
                   }
                   newSearchTerm = orSearchTerms[j];
                 }
+                //Is an Offical Expansion
+                //Displays cards made by Horrible People Games
+                else if((newSearchTerm.indexOf("is:official") == 0)){
+                  if(cardsList[i].Set.toLowerCase().includes("core deck") || cardsList[i].Set.toLowerCase().includes("extra credit") || cardsList[i].Set.toLowerCase().includes("ponyville university") || cardsList[i].Set.toLowerCase().includes("no holds barred") || cardsList[i].Set.toLowerCase().includes("2014 con exclusives") || cardsList[i].Set.toLowerCase().includes("2015 con exclusives") || cardsList[i].Set.toLowerCase().includes("2015 workshop cards") || cardsList[i].Set.toLowerCase().includes("adventure pack") || cardsList[i].Set.toLowerCase().includes("dungeon delvers") || cardsList[i].Set.toLowerCase().includes("fluffle puff pack") || cardsList[i].Set.toLowerCase().includes("gracious givers set 1") || cardsList[i].Set.toLowerCase().includes("fluffle puff pack") || cardsList[i].Set.toLowerCase().includes("gracious givers set 2") || cardsList[i].Set.toLowerCase().includes("gracious givers set 2") || cardsList[i].Set.toLowerCase().includes("hearth's warming") || cardsList[i].Set.toLowerCase().includes("new new core") || cardsList[i].Set.toLowerCase().includes("the mean six") || cardsList[i].Set.toLowerCase().includes("weeaboo paradaisu") || cardsList[i].Set.toLowerCase().includes("so long and thanks") || cardsList[i].Set.toLowerCase().includes("the box expansion")){
+                    if(notOperator == false)
+                    foundCriteria = true;
+                  }
+                  else if(notOperator == true){
+                    foundCriteria = true;
+                  }
+                  newSearchTerm = orSearchTerms[j];
+                }
                 //Set
                 else if(newSearchTerm.indexOf("set:") == 0){
                   newSearchTerm = newSearchTerm.substring(4);
@@ -346,7 +360,7 @@ nameInput.addEventListener("keypress", function(event){
                 //Art
                 else if(newSearchTerm.indexOf("art:") == 0){
                   newSearchTerm = newSearchTerm.substring(4);
-                  if(cardsList[i].Set.toLowerCase().includes(newSearchTerm) && notOperator == false){
+                  if(cardsList[i].Art.toLowerCase().includes(newSearchTerm) && notOperator == false){
                     foundCriteria = true;
                   }
                   else if(!cardsList[i].Art.toLowerCase().includes(newSearchTerm) && notOperator == true){
