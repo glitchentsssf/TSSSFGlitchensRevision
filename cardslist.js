@@ -3,7 +3,7 @@ export const cardsList = [
   //#region Start Cards
   //"Anonymous" 4 Chan User Echo
   {
-    Image: "Images/Start/“Anonymous” 4 Chan User Echo.jpg",
+    Image: "Images/Start/“Anonymous” 4 Chan User Echo.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "\"Anonymous\" 4Chan User Echo",
@@ -20,7 +20,7 @@ export const cardsList = [
   },
   //"Writer Germ"
   {
-    Image: "Images/Start/“Writer” Germ.jpg",
+    Image: "Images/Start/“Writer” Germ.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "\"Writer\" Germ",
@@ -37,7 +37,7 @@ export const cardsList = [
   },
   //Cutie Mark Crusaders: Fanfic Authors!
   {
-    Image: "Images/Start/Cutie Mark Crusaders_  Fanfic Authors!.jpg",
+    Image: "Images/Start/Cutie Mark Crusaders_  Fanfic Authors!.webp",
     Type: "Start",
     MultiplePonies: "Yes / True",
     Name: "Cutie Mark Crusaders: Fanfic Authors!",
@@ -55,7 +55,7 @@ export const cardsList = [
   },
   //Dizzy Frizzy, Patron Saint of Shippers
   {
-    Image: "Images/Start/Dizzy Frizzy, Patron Saint of Shippers.jpg",
+    Image: "Images/Start/Dizzy Frizzy, Patron Saint of Shippers.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Dizzy Frizzy, Patron Saint of Shippers",
@@ -72,7 +72,7 @@ export const cardsList = [
   },
   //Fanfic Author Discord
   {
-    Image: "Images/Start/Fanfic Author Discord.jpg",
+    Image: "Images/Start/Fanfic Author Discord.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Fanfic Author Discord",
@@ -89,7 +89,7 @@ export const cardsList = [
   },
   //Fanfic Author FIMFiction
   {
-    Image: "Images/Start/Fanfic Author FIMFiction.jpg",
+    Image: "Images/Start/Fanfic Author FIMFiction.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Fanfic Author FIMFiction",
@@ -106,7 +106,7 @@ export const cardsList = [
   },
   //Fanfic Author Gabby Gums
   {
-    Image: "Images/Start/Fanfic Author Gabby Gums.jpg",
+    Image: "Images/Start/Fanfic Author Gabby Gums.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Fanfic Author Gabby Gums",
@@ -123,7 +123,7 @@ export const cardsList = [
   },
   //Fanfic Author Twilight
   {
-    Image: "Images/Start/Fanfic Author Twilight.jpg",
+    Image: "Images/Start/Fanfic Author Twilight.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Fanfic Author Twilight",
@@ -140,7 +140,7 @@ export const cardsList = [
   },
   //Fanfic Detective Rarity
   {
-    Image: "Images/Start/Fanfic Detective Rarity.jpg",
+    Image: "Images/Start/Fanfic Detective Rarity.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Fanfic Detective Rarity",
@@ -157,7 +157,7 @@ export const cardsList = [
   },
   //Fanfic Editor Starlight
   {
-    Image: "Images/Start/Fanfic Editor Starlight.jpg",
+    Image: "Images/Start/Fanfic Editor Starlight.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Fanfic Editor Starlight",
@@ -174,7 +174,7 @@ export const cardsList = [
   },
   //Future Soarin, Alicorn of Spacetime
   {
-    Image: "Images/Start/Future Soarin, Alicorn of Spacetime.jpg",
+    Image: "Images/Start/Future Soarin, Alicorn of Spacetime.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Future Soarin, Alicorn of Spacetime",
@@ -191,7 +191,7 @@ export const cardsList = [
   },
   //Ghostwriter Starlight
   {
-    Image: "Images/Start/Ghostwriter Starlight.jpg",
+    Image: "Images/Start/Ghostwriter Starlight.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Ghostwriter Starlight",
@@ -208,7 +208,7 @@ export const cardsList = [
   },
   //Grand Creator Fausticorn
   {
-    Image: "Images/Start/Grand Creator Fausticorn.jpg",
+    Image: "Images/Start/Grand Creator Fausticorn.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Grand Creator Fausticorn",
@@ -225,7 +225,7 @@ export const cardsList = [
   },
   //KP
   {
-    Image: "Images/Start/KP.jpg",
+    Image: "Images/Start/KP.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "KP",
@@ -242,7 +242,7 @@ export const cardsList = [
   },
   //Lead Author Twilight
   {
-    Image: "Images/Start/Lead Author Twilight.jpg",
+    Image: "Images/Start/Lead Author Twilight.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Lead Author Twilight",
@@ -259,7 +259,7 @@ export const cardsList = [
   },
   //Mix Master Magic
   {
-    Image: "Images/Start/Mix Master Magic.jpg",
+    Image: "Images/Start/Mix Master Magic.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Mix Master Magic",
@@ -276,7 +276,7 @@ export const cardsList = [
   },
   //Shipping & Handling
   {
-    Image: "Images/Start/Shipping & Handling.jpg",
+    Image: "Images/Start/Shipping & Handling.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Shipping & Handling",
@@ -293,7 +293,7 @@ export const cardsList = [
   },
   //Show Host Graphite Sketch
   {
-    Image: "Images/Start/Show Host Graphite Sketch.jpg",
+    Image: "Images/Start/Show Host Graphite Sketch.webp",
     Type: "Start",
     MultiplePonies: "No / False",
     Name: "Show Host Graphite Sketch",
@@ -313,7 +313,7 @@ export const cardsList = [
   //#region Pony - 0-9
   //(None)
   {
-    Image: "Images/Ponies/0-9/(None).jpg",
+    Image: "Images/Ponies/0-9/(None).webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "(None) /  / A Horse With No Name / ___",
@@ -330,7 +330,7 @@ export const cardsList = [
   },
   //7hrone
   {
-    Image: "Images/Ponies/0-9/7hrone.jpg",
+    Image: "Images/Ponies/0-9/7hrone.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "7hrone",
@@ -349,7 +349,7 @@ export const cardsList = [
   //#region Pony - A
   //Abarenbou
   {
-    Image: "Images/Ponies/A/Abarenbou.jpg",
+    Image: "Images/Ponies/A/Abarenbou.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Abarenbou",
@@ -366,7 +366,7 @@ export const cardsList = [
   },
   //Abidella
   {
-    Image: "Images/Ponies/A/Abidella.jpg",
+    Image: "Images/Ponies/A/Abidella.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Abidella",
@@ -383,7 +383,7 @@ export const cardsList = [
   },
   //Aces of Aces
   {
-    Image: "Images/Ponies/A/Ace Of Aces.jpg",
+    Image: "Images/Ponies/A/Ace Of Aces.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Aces of Aces",
@@ -400,7 +400,7 @@ export const cardsList = [
   },
   //Adagio Dazzle, The Leader
   {
-    Image: "Images/Ponies/A/Adagio Dazzle, The Leader.jpg",
+    Image: "Images/Ponies/A/Adagio Dazzle, The Leader.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Adagio Dazzle, The Leader",
@@ -417,7 +417,7 @@ export const cardsList = [
   },
   //Adjutant
   {
-    Image: "Images/Ponies/A/Adjutant.jpg",
+    Image: "Images/Ponies/A/Adjutant.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Adjutant",
@@ -434,7 +434,7 @@ export const cardsList = [
   },
   //Adorable Bat Twins Melting & Ignic Rhythm
   {
-    Image: "Images/Ponies/A/Adorable Bat Twins Melting & Ignic Rhythm.jpg",
+    Image: "Images/Ponies/A/Adorable Bat Twins Melting & Ignic Rhythm.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Adorable Bat Twins Melting & Ignic Rhythm",
@@ -451,7 +451,7 @@ export const cardsList = [
   },
   //Adventure Expert Daring Do
   {
-    Image: "Images/Ponies/A/Adventure Expert Daring Do.jpg",
+    Image: "Images/Ponies/A/Adventure Expert Daring Do.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Adventure Expert Daring Do",
@@ -468,7 +468,7 @@ export const cardsList = [
   },
   //Aeterna
   {
-    Image: "Images/Ponies/A/Aeterna.jpg",
+    Image: "Images/Ponies/A/Aeterna.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Aeterna",
@@ -485,7 +485,7 @@ export const cardsList = [
   },
   //Ahcyknnt
   {
-    Image: "Images/Ponies/A/Ahcyknnt.jpg",
+    Image: "Images/Ponies/A/Ahcyknnt.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Ahcyknnt",
@@ -502,7 +502,7 @@ export const cardsList = [
   },
   //Alcoholicorn Berry Punch
   {
-    Image: "Images/Ponies/A/Alcoholicorn Berry Punch.jpg",
+    Image: "Images/Ponies/A/Alcoholicorn Berry Punch.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Alcoholicorn Berry Punch",
@@ -519,7 +519,7 @@ export const cardsList = [
   },
   //Alicorn Big Mac
   {
-    Image: "Images/Ponies/A/Alicorn Big Mac.jpg",
+    Image: "Images/Ponies/A/Alicorn Big Mac.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Alicorn Big Mac", 
@@ -536,7 +536,7 @@ export const cardsList = [
   },
   //Aloe & Lotus
   {
-    Image: "Images/Ponies/A/Aloe & Lotus.jpg",
+    Image: "Images/Ponies/A/Aloe & Lotus.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Aloe & Lotus",
@@ -553,7 +553,7 @@ export const cardsList = [
   },
   //Aloe, Spa Expert
   {
-    Image: "Images/Ponies/A/Aloe, Spa Expert.jpg",
+    Image: "Images/Ponies/A/Aloe, Spa Expert.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Aloe, Spa Expert",
@@ -570,7 +570,7 @@ export const cardsList = [
   },
   //Alton
   {
-    Image: "Images/Ponies/A/Alton.jpg",
+    Image: "Images/Ponies/A/Alton.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Alton",
@@ -587,7 +587,7 @@ export const cardsList = [
   },
   //An Entire Swarm of Breezies
   {
-    Image: "Images/Ponies/A/An Entire Swarm of Breezies.jpg",
+    Image: "Images/Ponies/A/An Entire Swarm of Breezies.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "An Entire Swarm of Breezies",
@@ -604,7 +604,7 @@ export const cardsList = [
   },
   //Angry Twilight
   {
-    Image: "Images/Ponies/A/Angry Twilight.jpg",
+    Image: "Images/Ponies/A/Angry Twilight.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Angry Twilight",
@@ -621,7 +621,7 @@ export const cardsList = [
   },
   //Animated James
   {
-    Image: "Images/Ponies/A/Animated James.jpg",
+    Image: "Images/Ponies/A/Animated James.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Animated James",
@@ -638,7 +638,7 @@ export const cardsList = [
   },
   //Anti-Confectionery Rebel Pumpkin Cake
   {
-    Image: "Images/Ponies/A/Anti-Confectionery Rebel Pumpkin Cake.jpg",
+    Image: "Images/Ponies/A/Anti-Confectionery Rebel Pumpkin Cake.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Anti-Confectionery Rebel Pumpkin Cake",
@@ -655,7 +655,7 @@ export const cardsList = [
   },
   //Antonymph Fluttershy
   {
-    Image: "Images/Ponies/A/Antonymph Fluttershy.jpg",
+    Image: "Images/Ponies/A/Antonymph Fluttershy.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Antonymph Fluttershy",
@@ -672,7 +672,7 @@ export const cardsList = [
   },
   //Apple Bottom
   {
-    Image: "Images/Ponies/A/Apple Bottom.jpg",
+    Image: "Images/Ponies/A/Apple Bottom.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Apple Bottom",
@@ -689,7 +689,7 @@ export const cardsList = [
   },
   //Apple Bottom, Never Technically Died
   {
-    Image: "Images/Ponies/A/Apple Bottom, Never Technically Died.jpg",
+    Image: "Images/Ponies/A/Apple Bottom, Never Technically Died.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Apple Bottom, Never Technically Died",
@@ -706,7 +706,7 @@ export const cardsList = [
   },
   //Apple Split
   {
-    Image: "Images/Ponies/A/Apple Split.jpg",
+    Image: "Images/Ponies/A/Apple Split.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Apple Split",
@@ -723,7 +723,7 @@ export const cardsList = [
   },
   //Apple Split & Care Package, Sadistic Reapers
   {
-    Image: "Images/Ponies/A/Apple Split & Care Package, Sadistic Reapers.jpg",
+    Image: "Images/Ponies/A/Apple Split & Care Package, Sadistic Reapers.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Apple Split & Care Package, Sadistic Reapers",
@@ -740,7 +740,7 @@ export const cardsList = [
   },
   //Applejack (The Male One)
   {
-    Image: "Images/Ponies/A/Applejack (The Male One).jpg",
+    Image: "Images/Ponies/A/Applejack (The Male One).webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Applejack (The Male One)",
@@ -757,7 +757,7 @@ export const cardsList = [
   },
   //Applejack, Wellness Chef
   {
-    Image: "Images/Ponies/A/Applejack, Wellness Chef.jpg",
+    Image: "Images/Ponies/A/Applejack, Wellness Chef.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Applejack, Wellness Chef",
@@ -774,7 +774,7 @@ export const cardsList = [
   },
   //Applejack: The Cutest, Smartest, All-Around-Best Background Pony
   {
-    Image: "Images/Ponies/A/Applejack_ The Cutest, Smartest, All-Around-Best, Background Pony.jpg",
+    Image: "Images/Ponies/A/Applejack_ The Cutest, Smartest, All-Around-Best, Background Pony.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Applejack: The Cutest, Smartest, All-Around-Best Background Pony",
@@ -791,7 +791,7 @@ export const cardsList = [
   },
   //Applejack's Parents
   {
-    Image: "Images/Ponies/A/Applejack's Parents.jpg",
+    Image: "Images/Ponies/A/Applejack's Parents.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Applejack's Parents",
@@ -808,7 +808,7 @@ export const cardsList = [
   },
   //Arcana Mage Dusk Shine
   {
-    Image: "Images/Ponies/A/Arcana Mage Dusk Shine.jpg",
+    Image: "Images/Ponies/A/Arcana Mage Dusk Shine.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Arcana Mage Dusk Shine",
@@ -825,7 +825,7 @@ export const cardsList = [
   },
   //Archeological Junior Assistant Ada
   {
-    Image: "Images/Ponies/A/Archeological Junior Assistant Ada.jpg",
+    Image: "Images/Ponies/A/Archeological Junior Assistant Ada.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Archeological Junior Assistant Ada",
@@ -842,7 +842,7 @@ export const cardsList = [
   },
   //Archmage Twilight Sparkle
   {
-    Image: "Images/Ponies/A/Archmage Twilight Sparkle.jpg",
+    Image: "Images/Ponies/A/Archmage Twilight Sparkle.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Archmage Twilight Sparkle",
@@ -859,7 +859,7 @@ export const cardsList = [
   },
   //Arctic Heart
   {
-    Image: "Images/Ponies/A/Arctic Heart.jpg",
+    Image: "Images/Ponies/A/Arctic Heart.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Arctic Heart",
@@ -876,7 +876,7 @@ export const cardsList = [
   },
   //Aria
   {
-    Image: "Images/Ponies/A/Aria.jpg",
+    Image: "Images/Ponies/A/Aria.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Aria",
@@ -893,7 +893,7 @@ export const cardsList = [
   },
   //Aria Blaze, The Plotter
   {
-    Image: "Images/Ponies/A/Aria Blaze, The Plotter.jpg",
+    Image: "Images/Ponies/A/Aria Blaze, The Plotter.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Aria Blaze, The Plotter",
@@ -910,7 +910,7 @@ export const cardsList = [
   },
   //Arinos
   {
-    Image: "Images/Ponies/A/Arinos.jpg",
+    Image: "Images/Ponies/A/Arinos.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Arinos",
@@ -927,7 +927,7 @@ export const cardsList = [
   },
   //Arinos, Split in Two
   {
-    Image: "Images/Ponies/A/Arinos, Split in Two.jpg",
+    Image: "Images/Ponies/A/Arinos, Split in Two.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Arinos, Split in Two", 
@@ -944,7 +944,7 @@ export const cardsList = [
   },
   //Artemis, Prince of Dreams
   {
-    Image: "Images/Ponies/A/Artemis, Prince of Dreams.jpg",
+    Image: "Images/Ponies/A/Artemis, Prince of Dreams.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Artemis, Prince of Dreams", 
@@ -963,7 +963,7 @@ export const cardsList = [
   //#region Pony - B
   //B.B.B.F.F. Shining Armor
   {
-    Image: "Images/Ponies/B/B.B.B.F.F. Shining Armor.jpg",
+    Image: "Images/Ponies/B/B.B.B.F.F. Shining Armor.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "B.B.B.F.F. Shining Armor",
@@ -980,7 +980,7 @@ export const cardsList = [
   },
   //Babs Seed, Life of the Party
   {
-    Image: "Images/Ponies/B/Babs Seed, Life Of The Party.jpg",
+    Image: "Images/Ponies/B/Babs Seed, Life Of The Party.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Babs Seed, Life of the Party",
@@ -997,7 +997,7 @@ export const cardsList = [
   },
   //Babs the Barber
   {
-    Image: "Images/Ponies/B/Babs The Barber.jpg",
+    Image: "Images/Ponies/B/Babs The Barber.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Babs the Barber",
@@ -1014,7 +1014,7 @@ export const cardsList = [
   },
   //Badfic Readers Sly Shuffle & Duster Dawnhorse
   {
-    Image: "Images/Ponies/B/Badfic Readers Sly Shuffle & Duster Dawnhorse.jpg",
+    Image: "Images/Ponies/B/Badfic Readers Sly Shuffle & Duster Dawnhorse.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Badfic Readers Sly Shuffle & Duster Dawnhorse",
@@ -1031,7 +1031,7 @@ export const cardsList = [
   },
   //Bálor
   {
-    Image: "Images/Ponies/B/Bálor.jpg",
+    Image: "Images/Ponies/B/Bálor.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Bálor / Balor",
@@ -1048,7 +1048,7 @@ export const cardsList = [
   },
   //Baseball Slugger Moonshot
   {
-    Image: "Images/Ponies/B/Baseball Slugger Moonshot.jpg",
+    Image: "Images/Ponies/B/Baseball Slugger Moonshot.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Baseball Slugger Moonshot",
@@ -1065,7 +1065,7 @@ export const cardsList = [
   },
   //Batmare
   {
-    Image: "Images/Ponies/B/Batmare.jpg",
+    Image: "Images/Ponies/B/Batmare.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Batmare",
@@ -1082,7 +1082,7 @@ export const cardsList = [
   },
   //Belfry
   {
-    Image: "Images/Ponies/B/Belfry.jpg",
+    Image: "Images/Ponies/B/Belfry.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Belfry",
@@ -1099,7 +1099,7 @@ export const cardsList = [
   },
   //Berry Punch
   {
-    Image: "Images/Ponies/B/Berry Punch.jpg",
+    Image: "Images/Ponies/B/Berry Punch.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Berry Punch",
@@ -1116,7 +1116,7 @@ export const cardsList = [
   },
   //Best Foalsitter Cadance
   {
-    Image: "Images/Ponies/B/Best Foalsitter Cadance.jpg",
+    Image: "Images/Ponies/B/Best Foalsitter Cadance.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Best Foalsitter Cadance",
@@ -1133,7 +1133,7 @@ export const cardsList = [
   },
   //Beverly Hooves
   {
-    Image: "Images/Ponies/B/Beverly Hooves.jpg",
+    Image: "Images/Ponies/B/Beverly Hooves.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Beverly Hooves",
@@ -1150,7 +1150,7 @@ export const cardsList = [
   },
   //Big Mac
   {
-    Image: "Images/Ponies/B/Big Mac.jpg",
+    Image: "Images/Ponies/B/Big Mac.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Big Mac / Big Macintosh / Big McIntosh",
@@ -1167,7 +1167,7 @@ export const cardsList = [
   },
   //Big Sister Nightwatch
   {
-    Image: "Images/Ponies/B/Big Sister Nightwatch.jpg",
+    Image: "Images/Ponies/B/Big Sister Nightwatch.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Big Sister Nightwatch",
@@ -1184,7 +1184,7 @@ export const cardsList = [
   },
   //Bizarre Song
   {
-    Image: "Images/Ponies/B/Bizarre Song.jpg",
+    Image: "Images/Ponies/B/Bizarre Song.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Bizarre Song",
@@ -1201,7 +1201,7 @@ export const cardsList = [
   },
   //Black Widow Rarity
   {
-    Image: "Images/Ponies/B/Black Widow Rarity.jpg",
+    Image: "Images/Ponies/B/Black Widow Rarity.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Black Widow Rarity",
@@ -1218,7 +1218,7 @@ export const cardsList = [
   },
   //Blackjack, Security Mare
   {
-    Image: "Images/Ponies/B/Blackjack, Security Mare.jpg",
+    Image: "Images/Ponies/B/Blackjack, Security Mare.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Blackjack, Security Mare",
@@ -1235,7 +1235,7 @@ export const cardsList = [
   },
   //Blazed Tree Hugger
   {
-    Image: "Images/Ponies/B/Blazed Tree Hugger.jpg",
+    Image: "Images/Ponies/B/Blazed Tree Hugger.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Blazed Tree Hugger",
@@ -1252,7 +1252,7 @@ export const cardsList = [
   },
   //Blazin' Hot Wild Fire
   {
-    Image: "Images/Ponies/B/Blazin' Hot Wild Fire.jpg",
+    Image: "Images/Ponies/B/Blazin' Hot Wild Fire.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Blazin' Hot Wild Fire",
@@ -1269,7 +1269,7 @@ export const cardsList = [
   },
   //Blog Princess Phoe
   {
-    Image: "Images/Ponies/B/Blog Princess Phoe.jpg",
+    Image: "Images/Ponies/B/Blog Princess Phoe.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Blog Princess Phoe",
@@ -1286,7 +1286,7 @@ export const cardsList = [
   },
   //Bloomberg
   {
-    Image: "Images/Ponies/B/Bloomberg.jpg",
+    Image: "Images/Ponies/B/Bloomberg.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Bloomberg",
@@ -1303,7 +1303,7 @@ export const cardsList = [
   },
   //Blown Wing
   {
-    Image: "Images/Ponies/B/Blown Wing.jpg",
+    Image: "Images/Ponies/B/Blown Wing.webp",
     Type: "Pony",
     MultiplePonies: "No / False",  
     Name: "Blown Wing",
@@ -1320,7 +1320,7 @@ export const cardsList = [
   },
   //Blueberry, Spa Mastermind
   {
-    Image: "Images/Ponies/B/Blueberry, Spa Mastermind.jpg",
+    Image: "Images/Ponies/B/Blueberry, Spa Mastermind.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Blueberry, Spa Mastermind",
@@ -1337,7 +1337,7 @@ export const cardsList = [
   },
   //Bo
   {
-    Image: "Images/Ponies/B/Bo.jpg",
+    Image: "Images/Ponies/B/Bo.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Bo",
@@ -1354,7 +1354,7 @@ export const cardsList = [
   },
    //Bon Bon
   {
-    Image: "Images/Ponies/B/Bon Bon.jpg",
+    Image: "Images/Ponies/B/Bon Bon.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Bon Bon",
@@ -1371,7 +1371,7 @@ export const cardsList = [
   },
   //Boneless Pizza Bat
   {
-    Image: "Images/Ponies/B/Boneless Pizza Bat.jpg",
+    Image: "Images/Ponies/B/Boneless Pizza Bat.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Boneless Pizza Bat",
@@ -1388,7 +1388,7 @@ export const cardsList = [
   },
   //Boo
   {
-    Image: "Images/Ponies/B/Boo.jpg",
+    Image: "Images/Ponies/B/Boo.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Boo",
@@ -1405,7 +1405,7 @@ export const cardsList = [
   },
   //Bookworm
   {
-    Image: "Images/Ponies/B/Bookworm.jpg",
+    Image: "Images/Ponies/B/Bookworm.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Bookworm",
@@ -1422,7 +1422,7 @@ export const cardsList = [
   },
   //Boulder
   {
-    Image: "Images/Ponies/B/Boulder.jpg",
+    Image: "Images/Ponies/B/Boulder.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Boulder", 
@@ -1439,7 +1439,7 @@ export const cardsList = [
   },
   //Boxy
   {
-    Image: "Images/Ponies/B/Boxy.jpg",
+    Image: "Images/Ponies/B/Boxy.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Boxy",
@@ -1456,7 +1456,7 @@ export const cardsList = [
   },
   //Braeburn
   {
-    Image: "Images/Ponies/B/Braeburn.jpg",
+    Image: "Images/Ponies/B/Braeburn.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Braeburn", 
@@ -1473,7 +1473,7 @@ export const cardsList = [
   },
   //Braeburn & Soarin, Empowered Couple
   {
-    Image: "Images/Ponies/B/Braeburn & Soarin, Empowered Couple.jpg",
+    Image: "Images/Ponies/B/Braeburn & Soarin, Empowered Couple.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Braeburn & Soarin, Empowered Couple",
@@ -1490,7 +1490,7 @@ export const cardsList = [
   },
   //Braeburn, Still Not Over Him
   {
-    Image: "Images/Ponies/B/Braeburn, Still Not Over Him.jpg",
+    Image: "Images/Ponies/B/Braeburn, Still Not Over Him.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Braeburn, Still Not Over Him",
@@ -1507,7 +1507,7 @@ export const cardsList = [
   },
   //Braeburned
   {
-    Image: "Images/Ponies/B/Braeburned.jpg",
+    Image: "Images/Ponies/B/Braeburned.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Braeburned",
@@ -1524,7 +1524,7 @@ export const cardsList = [
   },
   //Brainwashed Shining Armor
   {
-    Image: "Images/Ponies/B/Brainwashed Shining Armor.jpg",
+    Image: "Images/Ponies/B/Brainwashed Shining Armor.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Brainwashed Shining Armor",
@@ -1541,7 +1541,7 @@ export const cardsList = [
   },
   //Brawling Bruiser Applejack
   {
-    Image: "Images/Ponies/B/Brawling Bruiser Applejack.jpg",
+    Image: "Images/Ponies/B/Brawling Bruiser Applejack.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Brawling Bruiser Applejack",
@@ -1558,7 +1558,7 @@ export const cardsList = [
   },
   //Bretonos
   {
-    Image: "Images/Ponies/B/Bretonos.jpg",
+    Image: "Images/Ponies/B/Bretonos.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Bretonos",
@@ -1575,7 +1575,7 @@ export const cardsList = [
   },
   //Bright-Eyes Sunny Flare
   {
-    Image: "Images/Ponies/B/Bright-Eyes Sunny Flare.jpg",
+    Image: "Images/Ponies/B/Bright-Eyes Sunny Flare.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Bright-Eyes Sunny Flare",
@@ -1592,7 +1592,7 @@ export const cardsList = [
   },
   //Broken-Wing Rainbow Dash
   {
-    Image: "Images/Ponies/B/Broken-Wing Rainbow Dash.jpg",
+    Image: "Images/Ponies/B/Broken-Wing Rainbow Dash.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Broken-Wing Rainbow Dash",
@@ -1609,7 +1609,7 @@ export const cardsList = [
   },
   //Brony Dance Party
   {
-    Image: "Images/Ponies/B/Brony Dance Party.jpg",
+    Image: "Images/Ponies/B/Brony Dance Party.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Brony Dance Party",
@@ -1626,7 +1626,7 @@ export const cardsList = [
   },
   //Brownie Bun
   {
-    Image: "Images/Ponies/B/Brownie Bun.jpg",
+    Image: "Images/Ponies/B/Brownie Bun.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Brownie Bun",
@@ -1643,7 +1643,7 @@ export const cardsList = [
   },
   //Bubble Berry
   {
-    Image: "Images/Ponies/B/Bubble Berry.jpg",
+    Image: "Images/Ponies/B/Bubble Berry.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Bubble Berry", 
@@ -1660,7 +1660,7 @@ export const cardsList = [
   },
   //Bulk Biceps
   {
-    Image: "Images/Ponies/B/Bulk Biceps.jpg",
+    Image: "Images/Ponies/B/Bulk Biceps.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Bulk Biceps",
@@ -1677,7 +1677,7 @@ export const cardsList = [
   },
   //Bulk Biceps, Deep Tissue Specialist
   {
-    Image: "Images/Ponies/B/Bulk Biceps, Deep Tissue Specialist.jpg",
+    Image: "Images/Ponies/B/Bulk Biceps, Deep Tissue Specialist.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Bulk Biceps, Deep Tissue Specialist",
@@ -1694,7 +1694,7 @@ export const cardsList = [
   },
   //Bunny Hare Rabbit
   {
-    Image: "Images/Ponies/B/Bunny Hare Rabbit.jpg",
+    Image: "Images/Ponies/B/Bunny Hare Rabbit.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Bunny Hare Rabbit",
@@ -1711,7 +1711,7 @@ export const cardsList = [
   },
   //Butterscotch
   {
-    Image: "Images/Ponies/B/Butterscotch.jpg",
+    Image: "Images/Ponies/B/Butterscotch.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Butterscotch",
@@ -1733,7 +1733,7 @@ export const cardsList = [
   //#region Pony - C
   //Cadance, Scourge of Changelings
   {
-    Image: "Images/Ponies/C/Cadance, Scourge of Changelings.jpg",
+    Image: "Images/Ponies/C/Cadance, Scourge of Changelings.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cadance, Scourge of Changelings",
@@ -1750,7 +1750,7 @@ export const cardsList = [
   },
   //Calamity
   {
-    Image: "Images/Ponies/C/Calamity.jpg",
+    Image: "Images/Ponies/C/Calamity.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Calamity",
@@ -1767,7 +1767,7 @@ export const cardsList = [
   },
   //Campus Reporter Featherweight
   {
-    Image: "Images/Ponies/C/Campus Reporter Featherweight.jpg",
+    Image: "Images/Ponies/C/Campus Reporter Featherweight.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Campus Reporter Featherweight",
@@ -1784,7 +1784,7 @@ export const cardsList = [
   },
   //Candice
   {
-    Image: "Images/Ponies/C/Candice.jpg",
+    Image: "Images/Ponies/C/Candice.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Candice",
@@ -1801,7 +1801,7 @@ export const cardsList = [
   },
   //Candycane Rose
   {
-    Image: "Images/Ponies/C/Candycane Rose.jpg",
+    Image: "Images/Ponies/C/Candycane Rose.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Candycane Rose",
@@ -1818,7 +1818,7 @@ export const cardsList = [
   },
   //Capper General
   {
-    Image: "Images/Ponies/C/Capper General.jpg",
+    Image: "Images/Ponies/C/Capper General.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Capper General",
@@ -1835,7 +1835,7 @@ export const cardsList = [
   },
   //Captain Mwai
   {
-    Image: "Images/Ponies/C/Captain Mwai.jpg",
+    Image: "Images/Ponies/C/Captain Mwai.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Captain Mwai",
@@ -1852,7 +1852,7 @@ export const cardsList = [
   },
   //Captain Spitfire
   {
-    Image: "Images/Ponies/C/Captain Spitfire.jpg",
+    Image: "Images/Ponies/C/Captain Spitfire.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Captain Spitfire",
@@ -1869,7 +1869,7 @@ export const cardsList = [
   },
   //Captivating Cookie Dough
   {
-    Image: "Images/Ponies/C/Captivating Cookie Dough.jpg",
+    Image: "Images/Ponies/C/Captivating Cookie Dough.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Captivating Cookie Dough",
@@ -1886,7 +1886,7 @@ export const cardsList = [
   },
   //Caramel
   {
-    Image: "Images/Ponies/C/Caramel.jpg",
+    Image: "Images/Ponies/C/Caramel.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Caramel",
@@ -1903,7 +1903,7 @@ export const cardsList = [
   },
   //Cardcaptor Scootaloo
   {
-    Image: "Images/Ponies/C/Cardcaptor Scootaloo.jpg",
+    Image: "Images/Ponies/C/Cardcaptor Scootaloo.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cardcaptor Scootaloo",
@@ -1920,7 +1920,7 @@ export const cardsList = [
   },
   //Care Package
   {
-    Image: "Images/Ponies/C/Care Package.jpg",
+    Image: "Images/Ponies/C/Care Package.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Care Package",
@@ -1937,7 +1937,7 @@ export const cardsList = [
   },
   //Care Package, Murderer
   {
-    Image: "Images/Ponies/C/Care Package, Murderer.jpg",
+    Image: "Images/Ponies/C/Care Package, Murderer.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Care Package, Murderer",
@@ -1954,7 +1954,7 @@ export const cardsList = [
   },
   //Care Package, Remorseful
   {
-    Image: "Images/Ponies/C/Care Package, Remorseful.jpg",
+    Image: "Images/Ponies/C/Care Package, Remorseful.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Care Package, Remorseful",
@@ -1971,7 +1971,7 @@ export const cardsList = [
   },
   //Cat Burglar Scootaloo
   {
-    Image: "Images/Ponies/C/Cat Burglar Scootaloo.jpg",
+    Image: "Images/Ponies/C/Cat Burglar Scootaloo.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cat Burglar Scootaloo",
@@ -1988,7 +1988,7 @@ export const cardsList = [
   },
   //Celebrity Silver Spoon
   {
-    Image: "Images/Ponies/C/Celebrity Silver Spoon.jpg",
+    Image: "Images/Ponies/C/Celebrity Silver Spoon.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Celebrity Silver Spoon",
@@ -2005,7 +2005,7 @@ export const cardsList = [
   },
   //Celestia, Bane of Equestria
   {
-    Image: "Images/Ponies/C/Celestia, Bane of Equestria.jpg",
+    Image: "Images/Ponies/C/Celestia, Bane of Equestria.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Celestia, Bane of Equestria",
@@ -2022,7 +2022,7 @@ export const cardsList = [
   },
   //Celestia, Racist Ruler
   {
-    Image: "Images/Ponies/C/Celestia, Racist Ruler.jpg",
+    Image: "Images/Ponies/C/Celestia, Racist Ruler.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Celestia, Racist Ruler",
@@ -2039,7 +2039,7 @@ export const cardsList = [
   },
   //Cereal Velocity
   {
-    Image: "Images/Ponies/C/Cereal Velocity.jpg",
+    Image: "Images/Ponies/C/Cereal Velocity.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cereal Velocity",
@@ -2056,7 +2056,7 @@ export const cardsList = [
   },
   //ChatterstheButt
   {
-    Image: "Images/Ponies/C/ChatterstheButt.jpg",
+    Image: "Images/Ponies/C/ChatterstheButt.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "ChatterstheButt",
@@ -2073,7 +2073,7 @@ export const cardsList = [
   },
   //Cheerilee
   {
-    Image: "Images/Ponies/C/Cheerilee.jpg",
+    Image: "Images/Ponies/C/Cheerilee.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cheerilee",
@@ -2090,7 +2090,7 @@ export const cardsList = [
   },
   //Chemistry Genius Twist
   {
-    Image: "Images/Ponies/C/Chemistry Genius Twist.jpg",
+    Image: "Images/Ponies/C/Chemistry Genius Twist.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Chemistry Genius Twist",
@@ -2107,7 +2107,7 @@ export const cardsList = [
   },
   //Chips
   {
-    Image: "Images/Ponies/C/Chips.jpg",
+    Image: "Images/Ponies/C/Chips.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Chips",
@@ -2124,7 +2124,7 @@ export const cardsList = [
   },
   //Chrysalis, Element of Love
   {
-    Image: "Images/Ponies/C/Chrysalis, Element of Love.jpg",
+    Image: "Images/Ponies/C/Chrysalis, Element of Love.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Chrysalis, Element of Love",
@@ -2141,7 +2141,7 @@ export const cardsList = [
   },
   //Chrysanthemum Rose
   {
-    Image: "Images/Ponies/C/Chrysanthemum Rose.jpg",
+    Image: "Images/Ponies/C/Chrysanthemum Rose.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Chrysanthemum Rose",
@@ -2158,7 +2158,7 @@ export const cardsList = [
   },
   //Template
   {
-    Image: "Images/Ponies/C/Chryssi.jpg",
+    Image: "Images/Ponies/C/Chryssi.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Chryssi",
@@ -2175,7 +2175,7 @@ export const cardsList = [
   },
   //Cider Matron Apple Bloom
   {
-    Image: "Images/Ponies/C/Cider Matron Apple Bloom.jpg",
+    Image: "Images/Ponies/C/Cider Matron Apple Bloom.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cider Matron Apple Bloom", 
@@ -2192,7 +2192,7 @@ export const cardsList = [
   },
   //Cider Season Applejack
   {
-    Image: "Images/Ponies/C/Cider Season Applejack.jpg",
+    Image: "Images/Ponies/C/Cider Season Applejack.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cider Season Applejack",
@@ -2209,7 +2209,7 @@ export const cardsList = [
   },
   //Cirrus Sky
   {
-    Image: "Images/Ponies/C/Cirrus Sky.jpg",
+    Image: "Images/Ponies/C/Cirrus Sky.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cirrus Sky",
@@ -2226,7 +2226,7 @@ export const cardsList = [
   },
   //Clean Sweep, Caught in the Middle
   {
-    Image: "Images/Ponies/C/Clean Sweep, Caught in the Middle.jpg",
+    Image: "Images/Ponies/C/Clean Sweep, Caught in the Middle.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Clean Sweep, Caught in the Middle", 
@@ -2243,7 +2243,7 @@ export const cardsList = [
   },
   //Cleft Note
   {
-    Image: "Images/Ponies/C/Cleft Note.jpg",
+    Image: "Images/Ponies/C/Cleft Note.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cleft Note",
@@ -2260,7 +2260,7 @@ export const cardsList = [
   },
   //Clipcord
   {
-    Image: "Images/Ponies/C/Clipcord.jpg",
+    Image: "Images/Ponies/C/Clipcord.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Clipcord",
@@ -2277,7 +2277,7 @@ export const cardsList = [
   },
   //Cloud Kicker
   {
-    Image: "Images/Ponies/C/Cloud Kicker.jpg",
+    Image: "Images/Ponies/C/Cloud Kicker.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cloud Kicker",
@@ -2294,7 +2294,7 @@ export const cardsList = [
   },
   //Cloudy Quartz
   {
-    Image: "Images/Ponies/C/Cloudy Quartz.jpg",
+    Image: "Images/Ponies/C/Cloudy Quartz.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cloudy Quartz",
@@ -2311,7 +2311,7 @@ export const cardsList = [
   },
   //Cobalt de Coeur
   {
-    Image: "Images/Ponies/C/Cobalt De Coeur.jpg",
+    Image: "Images/Ponies/C/Cobalt De Coeur.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cobalt de Coeur",
@@ -2328,7 +2328,7 @@ export const cardsList = [
   },
   //College Radio Host Sweetie Belle
   {
-    Image: "Images/Ponies/C/College Radio Host Sweetie Belle.jpg",
+    Image: "Images/Ponies/C/College Radio Host Sweetie Belle.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "College Radio Host Sweetie Belle",
@@ -2345,7 +2345,7 @@ export const cardsList = [
   },
   //Colt Killer Lace Works
   {
-    Image: "Images/Ponies/C/Colt Killer Lace Works.jpg",
+    Image: "Images/Ponies/C/Colt Killer Lace Works.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Colt Killer Lace Works",
@@ -2362,7 +2362,7 @@ export const cardsList = [
   },
   //Comedy Magician Trixie
   {
-    Image: "Images/Ponies/C/Comedy Magician Trixie.jpg",
+    Image: "Images/Ponies/C/Comedy Magician Trixie.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Comedy Magician Trixie",
@@ -2379,7 +2379,7 @@ export const cardsList = [
   },
   //Comic Artist Spike
   {
-    Image: "Images/Ponies/C/Comic Artist Spike.jpg",
+    Image: "Images/Ponies/C/Comic Artist Spike.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Comic Artist Spike",
@@ -2396,7 +2396,7 @@ export const cardsList = [
   },
   //Con-Mare Sweetie Belle
   {
-    Image: "Images/Ponies/C/Con-Mare Sweetie Belle.jpg",
+    Image: "Images/Ponies/C/Con-Mare Sweetie Belle.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Con-Mare Sweetie Belle",
@@ -2413,7 +2413,7 @@ export const cardsList = [
   },
   //Confectionery Sweetheart Panne
   {
-    Image: "Images/Ponies/C/Confectionery Sweetheart Panne.jpg",
+    Image: "Images/Ponies/C/Confectionery Sweetheart Panne.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Confectionery Sweetheart Panne",
@@ -2430,7 +2430,7 @@ export const cardsList = [
   },
   //Conspicuously Blank Babs
   {
-    Image: "Images/Ponies/C/Conspicuously Blank Babs.jpg",
+    Image: "Images/Ponies/C/Conspicuously Blank Babs.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Conspicuously Blank Babs",
@@ -2447,7 +2447,7 @@ export const cardsList = [
   },
   //Cookie Crumbles
   {
-    Image: "Images/Ponies/C/Cookie Crumbles.jpg",
+    Image: "Images/Ponies/C/Cookie Crumbles.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cookie Crumbles",
@@ -2464,7 +2464,7 @@ export const cardsList = [
   },
   //Copy Paste
   {
-    Image: "Images/Ponies/C/Copy Paste.jpg",
+    Image: "Images/Ponies/C/Copy Paste.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Copy Paste",
@@ -2481,7 +2481,7 @@ export const cardsList = [
   },
   //Crackle
   {
-    Image: "Images/Ponies/C/Crackle.jpg",
+    Image: "Images/Ponies/C/Crackle.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Crackle",
@@ -2498,7 +2498,7 @@ export const cardsList = [
   },
   //Crafted Sky
   {
-    Image: "Images/Ponies/C/Crafted Sky.jpg",
+    Image: "Images/Ponies/C/Crafted Sky.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Crafted Sky",
@@ -2515,7 +2515,7 @@ export const cardsList = [
   },
   //Crescent Star
   {
-    Image: "Images/Ponies/C/Crescent Star.jpg",
+    Image: "Images/Ponies/C/Crescent Star.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Crescent Star",
@@ -2532,7 +2532,7 @@ export const cardsList = [
   },
   //Crime Fighter Featherweight
   {
-    Image: "Images/Ponies/C/Crime Fighter Featherweight.jpg",
+    Image: "Images/Ponies/C/Crime Fighter Featherweight.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Crime Fighter Featherweight",
@@ -2549,7 +2549,7 @@ export const cardsList = [
   },
   //Crystalline Precious Metal
   {
-    Image: "Images/Ponies/C/Crystalline Precious Metal.jpg",
+    Image: "Images/Ponies/C/Crystalline Precious Metal.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Crystalline Precious Metal",
@@ -2566,7 +2566,7 @@ export const cardsList = [
   },
   //Cult Leader Fluttershy
   {
-    Image: "Images/Ponies/C/Cult Leader Fluttershy.jpg",
+    Image: "Images/Ponies/C/Cult Leader Fluttershy.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cult Leader Fluttershy",
@@ -2583,7 +2583,7 @@ export const cardsList = [
   },
   //Cutie Mark Crusader: Discord
   {
-    Image: "Images/Ponies/C/Cutie Mark Crusader_ Discord.jpg",
+    Image: "Images/Ponies/C/Cutie Mark Crusader_ Discord.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Cutie Mark Crusader: Discord",
@@ -2602,7 +2602,7 @@ export const cardsList = [
   //#region Pony - D
   //Dabs Seed
   {
-    Image: "Images/Ponies/D/Dabs Seed.jpg",
+    Image: "Images/Ponies/D/Dabs Seed.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Dabs Seed",
@@ -2619,7 +2619,7 @@ export const cardsList = [
   },
   //Dagi and the Seahorses
   {
-    Image: "Images/Ponies/D/Dagi and the Seahorses.jpg",
+    Image: "Images/Ponies/D/Dagi and the Seahorses.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Dagi and the Seahorses",
@@ -2636,7 +2636,7 @@ export const cardsList = [
   },
   //Daring Doo
   {
-    Image: "Images/Ponies/D/Daring Doo.jpg",
+    Image: "Images/Ponies/D/Daring Doo.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Daring Doo",
@@ -2653,7 +2653,7 @@ export const cardsList = [
   },
   //Delirious Flitter Feather
   {
-    Image: "Images/Ponies/D/Delirious Flitter Feather.jpg",
+    Image: "Images/Ponies/D/Delirious Flitter Feather.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Delirious Flitter Feather",
@@ -2670,7 +2670,7 @@ export const cardsList = [
   },
   //Delta Dart
   {
-    Image: "Images/Ponies/D/Delta Dart.jpg",
+    Image: "Images/Ponies/D/Delta Dart.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Delta Dart",
@@ -2687,7 +2687,7 @@ export const cardsList = [
   },
   //Deluxe Graphite Sketch
   {
-    Image: "Images/Ponies/D/Deluxe Graphite Sketch.jpg",
+    Image: "Images/Ponies/D/Deluxe Graphite Sketch.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Deluxe Graphite Sketch",
@@ -2704,7 +2704,7 @@ export const cardsList = [
   },
   //Demo Reel
   {
-    Image: "Images/Ponies/D/Demo Reel.jpg",
+    Image: "Images/Ponies/D/Demo Reel.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Demo Reel",
@@ -2721,7 +2721,7 @@ export const cardsList = [
   },
   //Derpy Hooves
   {
-    Image: "Images/Ponies/D/Derpy Hooves.jpg",
+    Image: "Images/Ponies/D/Derpy Hooves.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Derpy Hooves",
@@ -2738,7 +2738,7 @@ export const cardsList = [
   },
   //Derpy, Element of Wisdom
   {
-    Image: "Images/Ponies/D/Derpy, Element of Wisdom.jpg",
+    Image: "Images/Ponies/D/Derpy, Element of Wisdom.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Derpy, Element of Wisdom",
@@ -2755,7 +2755,7 @@ export const cardsList = [
   },
   //Digital Import
   {
-    Image: "Images/Ponies/D/Digital Import.jpg",
+    Image: "Images/Ponies/D/Digital Import.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Digital Import",
@@ -2772,7 +2772,7 @@ export const cardsList = [
   },
   //Discord
   {
-    Image: "Images/Ponies/D/Discord.jpg",
+    Image: "Images/Ponies/D/Discord.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Discord",
@@ -2789,7 +2789,7 @@ export const cardsList = [
   },
   //Dizzy Frizzy, Shipping Queen
   {
-    Image: "Images/Ponies/D/Dizzy Frizzy, Shipping Queen.jpg",
+    Image: "Images/Ponies/D/Dizzy Frizzy, Shipping Queen.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Dizzy Frizzy, Shipping Queen",
@@ -2806,7 +2806,7 @@ export const cardsList = [
   },
   //Doctor Hibidicus
   {
-    Image: "Images/Ponies/D/Doctor Hibidicus.jpg",
+    Image: "Images/Ponies/D/Doctor Hibidicus.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Doctor Hibidicus",
@@ -2823,7 +2823,7 @@ export const cardsList = [
   },
   //Doctor Whooves
   {
-    Image: "Images/Ponies/D/Doctor Whooves.jpg",
+    Image: "Images/Ponies/D/Doctor Whooves.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Doctor Whooves",
@@ -2840,7 +2840,7 @@ export const cardsList = [
   },
   //Domino
   {
-    Image: "Images/Ponies/D/Domino.jpg",
+    Image: "Images/Ponies/D/Domino.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Domino",
@@ -2857,7 +2857,7 @@ export const cardsList = [
   },
   //Double-Edged Sour Sweet
   {
-    Image: "Images/Ponies/D/Double-Edged Sour Sweet.jpg",
+    Image: "Images/Ponies/D/Double-Edged Sour Sweet.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Double-Edged Sour Sweet", 
@@ -2874,7 +2874,7 @@ export const cardsList = [
   },
   //Drag Racing Champion Scootaloo
   {
-    Image: "Images/Ponies/D/Drag Racing Champion Scootaloo.jpg",
+    Image: "Images/Ponies/D/Drag Racing Champion Scootaloo.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Drag Racing Champion Scootaloo",
@@ -2891,7 +2891,7 @@ export const cardsList = [
   },
   //Dramatically Wounded Rarity
   {
-    Image: "Images/Ponies/D/Dramatically Wounded Rarity.jpg",
+    Image: "Images/Ponies/D/Dramatically Wounded Rarity.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Dramatically Wounded Rarity",
@@ -2908,7 +2908,7 @@ export const cardsList = [
   },
   //Dreamboat Brad
   {
-    Image: "Images/Ponies/D/Dreamboat Brad.jpg",
+    Image: "Images/Ponies/D/Dreamboat Brad.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Dreamboat Brad",
@@ -2925,7 +2925,7 @@ export const cardsList = [
   },
   //Drinking Buddy Card Shot
   {
-    Image: "Images/Ponies/D/Drinking Buddy Card Shot.jpg",
+    Image: "Images/Ponies/D/Drinking Buddy Card Shot.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Drinking Buddy Card Shot",
@@ -2942,7 +2942,7 @@ export const cardsList = [
   },
   //Droideka
   {
-    Image: "Images/Ponies/D/Droideka.jpg",
+    Image: "Images/Ponies/D/Droideka.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Droideka",
@@ -2959,7 +2959,7 @@ export const cardsList = [
   },
   //Druid Fluttershy
   {
-    Image: "Images/Ponies/D/Druid Fluttershy.jpg",
+    Image: "Images/Ponies/D/Druid Fluttershy.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Druid Fluttershy",
@@ -2976,7 +2976,7 @@ export const cardsList = [
   },
   //Duchess Chrysalis
   {
-    Image: "Images/Ponies/D/Duchess Chrysalis.jpg",
+    Image: "Images/Ponies/D/Duchess Chrysalis.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Duchess Chrysalis",
@@ -2993,7 +2993,7 @@ export const cardsList = [
   },
   //Dusk Shine
   {
-    Image: "Images/Ponies/D/Dusk Shine.jpg",
+    Image: "Images/Ponies/D/Dusk Shine.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Dusk Shine",
@@ -3012,7 +3012,7 @@ export const cardsList = [
   //#region Pony - E
   //Editor-In-Chief Newsie
   {
-    Image: "Images/Ponies/E/Editor-In-Chief Newsie.jpg",
+    Image: "Images/Ponies/E/Editor-In-Chief Newsie.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Editor-In-Chief Newsie",
@@ -3029,7 +3029,7 @@ export const cardsList = [
   },
   //Elusive
   {
-    Image: "Images/Ponies/E/Elusive.jpg",
+    Image: "Images/Ponies/E/Elusive.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Elusive",
@@ -3046,7 +3046,7 @@ export const cardsList = [
   },
   //Empress Aurora
   {
-    Image: "Images/Ponies/E/Empress Aurora.jpg",
+    Image: "Images/Ponies/E/Empress Aurora.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Empress Aurora",
@@ -3063,7 +3063,7 @@ export const cardsList = [
   },
   //Enchantress Rarity
   {
-    Image: "Images/Ponies/E/Enchantress Rarity.jpg",
+    Image: "Images/Ponies/E/Enchantress Rarity.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Enchantress Rarity",
@@ -3080,7 +3080,7 @@ export const cardsList = [
   },
   //Eris
   {
-    Image: "Images/Ponies/E/Eris.jpg",
+    Image: "Images/Ponies/E/Eris.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Eris", 
@@ -3097,7 +3097,7 @@ export const cardsList = [
   },
   //Everypony Loves Spike
   {
-    Image: "Images/Ponies/E/Everypony Loves Spike.jpg",
+    Image: "Images/Ponies/E/Everypony Loves Spike.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Everypony Loves Spike",
@@ -3114,7 +3114,7 @@ export const cardsList = [
   },
   //Exhausted Engineer Quick Fix
   {
-    Image: "Images/Ponies/E/Exhausted Engineer Quick Fix.jpg",
+    Image: "Images/Ponies/E/Exhausted Engineer Quick Fix.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Exhausted Engineer Quick Fix",
@@ -3131,7 +3131,7 @@ export const cardsList = [
   },
   //Extreme Sports Star Scootaloo
   {
-    Image: "Images/Ponies/E/Extreme Sports Star Scootaloo.jpg",
+    Image: "Images/Ponies/E/Extreme Sports Star Scootaloo.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Extreme Sports Star Scootaloo",
@@ -3153,7 +3153,7 @@ export const cardsList = [
   //#region Pony - F
   //Failed Stage Magician Trixie
   {
-    Image: "Images/Ponies/F/Failed Stage Magician Trixie.jpg",
+    Image: "Images/Ponies/F/Failed Stage Magician Trixie.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Failed Stage Magician Trixie",
@@ -3170,7 +3170,7 @@ export const cardsList = [
   },
   //Fancy Sunshine
   {
-    Image: "Images/Ponies/F/Fancy Sunshine.jpg",
+    Image: "Images/Ponies/F/Fancy Sunshine.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fancy Sunshine",
@@ -3187,7 +3187,7 @@ export const cardsList = [
   },
   //Fanfic Avatar Twilight
   {
-    Image: "Images/Ponies/F/Fanfic Avatar Twilight.jpg",
+    Image: "Images/Ponies/F/Fanfic Avatar Twilight.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fanfic Avatar Twilight",
@@ -3204,7 +3204,7 @@ export const cardsList = [
   },
   //Fashion Icon Steven Magnet
   {
-    Image: "Images/Ponies/F/Fashion Icon Steven Magnet.jpg",
+    Image: "Images/Ponies/F/Fashion Icon Steven Magnet.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fashion Icon Steven Magnet",
@@ -3221,7 +3221,7 @@ export const cardsList = [
   },
   //Fickle Dissonance
   {
-    Image: "Images/Ponies/F/Fickle Dissonance.jpg",
+    Image: "Images/Ponies/F/Fickle Dissonance.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fickle Dissonance",
@@ -3238,7 +3238,7 @@ export const cardsList = [
   },
   //Filly Hays
   {
-    Image: "Images/Ponies/F/Filly Hays.jpg",
+    Image: "Images/Ponies/F/Filly Hays.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Filly Hays",
@@ -3255,7 +3255,7 @@ export const cardsList = [
   },
   //Firefighter Celestia
   {
-    Image: "Images/Ponies/F/Firefighter Celestia.jpg",
+    Image: "Images/Ponies/F/Firefighter Celestia.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Firefighter Celestia",
@@ -3272,7 +3272,7 @@ export const cardsList = [
   },
   //Firefox Pony
   {
-    Image: "Images/Ponies/F/Firefox Pony.jpg",
+    Image: "Images/Ponies/F/Firefox Pony.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Firefox Pony",
@@ -3289,7 +3289,7 @@ export const cardsList = [
   },
   //Fizzy Pop the Forbidden One
   {
-    Image: "Images/Ponies/F/Fizzy Pop the Forbidden One.jpg",
+    Image: "Images/Ponies/F/Fizzy Pop the Forbidden One.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fizzy Pop the Forbidden One",
@@ -3306,7 +3306,7 @@ export const cardsList = [
   },
   //Fizzy Whizzbang
   {
-    Image: "Images/Ponies/F/Fizzy Whizzbang.jpg",
+    Image: "Images/Ponies/F/Fizzy Whizzbang.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fizzy Whizzbang",
@@ -3323,7 +3323,7 @@ export const cardsList = [
   },
   //Flawless Sparklemoon
   {
-    Image: "Images/Ponies/F/Flawless Sparklemoon.jpg",
+    Image: "Images/Ponies/F/Flawless Sparklemoon.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Flawless Sparklemoon",
@@ -3340,7 +3340,7 @@ export const cardsList = [
   },
   //Flawless, Smug Mastermind
   {
-    Image: "Images/Ponies/F/Flawless, Smug Mastermind.jpg",
+    Image: "Images/Ponies/F/Flawless, Smug Mastermind.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Flawless, Smug Mastermind",
@@ -3357,7 +3357,7 @@ export const cardsList = [
   },
   //Flax Seed
   {
-    Image: "Images/Ponies/F/Flax Seed.jpg",
+    Image: "Images/Ponies/F/Flax Seed.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Flax Seed",
@@ -3374,7 +3374,7 @@ export const cardsList = [
   },
   //Fledgling Activist Princess Skyla
   {
-    Image: "Images/Ponies/F/Fledgling Activist Princess Skyla.jpg",
+    Image: "Images/Ponies/F/Fledgling Activist Princess Skyla.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fledgling Activist Princess Skyla",
@@ -3391,7 +3391,7 @@ export const cardsList = [
   },
   //Flickering Oracle
   {
-    Image: "Images/Ponies/F/Flickering Oracle.jpg",
+    Image: "Images/Ponies/F/Flickering Oracle.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Flickering Oracle",
@@ -3408,7 +3408,7 @@ export const cardsList = [
   },
   //Flim & Flam
   {
-    Image: "Images/Ponies/F/Flim & Flam.jpg",
+    Image: "Images/Ponies/F/Flim & Flam.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Flim & Flam",
@@ -3425,7 +3425,7 @@ export const cardsList = [
   },
   //Flim & Flam, Elements of Fairness
   {
-    Image: "Images/Ponies/F/Flim & Flam, Elements Of Fairness.jpg",
+    Image: "Images/Ponies/F/Flim & Flam, Elements Of Fairness.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Flim & Flam, Elements of Fairness",
@@ -3442,7 +3442,7 @@ export const cardsList = [
   },
   //Floor Bored
   {
-    Image: "Images/Ponies/F/Floor Bored.jpg",
+    Image: "Images/Ponies/F/Floor Bored.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Floor Bored",
@@ -3459,7 +3459,7 @@ export const cardsList = [
   },
   //Florence
   {
-    Image: "Images/Ponies/F/Florence.jpg",
+    Image: "Images/Ponies/F/Florence.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Florence",
@@ -3476,7 +3476,7 @@ export const cardsList = [
   },
   //Fluffle Puff
   {
-    Image: "Images/Ponies/F/Fluffle Puff.jpg",
+    Image: "Images/Ponies/F/Fluffle Puff.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fluffle Puff",
@@ -3493,7 +3493,7 @@ export const cardsList = [
   },
   //Fluffy Pistachio
   {
-    Image: "Images/Ponies/F/Fluffy Pistachio.jpg",
+    Image: "Images/Ponies/F/Fluffy Pistachio.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fluffy Pistachio", 
@@ -3510,7 +3510,7 @@ export const cardsList = [
   },
   //Flutterbat
   {
-    Image: "Images/Ponies/F/Flutterbat.jpg",
+    Image: "Images/Ponies/F/Flutterbat.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Flutterbat",
@@ -3527,7 +3527,7 @@ export const cardsList = [
   },
   //Fluttershy, Thermal Waters Technician
   {
-    Image: "Images/Ponies/F/Fluttershy, Thermal Waters Technician.jpg",
+    Image: "Images/Ponies/F/Fluttershy, Thermal Waters Technician.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fluttershy, Thermal Waters Technician",
@@ -3544,7 +3544,7 @@ export const cardsList = [
   },  
   //Fluttgirshy
   {
-    Image: "Images/Ponies/F/Fluttgirshy.jpg",
+    Image: "Images/Ponies/F/Fluttgirshy.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fluttgirshy",
@@ -3561,7 +3561,7 @@ export const cardsList = [
   },
   //Fractured Sparklemoon
   {
-    Image: "Images/Ponies/F/Fractured Sparklemoon.jpg",
+    Image: "Images/Ponies/F/Fractured Sparklemoon.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fractured Sparklemoon",
@@ -3578,7 +3578,7 @@ export const cardsList = [
   },
   //Fraternity Bro Snails
   {
-    Image: "Images/Ponies/F/Fraternity Bro Snails.jpg",
+    Image: "Images/Ponies/F/Fraternity Bro Snails.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Fraternity Bro Snails",
@@ -3595,7 +3595,7 @@ export const cardsList = [
   },
   //Freedom Fighter Pinkie Pie
   {
-    Image: "Images/Ponies/F/Freedom Fighter Pinkie Pie.jpg",
+    Image: "Images/Ponies/F/Freedom Fighter Pinkie Pie.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Freedom Fighter Pinkie Pie",
@@ -3612,7 +3612,7 @@ export const cardsList = [
   },
   //Friendship
   {
-    Image: "Images/Ponies/F/Friendship.jpg",
+    Image: "Images/Ponies/F/Friendship.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Friendship",
@@ -3629,7 +3629,7 @@ export const cardsList = [
   },
   //Future Soarin, Overly Protective Boyfriend
   {
-    Image: "Images/Ponies/F/Future Soarin, Protective Boyfriend.jpg",
+    Image: "Images/Ponies/F/Future Soarin, Protective Boyfriend.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Future Soarin, Overly Protective Boyfriend",
@@ -3650,7 +3650,7 @@ export const cardsList = [
   //#region Pony - G
   //Gabby
   {
-    Image: "Images/Ponies/G/Gabby.jpg",
+    Image: "Images/Ponies/G/Gabby.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Gabby",
@@ -3667,7 +3667,7 @@ export const cardsList = [
   },
   //Game Master Critical Hit
   {
-    Image: "Images/Ponies/G/Game Master Critical Hit.jpg",
+    Image: "Images/Ponies/G/Game Master Critical Hit.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Game Master Critical Hit",
@@ -3684,7 +3684,7 @@ export const cardsList = [
   },
   //Game Show Host Makuru
   {
-    Image: "Images/Ponies/G/Game Show Host Makuru.jpg",
+    Image: "Images/Ponies/G/Game Show Host Makuru.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Game Show Host Makuru",
@@ -3701,7 +3701,7 @@ export const cardsList = [
   },
   //Geeky Inventor Starjax
   {
-    Image: "Images/Ponies/G/Geeky Inventor Starjax.jpg",
+    Image: "Images/Ponies/G/Geeky Inventor Starjax.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Geeky Inventor Starjax",
@@ -3718,7 +3718,7 @@ export const cardsList = [
   },
   //Generic Pony
   {
-    Image: "Images/Ponies/G/Generic Pony.jpg",
+    Image: "Images/Ponies/G/Generic Pony.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Generic Pony", 
@@ -3735,7 +3735,7 @@ export const cardsList = [
   },
   //Gilda
   {
-    Image: "Images/Ponies/G/Gilda.jpg",
+    Image: "Images/Ponies/G/Gilda.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Gilda",
@@ -3752,7 +3752,7 @@ export const cardsList = [
   },
   //Gleaming Shield
   {
-    Image: "Images/Ponies/G/Gleaming Shield.jpg",
+    Image: "Images/Ponies/G/Gleaming Shield.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Gleaming Shield",
@@ -3769,7 +3769,7 @@ export const cardsList = [
   },
   //Gleamy Dreams
   {
-    Image: "Images/Ponies/G/Gleamy Dreams.jpg",
+    Image: "Images/Ponies/G/Gleamy Dreams.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Gleamy Dreams",
@@ -3786,7 +3786,7 @@ export const cardsList = [
   },
   //Template
   {
-    Image: "Images/Ponies/G/Glittershell.jpg",
+    Image: "Images/Ponies/G/Glittershell.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Glitttershell",
@@ -3803,7 +3803,7 @@ export const cardsList = [
   },
   //Golden Gates, All-Around-Bestest Convention Mascot
   {
-    Image: "Images/Ponies/G/Golden Gates, All-Around-Bestest Convention Mascot.jpg",
+    Image: "Images/Ponies/G/Golden Gates, All-Around-Bestest Convention Mascot.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Golden Gates, All-Around-Bestest Convention Mascot",
@@ -3820,7 +3820,7 @@ export const cardsList = [
   },
   //Golden Tone
   {
-    Image: "Images/Ponies/G/Golden Tone.jpg",
+    Image: "Images/Ponies/G/Golden Tone.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Golden Tone",
@@ -3837,7 +3837,7 @@ export const cardsList = [
   },
   //Good King Sombra
   {
-    Image: "Images/Ponies/G/Good King Sombra.jpg",
+    Image: "Images/Ponies/G/Good King Sombra.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Good King Sombra",
@@ -3854,7 +3854,7 @@ export const cardsList = [
   },
   //Google Chrome Pony
   {
-    Image: "Images/Ponies/G/Google Chrome Pony.jpg",
+    Image: "Images/Ponies/G/Google Chrome Pony.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Google Chrome Pony", 
@@ -3871,7 +3871,7 @@ export const cardsList = [
   },
   //Gote
   {
-    Image: "Images/Ponies/G/Gote.jpg",
+    Image: "Images/Ponies/G/Gote.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Gote",
@@ -3888,7 +3888,7 @@ export const cardsList = [
   },
   //Granny Smith
   {
-    Image: "Images/Ponies/G/Granny Smith.jpg",
+    Image: "Images/Ponies/G/Granny Smith.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Granny Smith",
@@ -3905,7 +3905,7 @@ export const cardsList = [
   },
   //Greedy Batty Ignic Rhythm
   {
-    Image: "Images/Ponies/G/Greedy Batty Ignic Rhythm.jpg",
+    Image: "Images/Ponies/G/Greedy Batty Ignic Rhythm.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Greedy Batty Ignic Rhythm", 
@@ -3922,7 +3922,7 @@ export const cardsList = [
   },
   //Gunslinging Duo Scoutshine & Demo Reel
   {
-    Image: "Images/Ponies/G/Gunslinging Duo Scoutshine & Demo Reel.jpg",
+    Image: "Images/Ponies/G/Gunslinging Duo Scoutshine & Demo Reel.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Gunslinging Duo Scoutshine & Demo Reel",
@@ -3943,7 +3943,7 @@ export const cardsList = [
   //#region Pony - H
   //Handsome Sombra
   {
-    Image: "Images/Ponies/H/Handsome Sombra.jpg",
+    Image: "Images/Ponies/H/Handsome Sombra.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Handsome Sombra",
@@ -3960,7 +3960,7 @@ export const cardsList = [
   },
   //Hard Knock Dinky
   {
-    Image: "Images/Ponies/H/Hard Knock Dinky.jpg",
+    Image: "Images/Ponies/H/Hard Knock Dinky.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Hard Knock Dinky",
@@ -3977,7 +3977,7 @@ export const cardsList = [
   },
   //Head Nurse Redheart, Princess of Medicine
   {
-    Image: "Images/Ponies/H/Head Nurse Redheart, Princess of Medicine.jpg",
+    Image: "Images/Ponies/H/Head Nurse Redheart, Princess of Medicine.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Head Nurse Redheart, Princess of Medicine",
@@ -3994,7 +3994,7 @@ export const cardsList = [
   },
   //Heart Breaker Nightlight
   {
-    Image: "Images/Ponies/H/Heart Breaker Nightlight.jpg",
+    Image: "Images/Ponies/H/Heart Breaker Nightlight.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Heart Breaker Nightlight",
@@ -4011,7 +4011,7 @@ export const cardsList = [
   },
   //Heartless Dictator Rarity
   {
-    Image: "Images/Ponies/H/Heartless Dictator Rarity.jpg",
+    Image: "Images/Ponies/H/Heartless Dictator Rarity.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Heartless Dictator Rarity",
@@ -4028,7 +4028,7 @@ export const cardsList = [
   },
   //High Roller
   {
-    Image: "Images/Ponies/H/High Roller.jpg",
+    Image: "Images/Ponies/H/High Roller.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "High Roller",
@@ -4045,7 +4045,7 @@ export const cardsList = [
   },
   //Hitch Trailblazer
   {
-    Image: "Images/Ponies/H/Hitch Trailblazer.jpg",
+    Image: "Images/Ponies/H/Hitch Trailblazer.webp",
     Type: "Pony",
     MultiplePonies: "yes / true",
     Name: "Hitch Trailblazer",
@@ -4062,7 +4062,7 @@ export const cardsList = [
   },
   //Hodge Podge
   {
-    Image: "Images/Ponies/H/Hodge Podge.jpg",
+    Image: "Images/Ponies/H/Hodge Podge.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Hodge Podge",
@@ -4079,7 +4079,7 @@ export const cardsList = [
   },
   //Hogtied Qetesh
   {
-    Image: "Images/Ponies/H/Hogtied Qetesh.jpg",
+    Image: "Images/Ponies/H/Hogtied Qetesh.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Hogtied Qetesh",
@@ -4096,7 +4096,7 @@ export const cardsList = [
   },
   //Holder's Boulder
   {
-    Image: "Images/Ponies/H/Holder's Boulder.jpg",
+    Image: "Images/Ponies/H/Holder's Boulder.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Holder's Boulder",
@@ -4113,7 +4113,7 @@ export const cardsList = [
   },
   //Homage
   {
-    Image: "Images/Ponies/H/Homage.jpg",
+    Image: "Images/Ponies/H/Homage.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Homage",
@@ -4130,7 +4130,7 @@ export const cardsList = [
   },
   //Hondo Flanks
   {
-    Image: "Images/Ponies/H/Hondo Flanks.jpg",
+    Image: "Images/Ponies/H/Hondo Flanks.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Hondo Flanks",
@@ -4147,7 +4147,7 @@ export const cardsList = [
   },
   //Honorary Buffalo Flurry
   {
-    Image: "Images/Ponies/H/Honorary Buffalo Flurry.jpg",
+    Image: "Images/Ponies/H/Honorary Buffalo Flurry.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Honorary Buffalo Flurry",
@@ -4164,7 +4164,7 @@ export const cardsList = [
   },
   //Hot Anthro Pony Lady ZeeDee Scribblez
   {
-    Image: "Images/Ponies/H/Hot Anthro Pony Lady ZeeDee Scribblez.jpg",
+    Image: "Images/Ponies/H/Hot Anthro Pony Lady ZeeDee Scribblez.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Hot Anthro Pony Lady ZeeDee Scribblez",
@@ -4181,7 +4181,7 @@ export const cardsList = [
   },
   //Hot for Teacher Fireheart
   {
-    Image: "Images/Ponies/H/Hot For Teacher Fireheart.jpg",
+    Image: "Images/Ponies/H/Hot For Teacher Fireheart.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Hot for Teacher Fireheart",
@@ -4198,7 +4198,7 @@ export const cardsList = [
   },
   //Hypnotist Crescent Star
   {
-    Image: "Images/Ponies/H/Hypnotist Crescent Star.jpg",
+    Image: "Images/Ponies/H/Hypnotist Crescent Star.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Hypnotist Crescent Star",
@@ -4217,7 +4217,7 @@ export const cardsList = [
   //#region Pony - I
   //I.T. Pony Software Patch
   {
-    Image: "Images/Ponies/I/I.T. Pony Software Patch.jpg",
+    Image: "Images/Ponies/I/I.T. Pony Software Patch.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "I.T. Pony Software Patch",
@@ -4234,7 +4234,7 @@ export const cardsList = [
   },
   //Igneous Rock
   {
-    Image: "Images/Ponies/I/Igneous Rock.jpg",
+    Image: "Images/Ponies/I/Igneous Rock.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Igneous Rock",
@@ -4251,7 +4251,7 @@ export const cardsList = [
   },
   //Impy Three
   {
-    Image: "Images/Ponies/I/Impy Three.jpg",
+    Image: "Images/Ponies/I/Impy Three.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Impy Three",
@@ -4268,7 +4268,7 @@ export const cardsList = [
   },
   //In It to Win It Indigo Zap
   {
-    Image: "Images/Ponies/I/In It To Win It Indigo Zap.jpg",
+    Image: "Images/Ponies/I/In It To Win It Indigo Zap.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "In It to Win It Indigo Zap",
@@ -4285,7 +4285,7 @@ export const cardsList = [
   },
   //Incognito Shifting Sands
   {
-    Image: "Images/Ponies/I/Incognito Shifting Sands.jpg",
+    Image: "Images/Ponies/I/Incognito Shifting Sands.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Incognito Shifting Sands",
@@ -4302,7 +4302,7 @@ export const cardsList = [
   },
   //Inconvenient Trixie
   {
-    Image: "Images/Ponies/I/Inconvenient Trixie.jpg",
+    Image: "Images/Ponies/I/Inconvenient Trixie.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Inconvenient Trixie",
@@ -4319,7 +4319,7 @@ export const cardsList = [
   },
   //Inky Brushstroke
   {
-    Image: "Images/Ponies/I/Inky Brushstroke.jpg",
+    Image: "Images/Ponies/I/Inky Brushstroke.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Inky Brushstroke",
@@ -4336,7 +4336,7 @@ export const cardsList = [
   },
   //Instant Message
   {
-    Image: "Images/Ponies/I/Instant Message.jpg",
+    Image: "Images/Ponies/I/Instant Message.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Instant Message",
@@ -4353,7 +4353,7 @@ export const cardsList = [
   },
   //Instinct Follower Aeternalis Fuel
   {
-    Image: "Images/Ponies/I/Instinct Follower Aeternalis Fuel.jpg",
+    Image: "Images/Ponies/I/Instinct Follower Aeternalis Fuel.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Instinct Follower Aeternalis Fuel",
@@ -4370,7 +4370,7 @@ export const cardsList = [
   },
   //Internet Explorer Pony
   {
-    Image: "Images/Ponies/I/Internet Explorer Pony.jpg",
+    Image: "Images/Ponies/I/Internet Explorer Pony.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Internet Explorer Pony",
@@ -4387,7 +4387,7 @@ export const cardsList = [
   },
   //Iron Lady Diamond Tiara
   {
-    Image: "Images/Ponies/I/Iron Lady Diamond Tiara.jpg",
+    Image: "Images/Ponies/I/Iron Lady Diamond Tiara.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Iron Lady Diamond Tiara",
@@ -4404,7 +4404,7 @@ export const cardsList = [
   },
   //Iron Will
   {
-    Image: "Images/Ponies/I/Iron Will.jpg",
+    Image: "Images/Ponies/I/Iron Will.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Iron Will",
@@ -4421,7 +4421,7 @@ export const cardsList = [
   },
   //Isekai'd Human
   {
-    Image: "Images/Ponies/I/Isekai'd Human.jpg",
+    Image: "Images/Ponies/I/Isekai'd Human.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Isekai'd Human",
@@ -4430,7 +4430,7 @@ export const cardsList = [
     Timeline: "(None)",
     Keywords: "OC",
     Character: "(None)",
-    Power: "Chess Games of the Gods (Special): Isekai'd Human gains the name, symbols, and keywords of any Pony of your choice for as long as he's on the grid. This power cannot be copied. ",
+    Power: "Chess Games of the Gods (Special): Isekai'd Human gains the name, symbols, and keywords of any Pony of your choice for as long as he's on the grid. This power cannot be copied.",
     Flavor: "Griffin North sighed as he woke up, yet again in a bed that wasn't his own, with a distinct lack of opposable thumbs at the end of his limbs. \"I really need to look both ways before I cross the road more.\" - Griffin the Human",
     Set: "Card by Str8aura",
     Art: "Str8aura",
@@ -4440,7 +4440,7 @@ export const cardsList = [
   //#region Pony - J
   //Jam Vendor Eventide Blossom
   {
-    Image: "Images/Ponies/J/Jam Vendor Eventide Blossom.jpg",
+    Image: "Images/Ponies/J/Jam Vendor Eventide Blossom.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Jam Vendor Eventide Blossom" ,
@@ -4457,7 +4457,7 @@ export const cardsList = [
   },
   //Jim the Dog
   {
-    Image: "Images/Ponies/J/Jim The Dog.jpg",
+    Image: "Images/Ponies/J/Jim The Dog.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Jim the Dog" ,
@@ -4474,7 +4474,7 @@ export const cardsList = [
   },
   //Jubilant
   {
-    Image: "Images/Ponies/J/Jubilant.jpg",
+    Image: "Images/Ponies/J/Jubilant.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Jubilant" ,
@@ -4491,7 +4491,7 @@ export const cardsList = [
   },
   //Jumpin' Jack Flash Sentry
   {
-    Image: "Images/Ponies/J/Jumpin' Jack Flash Sentry.jpg",
+    Image: "Images/Ponies/J/Jumpin' Jack Flash Sentry.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Jumpin' Jack Flash Sentry",
@@ -4510,7 +4510,7 @@ export const cardsList = [
   //#region Pony - K
   //Kefentse
   {
-    Image: "Images/Ponies/K/Kefentse.jpg",
+    Image: "Images/Ponies/K/Kefentse.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Kefentse", 
@@ -4527,7 +4527,7 @@ export const cardsList = [
   },
   //Kefentse, Original Character
   {
-    Image: "Images/Ponies/K/Kefentse, Original Character.jpg",
+    Image: "Images/Ponies/K/Kefentse, Original Character.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Kefentse, Original Character",
@@ -4544,7 +4544,7 @@ export const cardsList = [
   },
   //Kettle Master
   {
-    Image: "Images/Ponies/K/Kettle Master.jpg",
+    Image: "Images/Ponies/K/Kettle Master.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Kettle Master" ,
@@ -4561,7 +4561,7 @@ export const cardsList = [
   },
   //King Aspen
   {
-    Image: "Images/Ponies/K/King Aspen.jpg",
+    Image: "Images/Ponies/K/King Aspen.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "King Aspen" ,
@@ -4578,7 +4578,7 @@ export const cardsList = [
   },
   //King Thorax
   {
-    Image: "Images/Ponies/K/King Thorax.jpg",
+    Image: "Images/Ponies/K/King Thorax.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "King Thorax" ,
@@ -4595,7 +4595,7 @@ export const cardsList = [
   },
   //King Vespid
   {
-    Image: "Images/Ponies/K/King Vespid.jpg",
+    Image: "Images/Ponies/K/King Vespid.webp",
     Type: "Pony",
     MultiplePonies: "No / False",   
     Name: "King Vespid" ,
@@ -4612,7 +4612,7 @@ export const cardsList = [
   },
   //Kirinu Leaves
   {
-    Image: "Images/Ponies/K/Kirinu Leaves.jpg",
+    Image: "Images/Ponies/K/Kirinu Leaves.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Kirinu Leaves" ,
@@ -4631,7 +4631,7 @@ export const cardsList = [
   //#region Pony - L
   //Lab Assistant Jaygor
   {
-    Image: "Images/Ponies/L/Lab Assistant Jaygor.jpg",
+    Image: "Images/Ponies/L/Lab Assistant Jaygor.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Lab Assistant Jaygor" ,
@@ -4648,7 +4648,7 @@ export const cardsList = [
   },
   //Lady Snow
   {
-    Image: "Images/Ponies/L/Lady Snow.jpg",
+    Image: "Images/Ponies/L/Lady Snow.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Lady Snow" ,
@@ -4665,7 +4665,7 @@ export const cardsList = [
   },
   //Ladykiller Gyro Tech
   {
-    Image: "Images/Ponies/L/Ladykiller Gyro Tech.jpg",
+    Image: "Images/Ponies/L/Ladykiller Gyro Tech.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Ladykiller Gyro Tech" ,
@@ -4682,7 +4682,7 @@ export const cardsList = [
   },
   //Láska
   {
-    Image: "Images/Ponies/L/Láska.jpg",
+    Image: "Images/Ponies/L/Láska.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Láska" ,
@@ -4699,7 +4699,7 @@ export const cardsList = [
   },
   //Lead Pony Lightning Dust
   {
-    Image: "Images/Ponies/L/Lead Pony Lightning Dust.jpg",
+    Image: "Images/Ponies/L/Lead Pony Lightning Dust.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Lead Pony Lightning Dust" ,
@@ -4716,7 +4716,7 @@ export const cardsList = [
   },
   //Level 1 Fluttershy
   {
-    Image: "Images/Ponies/L/Level 1 Fluttershy.jpg",
+    Image: "Images/Ponies/L/Level 1 Fluttershy.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Level 1 Fluttershy" ,
@@ -4733,7 +4733,7 @@ export const cardsList = [
   },
   //Lieutenant Biohazard Skies
   {
-    Image: "Images/Ponies/L/Lieutenant Biohazard Skies.jpg",
+    Image: "Images/Ponies/L/Lieutenant Biohazard Skies.webp",
     Type: "Pony",
     MultiplePonies: "No / False",  
     Name: "Lieutenant Biohazard Skies" ,
@@ -4750,7 +4750,7 @@ export const cardsList = [
   },
   //Little Helper Ginger Snap
   {
-    Image: "Images/Ponies/L/Little Helper Ginger Snap.jpg",
+    Image: "Images/Ponies/L/Little Helper Ginger Snap.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Little Helper Ginger Snap" ,
@@ -4767,7 +4767,7 @@ export const cardsList = [
   },
   //Littlepip
   {
-    Image: "Images/Ponies/L/Littlepip.jpg",
+    Image: "Images/Ponies/L/Littlepip.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Littlepip" ,
@@ -4784,7 +4784,7 @@ export const cardsList = [
   },
   //Littlepip, Wasteland Survivor
   {
-    Image: "Images/Ponies/L/Littlepip, Wasteland Survivor.jpg",
+    Image: "Images/Ponies/L/Littlepip, Wasteland Survivor.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Littlepip, Wasteland Survivor" ,
@@ -4801,7 +4801,7 @@ export const cardsList = [
   },
   //Logic Gate
   {
-    Image: "Images/Ponies/L/Logic Gate.jpg",
+    Image: "Images/Ponies/L/Logic Gate.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Logic Gate" ,
@@ -4818,7 +4818,7 @@ export const cardsList = [
   },
   //Lora Ipsa, Typographical Wizard
   {
-    Image: "Images/Ponies/L/Lora Ipsa, Typographical Wizard.jpg",
+    Image: "Images/Ponies/L/Lora Ipsa, Typographical Wizard.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Lora Ipsa, Typographical Wizard",
@@ -4835,7 +4835,7 @@ export const cardsList = [
   },
   //Lotus Heat & Petal Spark
   {
-    Image: "Images/Ponies/L/Lotus Heat & Petal Spark.jpg",
+    Image: "Images/Ponies/L/Lotus Heat & Petal Spark.webp",
     Type: "Pony",
     MultiplePonies: "Yes / True",
     Name: "Lotus Heat & Petal Spark" ,
@@ -4852,7 +4852,7 @@ export const cardsList = [
   },
   //Lotus, Spa Expert
   {
-    Image: "Images/Ponies/L/Lotus, Spa Expert.jpg",
+    Image: "Images/Ponies/L/Lotus, Spa Expert.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Lotus, Spa Expert" ,
@@ -4869,7 +4869,7 @@ export const cardsList = [
   },
   //Lovestruck Celestia
   {
-    Image: "Images/Ponies/L/Lovestruck Celestia.jpg",
+    Image: "Images/Ponies/L/Lovestruck Celestia.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Lovestruck Celestia" ,
@@ -4886,7 +4886,7 @@ export const cardsList = [
   },
   //Luca
   {
-    Image: "Images/Ponies/L/Luca.jpg",
+    Image: "Images/Ponies/L/Luca.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Luca" ,
@@ -4903,7 +4903,7 @@ export const cardsList = [
   },
   //Luna the Punisher
   {
-    Image: "Images/Ponies/L/Luna the Punisher.jpg",
+    Image: "Images/Ponies/L/Luna the Punisher.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Luna the Punisher", 
@@ -4920,7 +4920,7 @@ export const cardsList = [
   },
   //Luna, Princess's Guide
   {
-    Image: "Images/Ponies/L/Luna, Princess's Guide.jpg",
+    Image: "Images/Ponies/L/Luna, Princess's Guide.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Luna, Princess's Guide",
@@ -4937,7 +4937,7 @@ export const cardsList = [
   },
   //Luna, Queen of the Bats
   {
-    Image: "Images/Ponies/L/Luna, Queen Of The Bats.jpg",
+    Image: "Images/Ponies/L/Luna, Queen Of The Bats.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Luna, Queen of the Bats" ,
@@ -4954,7 +4954,7 @@ export const cardsList = [
   },
   //Luna, Scourge of Equestria
   {
-    Image: "Images/Ponies/L/Luna, Scourge Of Equestria.jpg",
+    Image: "Images/Ponies/L/Luna, Scourge Of Equestria.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Luna, Scourge of Equestria",
@@ -4971,7 +4971,7 @@ export const cardsList = [
   },
   //Lunar Guard Frank
   {
-    Image: "Images/Ponies/L/Lunar Guard Frank.jpg",
+    Image: "Images/Ponies/L/Lunar Guard Frank.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Lunar Guard Frank" ,
@@ -4988,7 +4988,7 @@ export const cardsList = [
   },
   //Lunar Loyalist Midnight Blossom
   {
-    Image: "Images/Ponies/L/Lunar Loyalist Midnight Blossom.jpg",
+    Image: "Images/Ponies/L/Lunar Loyalist Midnight Blossom.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Lunar Loyalist Midnight Blossom" ,
@@ -5005,7 +5005,7 @@ export const cardsList = [
   },
   //Lunar Overlord Twilight
   {
-    Image: "Images/Ponies/L/Lunar Overlord Twilight.jpg",
+    Image: "Images/Ponies/L/Lunar Overlord Twilight.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Lunar Overlord Twilight",
@@ -5022,7 +5022,7 @@ export const cardsList = [
   },
   //Lyra Heartstrings
   {
-    Image: "Images/Ponies/L/Lyra Heartstrings.jpg",
+    Image: "Images/Ponies/L/Lyra Heartstrings.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Lyra Heartstrings" ,
@@ -5040,7 +5040,911 @@ export const cardsList = [
 
 
   //#endregion
-
+  //#region Pony - M
+  //Magical Maestro Pinkie Pie
+  {
+    Image: "Images/Ponies/M/Magical Maestro Pinkie Pie.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Magical Maestro Pinkie Pie" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Mane 6, RPG",
+    Character: "Pinkie Pie",
+    Power: "Buffing the Party (Draw): You may draw 1 card from the Ship or Pony deck.",
+    Flavor: "\"Run, run, run to the exit!\" sang Pinkie cheerfully, hopping along and somehow dodging every piece of falling debris without trying. The rest of the party was in a mad scramble, but they couldn't deny that her cheerful melody helped. - The Bloody Spires of X'natka'rak",
+    Set: "Dungeon Delver" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.4tjvehpvpt5v"
+  },
+  //Mahou Shoujo Derpy
+  {
+    Image: "Images/Ponies/M/Mahou Shoujo Derpy.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Mahou Shoujo Derpy" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Derpy Hooves",
+    Character: "Derpy Hooves",
+    Power: "Magical Girl Wand Activation! Oops... (Special): If there are cards in the Pony discard pile, shuffle them and swap them with the Pony deck. Do the same for the Ship deck. Then discard all the active Goals and draw an equal number of Goals to replace them. This power cannot be copied.",
+    Flavor: "With the power of the magical wand, though, she wasn't just a clumsy mailpony with an eye problem! She was SOMEPONY! - Cherry Blossoms Underhoof, Chapter 5",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.t1xdbuea1tar"
+  },
+  //Mailmare of Dizzy Frizzy
+  {
+    Image: "Images/Ponies/M/Mailmare Of Dizzy Frizzy.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Mailmare of Dizzy Frizzy" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Derpy Hooves, RPG" ,
+    Character: "Derpy Hooves",
+    Power: "Seal of Safe Passage (Special): While this card is in your hand, you may put a Pony card from the grid on the bottom of the Pony deck and play this card in its place.",
+    Flavor: "\"Let my bag be as light as your mane, and my packages as heavy as your heart is with love. Carry my wings with speed expedited. Through rain, sleet, or snow, may I deliver messages safely to every box and doorstep. The heavens certify your name eternal.\" - The Mailmare's Prayer",
+    Set: "To: Dizzy, From: Ithry" ,
+    Art: "Arcadian Phoenix" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.8ens3zrv3xic"
+  },
+  //Major General Dash
+  {
+    Image: "Images/Ponies/M/Major General Dash.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Major General Dash" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "Dystopian Future",
+    Keywords: "Mane 6, Rainbow Dash, Villain",
+    Character: "Rainbow Dash",
+    Power: "Surgical Strike (New Goal): You may discard 1 active Goal and draw 1 new Goal to replace it." ,
+    Flavor: "\"Are the missiles loaded?\" Rainbow Dash asked sharply. \"Ready, ma'am,\" her lieutenant replied smartly. \"Good. Then fire! And let slip the mares of war.\" - Of Ponies and Peril, Chapter 68",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.tvsf5a474rvl"
+  },
+  //Major General Dash: Hug Inspector
+  {
+    Image: "Images/Ponies/M/Major General Dash_ Hug Inspector.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Major General Dash: Hug Inspector",
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "Dystopian Future",
+    Keywords: "G3, Rainbow Dash, Villain" ,
+    Character: "Rainbow Dash",
+    Power: "Surgical Precision (New Goal): You may discard 1 active Goal and draw 1 new Goal to replace it.",
+    Flavor: "\"Are the parameters met, darling?\" Rainbow Dash asked sharply. \"Met, ma'am,\" her lieutenant replied smartly, adjusting his hooves around his partner. \"Good. Then hug! And let slip the mares of love.\" - Of Ponies and Parties, Chapter 68",
+    Set: "New New Core" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.4pdg00xs5fdx"
+  },
+  //Makaroni
+  {
+    Image: "Images/Ponies/M/Makaroni.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Makaroni" ,
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Draft Horses, G5, OC",
+    Character: "Makaroni" ,
+    Power: "It's Called the Brighthouse (Draw): You may draw 1 card from the Ship or Pony deck." ,
+    Flavor: "\"I know the lore; I'm the guy with the scriptures. The G5 prophet!\" - Makaryo Artists Draw Crazy Moments from My Little Pony G5",
+    Set: "youtube.com/@DraftHorses" ,
+    Art: "Makaryo" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.w7mf545lh12t"
+  },
+  //Makuru
+  {
+    Image: "Images/Ponies/M/Makuru.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Makuru" ,
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "OC, Zebra",
+    Character: "Makuru" ,
+    Power: "Poison Joke Draught (Special): You may choose a Pony card that is shipped with [Makuru]. That Pony card becomes the gender or species of your choice until the end of your turn. This power cannot affect Changelings.",
+    Flavor: "\"I've got it!\" he shouted, grabbing a bottle of dried petals off the shelf and dumping its contents into the cauldron. \"Neverroot and shyblossom! That much concentrated flightiness is sure to work!\" - The Alchemist's Apprentice",
+    Set: "No Holds Barred: Card by Makuru" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.ff0bxt3mc3vt"
+  },
+  //Mango Enthusiast Jasmine
+  {
+    Image: "Images/Ponies/M/Mango Enthusiast Jasmine.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Mango Enthusiast Jasmine" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "Dystopian Future",
+    Keywords: "Batpony, Mango, OC",
+    Character: "Jasmine" ,
+    Power: "For the Love of Fruit (Special): You may choose a Pony card on the shipping grid. That Pony card gains the Mango keyword until the end of your turn.",
+    Flavor: "\"Je suis une mangue!\" - Corbeille de Fruits",
+    Set: "Nocturnal Adventures" ,
+    Art: "Koonzy" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.4ae4449f3xsd"
+  },
+  //Manyara
+  {
+    Image: "Images/Ponies/M/Manyara.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Manyara" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "Abada, Elder, OC",
+    Character: "Manyara" ,
+    Power: "Wishmaster (Special): You may achieve any active Goal regardless of its requirements. If you do, remove Manyara from the grid and place her beneath that achieved Goal. You can no longer achieve Goals with the same point value as the Goal on top of Manyara. During your turn, you may discard Manyara and the Goal on top of her to end this effect. This power cannot be copied.",
+    Flavor: "\"Clearly, you know what it is you want, my dear. But nothing comes without a price in life, I fear.\" She filled two porcelain cups with tea. \"What would you exchange for your heart's desires?\" - Wayward Wishes",
+    Set: "Gracious Givers Set 1" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.isg51e7qrtrg"
+  },
+  //MaRe2-D2
+  {
+    Image: "Images/Ponies/M/MaRe2-D2.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "MaRe2-D2" ,
+    Gender: "Masc",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "Droid, OC" ,
+    Character: "MaRe2-D2" ,
+    Power: "You're My Only Hope (New Goal): You may discard 1 active Goal and draw 1 new Goal to replace it.",
+    Flavor: "C3-PONE paced back and forth as the desert stretched on for miles. He had a confession. He could only hope that it did not go unrequited. - Nuts and Jolts, Chapter 4",
+    Set: "Star Mares 2016",
+    Art: "MidnightPremiere" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.uw0hjt6khl7s"
+  },
+  //Marionette Lulamoon
+  {
+    Image: "Images/Ponies/M/Marionette Lulamoon.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Marionette Lulamoon" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "OC, Villain",
+    Character: "Marionette Lulamoon",
+    Power: "A Collector of Hearts (Special): You may look at another player's hand.",
+    Flavor: "\"Want to know something? Since the day I was born, I could see different ponies' hearts. They all burn like flames, but they have different colors and intensities. They look different depending on the pony. And yours is a truly evil heart.\" - My Little Pony The Movie: The Death Of Trixie Lulamoon",
+    Set: "Tamersverse" ,
+    Art: "Tamers12345" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.wjiui2t5ehqp"
+  },
+  //Marionette Lulamoon, Voice of Feminism
+  {
+    Image: "Images/Ponies/M/Marionette Lulamoon, Voice of Feminism.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Marionette Lulamoon, Voice of Feminism" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Hero, OC",
+    Character: "Marionette Lulamoon",
+    Power: "Girl Power (Special): You may draw cards from the Ship and/or Pony decks equal to the number of [Femme] Ponies on the grid minus the number of [Masc] Ponies on the grid. This power cannot be copied.",
+    Flavor: "\"How does it make you feel that every time you try to silence us, our voices only grow louder like a chorus?\" - My Little Pony: Trixie Meets Twilight's Parents And Immediately Regrets It...",
+    Set: "Tamersverse" ,
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.68flhkqs12k7"
+  },
+  //Marionette Lulamoon, Voice of Reason
+  {
+    Image: "Images/Ponies/M/Marionette Lulamoon, Voice of Reason.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Marionette Lulamoon, Voice of Reason",
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "OC",
+    Character: "Marionette Lulamoon",
+    Power: "This World Deserves to Live (Special): Return any number of Ship and/or Pony cards that were discarded this turn to the grid, arranged in any way you choose. Those cards' powers do not activate. This power cannot be copied.",
+    Flavor: "\"I don't want some fake life. I want to live in Trixie's world, and I want to live in it with you.\" - MY LITTLE PONY - THE ABYSS",
+    Set: "Tamersverse" ,
+    Art: "Tamers12345" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.f2q7d3r7j9mk"
+  },
+  //Marionette, Compassionate Beyond Her Years
+  {
+    Image: "Images/Ponies/M/Marionette, Compasionate Beyond Her Years.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Marionette, Compassionate Beyond Her Years",
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Marionette Lulamoon, OC",
+    Character: "Marionette Lulamoon",
+    Power: "I Cannot Accept That Offer (Special): Marionette, Compassionate Beyond Her Years cannot become an [Alicorn].",
+    Flavor: "\"I'm afraid agreeing to those terms would one day result in me standing over the graves of the ones I care about, and that scares me more than dying ever could.\" - MY LITTLE PONY - THE ABYSS",
+    Set: "Tamersverse" ,
+    Art: "Tamers12345" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.a1kbirbfg844"
+  },
+  //Maud Pie Really Likes Rocks
+  {
+    Image: "Images/Ponies/M/Maud Pie Really Likes Rocks.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Maud Pie Really Likes Rocks",
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "(None)",
+    Character: "Maud Pie",
+    Power: "Rock Poetry (Special): Maud Pie Really Likes Rocks is not affected by Replace or Swap powers.",
+    Flavor: "Rocks. Gray. Bleak. Rocks. Forever unchanging. Rocks. Hard. Perfect. Rocks. Inside me. In my soul. Rocks. After we're dead. After we've sown death into the soil. Rocks. - An excerpt from a ‘94 Canterlot High poetry slam",
+    Set: "2014 Con Exclusives",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.7bajt19ftwgy"
+  },
+  //MBA Apple Bloom
+  {
+    Image: "Images/Ponies/M/MBA Apple Bloom.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "MBA Apple Bloom" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Apple, CMC, Uni",
+    Character: "Apple Bloom",
+    Power: "Economic Budget Analysis (Search): You may search the Ship or Pony discard pile for 1 card of your choice and put it into your hand. If that card is still in your hand at the end of your turn, discard it.",
+    Flavor: "\"At nine bits gross, the whole package obviously falls apart,\" Apple Bloom explained as patiently as she could manage, \"because the net is half a bit and nobody will look twice at investing.\" She wondered how it was possible for a pony this smart to be this bad at business. - The Cold Budget Equations",
+    Set: "Ponyville University" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.9vfjl61syya9"
+  },
+  //Measuruler
+  {
+    Image: "Images/Ponies/M/Measuruler.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Measuruler" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "OC",
+    Character: "Measuruler" ,
+    Power: "Bow Down to Your Ruler (Special): For each of Measuruler's sides that does not have a Ship card attached to it, attach the top card of the Ship deck to that side. Then for each exposed Ship card attached to Measuruler, play the top card of the Pony deck onto that Ship card. Those cards' powers do not activate." ,
+    Flavor: "\"Master! Apprentice! Heartborne, 7th Seeker! Warrior! Disciple! In me, the Wishmaster!\" - Rule of Law",
+    Set: "Card by Bobby Joe Dudley" ,
+    Art: "Viva Reverie" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.hhxzl0lgcjyc"
+  },
+  //Meet-Cute Spike
+  {
+    Image: "Images/Ponies/M/Meet-Cute Spike.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Meet-Cute Spike" ,
+    Gender: "Masc, Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Dragon",
+    Character: "Spike",
+    Power: "Swear We Kissed (Special): Meet-Cute Spike may count as either [Masc] or [Femme] for all Goals, Ships, and powers.",
+    Flavor: "\"What... do you think?\" Twilight bit her lip. Her unmatched love and care for Spike, as well as the fact that this was an act of rebellion against a fashion designer, was all that kept her from admitting that their outfit looked like a grape lemonade had thrown up on them. - Nonexistent Meet-Cute: The Audio Play" ,
+    Set: "Card by Str8aura" ,
+    Art: "Str8aura" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.ursadevido9h"
+  },
+  //Merriweather
+  {
+    Image: "Images/Ponies/M/Merriweather.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Merriweather" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "OC",
+    Character: "Merriweather" ,
+    Power: "Unfairly Sturdy (Special): Whenever Merriweather is attached to a Love Poison, discard that card.",
+    Flavor: "She had a lot in common with the coffee she served. Ample portions, strong enough to knock you on your flank, and wonderful to wake up to or keep you going late into the night. - Coffee, Tea, or Me?",
+    Set: "Card by MerriAuthor" ,
+    Art: "MerriAuthor" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.28ru8abt8g1y"
+  },
+  //Mew Cherrychanga
+  {
+    Image: "Images/Ponies/M/Mew Cherrychanga.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Mew Cherrychanga" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Hero, Mane 6, Pinkie Pie" ,
+    Character: "Pinkie Pie",
+    Power: "Ribbon Cherrychanga Surprise (Special): Play a Ship card from the top of the Ship deck between each pair of adjacent Pony cards on the grid that are not shipped. Those Ship cards' powers do not activate. This power cannot be copied.",
+    Flavor: "\"‘For Equestria's Future, I'll Serve You!' No, too original! How about, ‘Mew Mew Service, Mew Mew Grace, Mew Mew Pastry in Your Face!' Too dubbed! What if I said something that had nothing to do with anything! ‘Guardian Ponies and Caretakers of Equestria, Ready!' Yeah, that's perfect!\" - Ponyville Mew Mew",
+    Set: "Magical Mares" ,
+    Art: "BefishProduction",
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.ccsa0fx3nwvv"
+  },
+  //Milky Way
+  {
+    Image: "Images/Ponies/M/Milky Way.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Milky Way",
+    Gender: "Femme",
+    Species: "Changeling",
+    Timeline: "(None)",
+    Keywords: "Draft Horses, OC",
+    Character: "Milky Way",
+    Power: "Is That a Homestuck Reference? (Shapeshift): Milky Way gains the name, symbols, and keywords of any [Femme] Pony of your choice until the end of your turn. This power also activates when Milky Way is moved to a new place on the grid. This power cannot be copied.",
+    Flavor: "\"Did you guys watch the latest New Testament Direct?\" - pastacrylic Artists Play Character Design Telephone",
+    Set: "youtube.com/@DraftHorses" ,
+    Art: "pastacrylic" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.jlmhx9e5hr4i"
+  },
+  //Mina
+  {
+    Image: "Images/Ponies/M/Mina.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Mina" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Dragon",
+    Character: "Mina" ,
+    Power: "Fillydelphia Fandango (Swap): You may swap 2 Pony cards on the shipping grid.",
+    Flavor: "At first, she was just a fandragon of the princess of the night. But as the days went by, it matured like a fine wine, becoming something deeper, something greater, something... irresistible. She would get Luna's attention... even if she had to start a war to do it. - The Great Dragon Uprising",
+    Set: "Panel of Ponies" ,
+    Art: "mellowhen" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.lda8i83y25u0"
+  },
+  //Minty
+  {
+    Image: "Images/Ponies/M/Minty.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Minty" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "G3",
+    Character: "Minty" ,
+    Power: "Misplaced Christmas... Again (Special): Swap the Start card with another Pony card on the shipping grid." ,
+    Flavor: "\"Oh no!\" Minty gasped, holding on tight to the falling border of her card. \"Not again! Socks can't fix this one!\" - Sock to the Sock",
+    Set: "New New Core" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.kl1cgeqcxex7"
+  },
+  //Mirthful Merchant Apple Bloom
+  {
+    Image: "Images/Ponies/M/Mirthful Merchant Apple Bloom.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Mirthful Merchant Apple Bloom", 
+    Gender: "Femme",
+    Species: "Earth Pony" ,
+    Timeline: "(None)",
+    Keywords: "Apple, CMC",
+    Character: "Apple Bloom",
+    Power: "Buy Some Apples! (Special): You may search the Pony deck for 1 Pony card with the Apple keyword and put it into your hand. Then you may discard 1 of your achieved Goals to repeat this power. Shuffle the Pony deck afterwards. If any of the cards you searched are still in your hand at the end of your turn, discard them. This power cannot be copied.",
+    Flavor: "The apples sat before her as all apples did, and ever would. They glinted slightly in the light, their skin reflecting a bright red imitation of the world. But what of the world? It did not exist, and never would unless Apple Bloom went out to meet it. No. For now, the world consisted of her. And the apples. - Apple Bloom Eats Apples",
+    Set: "Made Our Mark" ,
+    Art: "Arcadian Phoenix" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.1necqgmsw0v3"
+  },
+  //Mistress of Equality Starlight Glimmer
+  {
+    Image: "Images/Ponies/M/Mistress Of Equality Starlight Glimmer.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Mistress of Equality Starlight Glimmer" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "Villain",
+    Character: "Starlight Glimmer",
+    Power: "If You Never Dream (Special): Mistress of Equality Starlight Glimmer is not affected by Replace powers. As long as Mistress of Equality Starlight Glimmer is on the grid, all active Goals are worth the same number of points as the active Goal with the lowest point value.",
+    Flavor: "\"Mhm,\" Starlight said cheerfully, phone to her ear. \"Yes, that's right! We're equal opportunity shippers here. No ship too strange, no relationship too...\" She halted, then narrowed her eyes. \"Well, except that. That one's just creepy.\" - Shipfic Elite Omake",
+    Set: "2015 Con Exclusives" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.h8m1tq2d2ro"
+  },
+  //MLG Pro Button Mash
+  {
+    Image: "Images/Ponies/M/MLG Pro Button Mash.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "MLG Pro Button Mash" ,
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Dropout, Gamer",
+    Character: "Button Mash",
+    Power: "Computer Crash (Special): Starting with you, each player in turn order must discard their hand and draw a number of cards from the Ship and/or Pony decks equal to the number of cards they discarded. This power cannot be copied.",
+    Flavor: "Button Mash slammed his Mountain Dew against his battlestation and settled back into his customized gaming chair. From up the basement steps, he heard his mother's voice: \"Time for dinner! Also, do you have any laundry?\" \"Not now, Mom,\" he called. \"I'm streaming Canterstrike!\" - Headshot to the Heart",
+    Set: "2015 Workshop Cards" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.1ucavec8a6pm"
+  },
+  //Moe Fluttershy
+  {
+    Image: "Images/Ponies/M/Moe Fluttershy.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Moe Fluttershy" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Mane 6",
+    Character: "Fluttershy" ,
+    Power: "Transfer Student (Swap): You may swap 2 Pony cards on the shipping grid.",
+    Flavor: "\"O... oh, sempai,\" Fluttershy stammered. \"I d... didn't even know you knew my name...\" - Cherry Blossoms Underhoof, Chapter 1",
+    Set: "Core Deck",
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.f8yuhy14wham"
+  },
+  //Moon Moon!
+  {
+    Image: "Images/Ponies/M/Moon Moon!.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Moon Moon!" ,
+    Gender: "Masc",
+    Species: "Pegasus",
+    Timeline: "Dystopian Future",
+    Keywords: "Batpony, OC",
+    Character: "Moon Moon",
+    Power: "Shrug It Off (Search): You may search the Ship or Pony discard pile for 1 card of your choice and put it into your hand. If that card is still in your hand at the end of your turn, discard it.",
+    Flavor: "\"For the moon!\" - Messenger of the Moon",
+    Set: "Nocturnal Adventures" ,
+    Art: "Koonzy" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.kx6pn8avn72z"
+  },
+  //Morning Glory
+  {
+    Image: "Images/Ponies/M/Morning Glory.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Morning Glory" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "Dystopian Future",
+    Keywords: "OC, Wastelander",
+    Character: "Morning Glory",
+    Power: "Smart Scavenging (Special): Look at the top 2 cards of the Ship and/or Pony decks. Put 1 of those cards into your hand and discard the other.",
+    Flavor: "It wasn't so much that she was \"mad\" at Blackjack as it was that the reckless unicorn needed to be taught a lesson. Punished. Disciplined. Glory shifted in her seat, aware of how tight her clothes suddenly felt... - Fallout: Equestria, Expanded Horizons",
+    Set: "WEB CARD" ,
+    Art: "Boiler3" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.fzli9wy9v9m2"
+  },
+  //Mortal Celestia
+  {
+    Image: "Images/Ponies/M/Mortal Celestia.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Mortal Celestia" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "Dystopian Future",
+    Keywords: "Elder, Princess",
+    Character: "Celestia" ,
+    Power: "Plans Unravel (Replace): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place.",
+    Flavor: "\"No... NO!\" cried Celestia as she looked down... no... UP at Rarity. \"You wouldn't…\" Rarity laughed coldly. \"Ah, but I already have. Farewell... Your Highness.\" Her laughter echoed through the dungeon. Celestia was powerless to stop it. - Of Ponies and Peril, Chapter 1",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.io3bbswfp6ec"
+  },
+  //Mother Halfmoon
+  {
+    Image: "Images/Ponies/M/Mother Halfmoon.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Mother Halfmoon" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Batpony, OC",
+    Character: "Mother Halfmoon",
+    Power: "Mother Knows Best (Special): While this card is in your hand, when another player plays a Pony card onto the grid, you may immediately discard that Pony card without its power activating and replace it with Mother Halfmoon.",
+    Flavor: "\"I do not approve of this.\" - Maternal Instincts",
+    Set: "Nocturnal Adventures" ,
+    Art: "Koonzy" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.7fxbt8ykwxxp"
+  },
+  //Mr. Cake
+  {
+    Image: "Images/Ponies/M/Mr. Cake.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Mr. Cake" ,
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "(None)",
+    Character: "Mr. Cake",
+    Power: "On The House (Draw): You may draw 1 card from the Ship or Pony deck.",
+    Flavor: "They were a blur, a single eight-hoofed blur in the kitchen. It was beautiful; it was terrible. Pinkie and Twilight watched in awe. - A Day At Sugar Cube Corner",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.7xnm3lwxp3ls"
+  },
+  //Mrs. Cake
+  {
+    Image: "Images/Ponies/M/Mrs. Cake.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Mrs. Cake" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "(None)",
+    Character: "Mrs. Cake",
+    Power: "Baker's Dozen (Draw): You may draw 1 card from the Ship or Pony deck.",
+    Flavor: "Sugar vanished into mixing bowls. Mixing bowls emptied into molds. Ovens latched and unlatched. Cake boxes filled. The deadline loomed, but the dance continued. - A Day At Sugar Cube Corner",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.ajwglu93zi6z"
+  },
+  //Mrs. Robinson Cheerilee
+  {
+    Image: "Images/Ponies/M/Mrs. Robinson Cheerilee.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Mrs. Robinson Cheerilee" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "(None)",
+    Character: "Cheerilee" ,
+    Power: "Not Again (Special): Whenever Mrs. Robinson Cheerilee is shipped with a Pony card with the PCC and/or Uni keyword, discard her from the shipping grid." ,
+    Flavor: "NO. NO. NO NO NO NO NO. ABSOLUTELY NOT. NO. - Unknown",
+    Set: "Ponyville University" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.ez62riick7ps"
+  },
+  //Multiverse Traveler Sunset
+  {
+    Image: "Images/Ponies/M/Multiverse Traveler Sunset.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Multiverse Traveler Sunset" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "Dystopian Future",
+    Keywords: "Sunset Shimmer" ,
+    Character: "Sunset Shimmer",
+    Power: "Mobius Double Reacharound (Special): Twice during the game, the player who played Multiverse Traveler Sunset onto the grid may swap her with another Pony card that was just played onto the grid.",
+    Flavor: "\"By returning to Equestria Prime, the force of our quantum foam leap will remerge the two worlds, healing all the casualties of the Great Extinction of 2204...\" Sunset buried her head in her hands. \"Celestia, what am I talking about? None of those are words!\" - Dimensional Duo",
+    Set: "Card by Str8aura" ,
+    Art: "Str8aura" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.wr1xpqynukei"
+  },
+  //Musical Major Sweetie Belle
+  {
+    Image: "Images/Ponies/M/Musical Major Sweetie Belle.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Musical Major Sweetie Belle" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "CMC, Uni",
+    Character: "Sweetie Belle",
+    Power: "Moving Melody (Swap): You may swap 2 Pony cards on the shipping grid.",
+    Flavor: "Sweetie Belle was working the house lights herself tonight, as she had every night for the past few weeks. Rehearsing in secret was obviously necessary for what she had planned, although she did miss having a few rapt sets of ears to appreciate her talents. - Emerging Harmony" ,
+    Set: "Ponyville University" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.dn4ffvy8c2nz"
+  },
+  //#endregion
+  //#region Pony - N
+  //Neighson Voorhooves
+  {
+    Image: "Images/Ponies/N/Neighson Voorhooves.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Neighson Voorhooves",
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "OC, Villain",
+    Character: "Neighson Voorhooves",
+    Power: "Not My First Time (Special): As long as Neighson Voorhooves is on the grid, at the end of each player's turn, that player must discard a Pony card other than Neighson Voorhooves from the shipping grid.",
+    Flavor: "He had crossed forests, cities, even the depths of outer space. There was nothing that would stop him from getting to the one he loves. - Anything for You",
+    Set: "Card by Glitchen" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.5td5rzj2n62j"
+  },
+  //Nerdlord Beebee
+  {
+    Image: "Images/Ponies/N/Nerdlord Beebee.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Nerdlord Beebee" ,
+    Gender: "Masc, Femme",
+    Species: "Changeling",
+    Timeline: "(None)",
+    Keywords: "Nerd, OC",
+    Character: "Beebee" ,
+    Power: "This card may count as either [Masc] or [Femme] for all Goals, Ships, and powers. What Has Science Done?! (Special): You may discard all active Goals and draw an equal number of Goals to replace them. This power cannot be copied.",
+    Flavor: "\"Max, take a letter!\" the small butt-winged changeling chimed as her robotic assistant sprang to life. \"Dear Princess Luna, my studies into the safe extraction of love have proven most illuminating. Of the many methods tested, the mares seem to enjoy this newest one the most. The stallions, however... not so much.\" - Strange Attractions",
+    Set: "Card by BatPonyEcho" ,
+    Art: "KattOtter" ,
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.qoknf5kvzwp3"
+  },
+  //Niche Internet Microcelebrity Punkitt
+  {
+    Image: "Images/Ponies/N/Niche Internet Microcelebrity Punkitt.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Niche Internet Microcelebrity Punkitt",
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "Draft Horses, OC",
+    Character: "Punkitt, Star Magnolia",
+    Power: "Punkitt Pronouns Direct (Special): You may choose 3 Pony cards on the shipping grid. Those Pony cards become the gender of your choice until the end of your turn.",
+    Flavor: "\"I am the most powerful horse bitch on this planet.\" - Punkitt Artists Draw Random My Little Pony Ships",
+    Set: "youtube.com/@DraftHorses" ,
+    Art: "Timsplosion" ,
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.fdhy5b7xn6mm"
+  },
+  //Night Light
+  {
+    Image: "Images/Ponies/N/Night Light.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Night Light" ,
+    Gender: "Masc",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "(None)",
+    Character: "Night Light",
+    Power: "Post-Graduate Math Classes? (Draw): You may draw 1 card from the Ship or Pony deck.",
+    Flavor: "Night Light gaped at the open book open on the table. This is confusing! It is so high level. How does his brilliant daughter learn all of this calculus? She is only fourth grade! Wow!!! He is very amaized. - Twilight's Riting Jernal Voluum 12",
+    Set: "Hearth's Warming" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.i6hgdgqez0zk"
+  },
+  //Night Watch du Coeur
+  {
+    Image: "Images/Ponies/N/Night watch Du Coeur.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Night Watch du Coeur",
+    Gender: "Masc",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "OC, Royal Guard",
+    Character: "Night Watch",
+    Power: "Under Lock and Key (Special): Pony cards that are shipped with Night Watch du Coeur cannot be discarded from the grid by powers." ,
+    Flavor: "Night Watch scoffed when the new orders came in. Working at a hospital was the most boring assignment on the planet. He thought he would hate it, at least until he saw the light blue nurse unicorn who would be his coworker. \"This might not be so bad,\" he thought to himself as he made an appointment to have a \"checkup.\" - Symptoms of Love",
+    Set: "Gracious Givers Set 1" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.oax7mamz3jp5"
+  },
+  //Nightmare Applejack
+  {
+    Image: "Images/Ponies/N/Nightmare Applejack.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Nightmare Applejack" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Apple, Mane 6, Nightmare, Villain" ,
+    Character: "Applejack" ,
+    Power: "Higher Thinking (Special): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place. Then you may discard 1 Pony card from the shipping grid.",
+    Flavor: "Dark hooves carried her away from the apple orchard. This wasn't what she was born to do. She was born to lead. And she meant to make that a reality, no matter how many ponies got in her way. - Cry for Nopony, Chapter 2",
+    Set: "The Mean Six" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.r3s1x4agjfp6"
+  },
+  //Nightmare Fluttershy
+  {
+    Image: "Images/Ponies/N/Nightmare Fluttershy.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Nightmare Fluttershy" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Mane 6, Nightmare, Villain" ,
+    Character: "Fluttershy",
+    Power: "Fury Unending (Special): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place. Then you may discard 1 Pony card from the shipping grid.",
+    Flavor: "Fury built up in her like never before. Every slight, every insult; every single time somepony had called her weak or teased her kindness exploded out of nowhere. The monster screamed in ragged fury, destruction exploding in her wake. She would make them PAY! - Cry for Nopony, Chapter 2",
+    Set: "The Mean Six" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.tqqnhskyha7"
+  },
+  //Nightmare Moon
+  {
+    Image: "Images/Ponies/N/Nightmare Moon.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Nightmare Moon" ,
+    Gender: "Femme",
+    Species: "Alicorn",
+    Timeline: "(None)",
+    Keywords: "Elder, Luna, Nightmare, Princess, Villain" ,
+    Character: "Nightmare Moon, Luna" ,
+    Power: "Nefarious Plans (Replace): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place.",
+    Flavor: "\"The night seethes with lust!\" announced Nightmare Moon as she advanced on the drunk mare. \"Has not our metamorphosis changed your mind? ARE YOU NOT EVEN MORE IMPRESSED?\" - Night Terrors",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.ukk82p5u2olk"
+  },
+  //Nightmare Moon, Queen of the Bats
+  {
+    Image: "Images/Ponies/N/Nightmare Moon, Queen of the Bats.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Nightmare Moon, Queen of the Bats",
+    Gender: "Femme",
+    Species: "Alicorn",
+    Timeline: "(None)",
+    Keywords: "Batpony, Elder, Luna, Nightmare, Princess, Villain" ,
+    Character: "Nightmare Moon, Luna",
+    Power: "Grow the Swarm (Special): Play the top card of the Pony deck off of Nightmare Moon, Queen of the Bats using the top card of the Ship deck. The Pony card played by this power gains the Batpony keyword until the end of your turn.",
+    Flavor:" \"Go, my children, be free!\" - Velvet Night, Full of Love",
+    Set: "Nocturnal Adventures" ,
+    Art: "Koonzy" ,
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.vj57d4wvufn1"
+  },
+  //Nightmare Pinkie Pie
+  {
+    Image: "Images/Ponies/N/Nightmare Pinkie Pie.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Nightmare Pinkie Pie",
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Mane 6, Nightmare, Villain" ,
+    Character: "Pinkie Pie",
+    Power: "Mortal Tasting (Special): You may draw 1 card from the Ship or Pony deck. Then you may discard 1 Pony card from the shipping grid.",
+    Flavor: "\"Cakes! Cookies! Candies! Mine! ALL MINE!\" The long-limbed monster tore through another restaurant, devouring its contents with vicious fervor. Ponyville couldn't sustain the loss of food stores much longer! - Cry for Nopony, Chapter 4",
+    Set: "The Mean Six" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.cisixnctj66q"
+  },
+  //Nightmare Rainbow Dash
+  {
+    Image: "Images/Ponies/N/Nightmare Rainbow Dash.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Nightmare Rainbow Dash",
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Mane 6, Nightmare, Villain" ,
+    Character: "Rainbow Dash",
+    Power: "Neglecting Duty (Special): You may swap 2 Pony cards on the shipping grid. Then you may discard 1 Pony card from the shipping grid.",
+    Flavor: "The world below was loud. She didn't buck with loud. In fact, she preferred her silence so silent that only the depths of outer space would do. - Cry for Nopony, Chapter 3",
+    Set: "The Mean Six" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.9tdh0qnvvpt9"
+  },
+  //Nightmare Rarity
+  {
+    Image: "Images/Ponies/N/Nightmare Rarity.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Nightmare Rarity" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "Mane 6, Nightmare, Villain" ,
+    Character: "Rarity",
+    Power: "Seething Demand (Special): You may copy the power of any Pony card currently on the shipping grid. Then you may discard 1 Pony card from the shipping grid.",
+    Flavor: "\"I am most generous, allowing you to live.\" She stalked around Photo Finish, her eyes glinting. She smiled at the cowering mare, sharp teeth glinting in the night. \"Let us reach... a compromise...\" - Cry for Nopony, Chapter 4",
+    Set: "The Mean Six" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.3swjz1778n6z"
+  },
+  //Nightmare Spike
+  {
+    Image: "Images/Ponies/N/Nightmare Spike.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Nightmare Spike" ,
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Nightmare, Villain" ,
+    Character: "Spike",
+    Power: "Growing Hoard (Special): You may discard 1 active Goal card and draw 1 new Goal card to replace it. Then you may discard 1 Pony card from the shipping grid.",
+    Flavor: "Coiled in his lair, the great behemoth stared into the darkness, poisoned contentment flooding through his chest. But it faded almost immediately. This wasn't enough. This would never be enough! - Cry for Nopony, Chapter 2",
+    Set: "The Mean Six" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.ph1sr4973ur"
+  },
+  //Nightmare Twilight Sparkle
+  {
+    Image: "Images/Ponies/N/Nightmare Twilight Sparkle.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Nightmare Twilight Sparkle",
+    Gender: "Femme",
+    Species: "Alicorn",
+    Timeline: "(None)",
+    Keywords: "OC",
+    Character: "Twilight Sparkle",
+    Power: "Desire Twisting (Special): You may search the Ship or Pony discard pile for 1 card of your choice and put it into your hand. Then you may discard 1 Pony card from the shipping grid. If the card you searched is still in your hand at the end of your turn, discard it.",
+    Flavor: "The dark creature that had once been Twilight Sparkle perused her former incarnation's notes idly. These \"ships...\" they piqued her interest. - Cry for Nopony, Chapter 1",
+    Set: "The Mean Six" ,
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.ynjzsz7vbnta"
+  },
+  //Template
+  {
+    Image: "Images/Ponies/N/Nihonpon Ni Naritai Twilight Sparkle.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Nihonpon Ni Naritai Twilight Sparkle",
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "Mane 6",
+    Character: "Twilight Sparkle",
+    Power: "Senpai, Notice Me! (Special): When Nihonpon ni Naritai Twilight Sparkle is played onto the grid, if she's shipped with Celestia, you may draw 2 cards from the Ship and/or Pony decks.",
+    Flavor: "\"Waaaaiii~, Watashi just want to mitte Celestia-san with watashi no eyes! Senpai-san is so far away, but my kokoro doki-dokis every time I omoi about her. Senpaaaaai!!!\" - Watashi ga Otaku",
+    Set: "Weeaboo Paradaisu" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.fdti2vd4u7ex"
+  },
+  //Nodus
+  {
+    Image: "Images/Ponies/N/Nodus.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Nodus",
+    Gender: "Genderless",
+    Species: "Changeling",
+    Timeline: "(None)",
+    Keywords: "Villain",
+    Character: "Nodus" ,
+    Power: "Face Stealer (Shapeshift): Nodus gains the name, symbols, and keywords of any [Earth Pony] of your choice until the end of your turn. This power also activates when Nodus is moved to a new place on the grid. This power cannot be copied.",
+    Flavor: "As a changeling, Nodus could be anypony at all... as long as it wasn't themself! - The Thatched Roof Hive",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.orswgttbnqhq"
+  },
+  //Not the Princess of Love
+  {
+    Image: "Images/Ponies/N/Not The Princess Of Love.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Not the Princess of Love",
+    Gender: "Femme",
+    Species: "Alicorn",
+    Timeline: "(None)",
+    Keywords: "Princess, Shining Armor",
+    Character: "Shining Armor",
+    Power: "Just a Pretty Princess (Special): You may search the Ship deck or discard pile for 1 Love Poison and put it into your hand. Shuffle the Ship deck afterwards. If that card is still in your hand at the end of your turn, discard it. This power cannot be copied.",
+    Flavor: "\"Oh, please. You're still on about how I ran those creatures over? I have diplomatic immunity!\" - Flawless FARTS Open a PORTAL To ANOTHER DIMENSION? oco",
+    Set: "Tamersverse" ,
+    Art: "Tamers12345" ,
+    Link: "https://docs.google.com/document/d/1SBFyIA7GSzIbYugn7W2XkYIHJpWEYETBHlWGrwLgUJE/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
 
   //#endregion
   /*
