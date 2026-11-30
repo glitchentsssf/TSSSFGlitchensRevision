@@ -36,6 +36,7 @@ for (let i = 0; i < cardsList.length; i++) {
   const cardImage = document.createElement("img");
   cardImage.src = card.Image;
   cardImage.loading = "lazy";
+  cardImage.alt = cardsList[i].Name;
   cardLink.appendChild(cardImage);
 
   //Add the class card-item for styling later
