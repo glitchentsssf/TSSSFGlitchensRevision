@@ -562,7 +562,7 @@ export const cardsList = [
     Timeline: "(None)",
     Keywords: "Spa Pony",
     Character: "Aloe",
-    Power: "Sweet Massage (Special): You may swap 2 Pony cards on the shipping grid. Then, if this card is shipped with Lotus, Spa Expert, you may search the Ship and/or Pony discard piles for up to 2 cards of your choice and put them into your hand. If either of those cards is still in your hand at the end of your turn, discard them.",
+    Power: "Sweet Massage (Special): You may swap 2 Pony cards on the shipping grid. Then, if Aloe, Spa Expert is shipped with Lotus, Spa Expert, you may search the Ship and/or Pony discard piles for up to 2 cards of your choice and put them into your hand. If either of those cards is still in your hand at the end of your turn, discard them.",
     Flavor: "\"Welcome to ze Ponyville Day Spa. Please feel free to use any of our services.\" - Special Treatment",
     Set: "An Extra Special Spa Day",
     Art: "AsajioPie01",
@@ -1726,9 +1726,6 @@ export const cardsList = [
     Art: "Raininess",
     Link: "https://docs.google.com/document/d/12TeI7bx8lL3SY0VRt4xqs1wYg_Vive6fAnT7JgPE7-c/edit?tab=t.3dtyj31k6yd1"
   },
-
-
-
   //#endregion
   //#region Pony - C
   //Cadance, Scourge of Changelings
@@ -3146,9 +3143,6 @@ export const cardsList = [
     Art: "Arcadian Phoenix",
     Link: "https://docs.google.com/document/d/1tiOAZu6ovcGCafEZetlbNnmpSGktF-RPG9QqbJceBX8/edit?tab=t.33v4m3jicrke"
   },
-
-
-
   //#endregion
   //#region Pony - F
   //Failed Stage Magician Trixie
@@ -3644,8 +3638,6 @@ export const cardsList = [
     Art: "Tamers12345",
     Link: "https://docs.google.com/document/d/1TVqEn5uG3cxWJbcI6FTUzB2ApvEjTO2GWbjo3Tc6DqA/edit?tab=t.3yy29qdliue7"
   },
-  
-
   //#endregion
   //#region Pony - G
   //Gabby
@@ -3937,8 +3929,6 @@ export const cardsList = [
     Art: "RinMitzuki",
     Link: "https://docs.google.com/document/d/1NA6D_qnogB9cApgWe-jzHOSMnopdE9C4knh5J4hpte0/edit?tab=t.axe4nreiraa2"
   },
-
-
   //#endregion
   //#region Pony - H
   //Handsome Sombra
@@ -5037,8 +5027,6 @@ export const cardsList = [
     Art: "Pixel Prism",
     Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.axe4nreiraa2"
   },
-
-
   //#endregion
   //#region Pony - M
   //Magical Maestro Pinkie Pie
@@ -6031,8 +6019,6 @@ export const cardsList = [
     Art: "BlueKite-Falls",
     Link: "https://docs.google.com/document/d/1M1xEIv6nPJm9tDMjbOpzqX0UVF_2PYfxf7mtqUU-8iw/edit?tab=t.axe4nreiraa2"
   },
-
-
   //#endregion
   //#region Pony - P
   //P-21
@@ -7195,9 +7181,6 @@ export const cardsList = [
     Art: "MerriAuthor",
     Link: "https://docs.google.com/document/d/1xjuf0IvGLSSyLzx1Ioog-mO7iewV58ZjLUyqK9RhwuU/edit?tab=t.axe4nreiraa2"
   },
-
-
-
   //#endregion
   //#region Pony - S
   //Safari Pony
@@ -7996,7 +7979,7 @@ export const cardsList = [
     Power: "Friends In About-To-Be High Places (Special): Look at the top 3 cards of the Goal deck. You may discard 1 active Goal and replace it with 1 of those Goals. Put the Goals that were not chosen on the bottom of the Goal deck in a random order.",
     Flavor: "The Crystal Empire. The Dragon Lands. The Changeling Hive. Once his operative Gabby took control of Griffonstone, Spike would finally be in position to wrest control of Equestria for himself. - Spike's Kingdom",
     Set: "WEB CARD",
-    Art: "pixelkitties",
+    Art: "PixelKitties",
     Link: "https://docs.google.com/document/d/1Dd9YJDVXHL2yS0XJcmzDryP2f782XcXe6AvG0FusL_4/edit?tab=t.dkbl6gstvlb6"
   },
   //Spike, Maintenance Team
@@ -8476,6 +8459,575 @@ export const cardsList = [
     Link: "https://docs.google.com/document/d/1Dd9YJDVXHL2yS0XJcmzDryP2f782XcXe6AvG0FusL_4/edit?tab=t.axe4nreiraa2"
   },
   //#endregion
+  //#region Pony - T
+  //Tarsus
+  {
+    Image: "Images/Ponies/T/Tarsus.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Tarsus" ,
+    Gender: "Genderless",
+    Species: "Changeling",
+    Timeline: "(None)",
+    Keywords: "Villain",
+    Character: "Tarsus" ,
+    Power: "Identity Thief (Shapeshift): Tarsus gains the name, symbols, and keywords of any [Unicorn] of your choice until the end of your turn. This power also activates when Tarsus is moved to a new place on the grid. This power cannot be copied. ",
+    Flavor: "Tarsus stammered helplessly, their compound eyes tearing up under the disguise, “b-but you don’t know me, Twilight!” - The Thatched Roof Hive ",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.i2tj0ylqfoz9"
+  },
+  //Teacher’s Assistant Apple Bloom
+  {
+    Image: "Images/Ponies/T/Teacher's Assistant Apple Bloom.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Teacher’s Assistant Apple Bloom ",
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Apple, CMC, PCC",
+    Character: "Apple Bloom",
+    Power: "Flash Cards (Draw): You may draw 1 card from the Ship or Pony deck. ",
+    Flavor: "Commuting to school? No problem. Grading papers to pay Ponyville Community College’s tuition? Easy. Apple Bloom was on top of this. She told herself that a lot lately. - Love and Budgets",
+    Set: "Ponyville University" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.1est7r4r6ti8"
+  },
+  //Tergum
+  {
+    Image: "Images/Ponies/T/Tergum.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Tergum" ,
+    Gender: "Genderless",
+    Species: "Changeling",
+    Timeline: "(None)",
+    Keywords: "Villain",
+    Character: "Tergum" ,
+    Power: "Perfect Disguise (Shapeshift): Tergum gains the name, symbols, and keywords of any [Pegasus] of your choice until the end of your turn. This power also activates when Tergum is moved to a new place on the grid. This power cannot be copied. ",
+    Flavor: "Tergum flung their perforated hooves around Twilight, their veil dropping. “Do you think a little thing like that can stop true friendship?” - The Thatched Roof Hive ",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.tptf4szgk700"
+  },
+  //Test Subject Cheerilee
+  {
+    Image: "Images/Ponies/T/Test Subject Cheerilee.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Test Subject Cheerilee" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "(None)",
+    Character: "Cheerilee" ,
+    Power: "Let’s Do Some Tests (Special): Whenever Test Subject Cheerilee is shipped with four Pony cards, discard her from the grid and draw 1 new Temporary Goal. (Temporary Goals do not prevent regular Goals from being drawn at start of turn and are not replaced after being achieved.) ",
+    Flavor: "What are you doing? Come back here! Stop messing things up!! I’ll SHIP YOU WITH CRACKLE, I SWEAR I WILL! - Unknown ",
+    Set: "2014 Con Exclusives ",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.it0hrlwnneza"
+  },
+  //The Enemy of All Who Live
+  {
+    Image: "Images/Ponies/T/The Enemy Of All Who Live.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Enemy of All Who Live ",
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "Hero, Sunset Shimmer, Villain" ,
+    Character: "Sunset Shimmer",
+    Power: "Demon Slave (Special): You may read The Enemy of All Who Live’s flavor text aloud. If you do, discard all cards from the shipping grid. This power cannot be copied. ",
+    Flavor: "Darkness beyond Twilight Crimson beyond blood that flows Buried in the stream of time is where your power grows I pledge myself to conquer all the foes who stand before the mighty gift bestowed in my unworthy hoof Let the foals who stand before me be destroyed by the power you and I possess... - Demon Slave! ",
+    Set: "Magical Mares" ,
+    Art: "BefishProductions" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.1ndyyrdthyvy"
+  },
+  //The Entire Cast of Draft Horses
+  {
+    Image: "Images/Ponies/T/The Entire Cast Of Draft Horses.webp",
+    Type: "Pony",
+    MultiplePonies: "Yes / True",
+    Name: "The Entire Cast of Draft Horses ",
+    Gender: "Masc, Femme",
+    Species: "Earth Pony, Pegasus, Unicorn, Changeling",
+    Timeline: "(None)",
+    Keywords: "Deer, Draft Horses, G5, Goat, OC, Punkitt, Star Magnolia",
+    Character: "Bo, Boxy, Candycane Rose, Fizzy Whizzbang, Gote, Graphite Sketch, Hodge Podge, Kettle Master, Makaroni, Milky Way, Paint Swirl, Punkitt, Ronin Vigil, Star Magnolia, ZeeDee Scribblez, and many others",
+    Power: "This card counts as having the names, symbols, and keywords of all other Pony cards with the Draft Horses keyword. Today’s Artist (Special): Roll a six-sided die. The result is how many Ponies The Entire Cast of Draft Horses counts as for as long as they’re on the grid." ,
+    Flavor: "“We’re gonna do to our horses what they did to the girl and the dog in Fullmetal Alchemist.” - Timsplosion Artists Draw More Random Pony OC Fusions" ,
+    Set: "youtube.com/@DraftHorses ",
+    Art: "Timsplosion" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.35pxhr63y9ab"
+  },
+  //The Fresh Prince of Bel-Mare
+  {
+    Image: "Images/Ponies/T/The Fresh Prince Of Bel-Mare.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Fresh Prince of Bel-Mare" ,
+    Gender: "Femme",
+    Species: "Alicorn",
+    Timeline: "(None)",
+    Keywords: "Mane 6, Twilight Sparkle" ,
+    Character: "Twilight Sparkle",
+    Power: "Flipped-Turned Upside Down (Special): Whenever The Fresh Prince of Bel Mare is swapped on the grid, she gains the Princess keyword until the end of your turn. ",
+    Flavor: "“And that’s how I became the Fresh Princess of Bel Mare.” - Smell You Later ",
+    Set: "Labor of Love BABS ‘17 ",
+    Art: "Boiler3 & Sweet Cream" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.32cjrbdo83xi"
+  },
+  //The Game Masters
+  {
+    Image: "Images/Ponies/T/The Game Masters.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Game Masters" ,
+    Gender: "Masc",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "Gamer, RPG, Snails, Snips" ,
+    Character: "Snails, Snips" ,
+    Power: "This card counts as 2 Ponies. Multi-Track Railroading (Special): Discard active Goals until there are only 2 active Goals. As long as The Game Masters are on the grid, there cannot be more than 2 active Goals. ",
+    Flavor: "“You have entered the door to the North. You are now by yourself, standing in a dark room,” Snips said to the tense players. “But I thought they were supposed to be in the tavern surrounded by seven ogres!” Snails argued. “That’s impossible!” Snips retorted. “They cast Star Swirl’s Faithful Phoenix, so they couldn’t be surrounded!” - Friday Night Fun ",
+    Set: "Made Our Mark" ,
+    Art: "Arcadian Phoenix" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.supzozlwzcp0"
+  },
+  //The Girl With Everything
+  {
+    Image: "Images/Ponies/T/The Girl With Everything.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Girl With Everything" ,
+    Gender: "Femme",
+    Species: "Alicorn",
+    Timeline: "(None)",
+    Keywords: "Pegacorn, Trixie Lulamoon",
+    Character: "Trixie Lulamoon",
+    Power: "All for You (Special): Swap The Girl With Everything with a Pony card that is shipped with the Start card and discard all other Pony cards from the shipping grid. Then return any number of Ship and/or Pony cards discarded this way to the grid arranged in any way you choose. Those cards’ powers do not activate. This power cannot be copied. ",
+    Flavor: "“You traded it all away to hold on to just one thing. And I’m grateful for it, but it’ll be lonely if we’re the only ones. There are so many ponies besides us, and they all deserve to live.” - My Little Pony The Movie: The Death Of Trixie Lulamoon ",
+    Set: "Tamersverse",
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.5bz5f0dzrekr"
+  },
+  //The Grand and Mighty Tristan
+  {
+    Image: "Images/Ponies/T/The Grand And Mighty Tristan.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Grand and Mighty Tristan" ,
+    Gender: "Masc",
+    Species: "Unicorn",
+    Timeline: "Dimension 63",
+    Keywords: "Trixie Lulamoon, Villain" ,
+    Character: "Trixie Lulamoon",
+    Power: "Grand Theatrics (Copy): You may copy the power of any Pony card currently on the shipping grid. ",
+    Flavor: "Unlike most ponies, when Trixie met her counterpart, they immediately started shouting at each other... which escalated into a shoving match... which turned into hoof-to-hoof combat... which quickly transitioned into a furious make-out session and further... activities. - The 63rd Dimension ",
+    Set: "The 63rd Dimension" ,
+    Art: "ArtsyAmbi" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.xhrkmelk7dsg"
+  },
+  //The Great and Powerful Trixie
+  {
+    Image: "Images/Ponies/T/The Great And Powerful Trixie.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Great and Powerful Trixie" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "Trixie Lulamoon, Villain" ,
+    Character: "Trixie Lulamoon",
+    Power: "Anything You Can Do, I Can Do Better (Copy): You may copy the power of any Pony card currently on the shipping grid. ",
+    Flavor: "“I guarantee I can beat you in any challenge,” Trixie boasted. “Just name your event.” Flim and Flam gave each other knowing looks, both knowing exactly the sort of proposition to make. - The Magician’s Gambit ",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.fvt9u61oa3kj"
+  },
+  //The Irresistible Likewise
+  {
+    Image: "Images/Ponies/T/The Irresistible Likewise.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Irresistible Likewise" ,
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "OC, Uni",
+    Character: "Likewise" ,
+    Power: "Nopony Can Say No To This Face (Special): You may copy the power of any Pony card currently on the shipping grid whose power cannot be copied, other than the Start card. This power cannot be copied. ",
+    Flavor: "He appeared before us one day without warning. His eccentric yet charming demeanor captivated all who attended our meetings. The stallion in charge quickly took notice and appointed Likewise as his second-in-command. - Meeting Up: An Origin Story ",
+    Set: "FiM Memphis Expansion" ,
+    Art: "Grant Ballheimer" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.jdb6apwsmadd"
+  },
+  //The Lonesome Sheriff
+  {
+    Image: "Images/Ponies/T/The Lonesome Sheriff.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Lonesome Sheriff ",
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "G5, Hitch Trailblazer, Sheriff" ,
+    Character: "Hitch Trailblazer" ,
+    Power: "A Stallion in Uniform (Special): As long as Sheriff Hitch is on the grid, all new Ship cards must be played off of him if able. This includes playing a Ship card between him and an adjacent Pony card. ",
+    Flavor: "“Sometimes ponies grow apart, Brussel Sprout. We’re not the same filly and colts as when we were young. Emotions and feelings for each other can change and evolve in ways we struggle to understand.” - My Little Pony: Pinkie Pie Participates in a Joke Off ",
+    Set: "Tamersverse" ,
+    Art: "Tamers12345" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.mpqu808pb7sr"
+  },
+  //The Mystery Mare!
+  {
+    Image: "Images/Ponies/T/The Mystery Mare!.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Mystery Mare!" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Cherry Blossom",
+    Character: "Cherry Blossom / The Mystery Mare",
+    Power: "Spinning Appleloosa Roll (Special): You may discard this card from your hand to draw 2 cards from the Ship and/or Pony decks. ",
+    Flavor: "Tried everything else. Keep getting dragged back in. Almost running out of ideas. Time to try something more direct. I will get out of this... one way or another. - Scribbled on the inside of The Mystery Mare’s locker ",
+    Set: "Panel of Ponies ",
+    Art: "Jay Fosgitt ",
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.uauf36k4rnl0"
+  },
+  //The Other One
+  {
+    Image: "Images/Ponies/T/The Other One.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Other One" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "G5, Princess",
+    Character: "(None)",
+    Power: "Third Wheel (Swap): You may swap 2 Pony cards on the shipping grid. ",
+    Flavor: "“H-how can you say you love me? You don’t even know my name!” - How Could You Forget? ",
+    Set: "Card by N.A. Larson ",
+    Art: "Sweet Cream" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.gcur68q3qe2a"
+  },
+  //The Princess of Gender Dysphoria
+  {
+    Image: "Images/Ponies/T/The Princess of Gender Dysphoria.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Princess of Gender Dysphoria" ,
+    Gender: "Femme",
+    Species: "Alicorn",
+    Timeline: "(None)",
+    Keywords: "Apple, Applejack, Mane 6, Princess ",
+    Character: "Applejack",
+    Power: "A Body I Don’t Want (Special): Swap The Princess of Gender Dysphoria with a Pony card that is shipped with Rarity. If you can’t, discard The Princess of Gender Dysphoria from the grid. ",
+    Flavor: "“She’s the prettiest mare I’ve ever known. She deserves a mare just as pretty as her, and I’ll never be tha’ mare.” - The Princess of Gender Dysphoria ",
+    Set: "The Princess of Gender Dysphoria" ,
+    Art: "Beluvbug" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.car4phmkq3oo"
+  },
+  //The Smooze
+  {
+    Image: "Images/Ponies/T/The Smooze.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Smooze" ,
+    Gender: "Genderless",
+    Species: "Non-Pony",
+    Timeline: "(None)",
+    Keywords: "Elder, Object, Villain" ,
+    Character: "The Smooze",
+    Power: "Nothing Can Stop The Smooze (Special): As long as The Smooze is on the grid, at the end of each player’s turn, that player must put The Smooze on top of a Pony card that is adjacent to it. Pony cards under the Smooze are treated as not being on the grid and remain under The Smooze as it moves around the grid. When The Smooze is removed from the grid, discard all Pony cards that are underneath The Smooze other than the Start card. ",
+    Flavor: "And as the massive blob rolled into town, Fluttershy stood tall as she cried out, “Praise Lord Smooze.” - Smooze’s Return ",
+    Set: "Gracious Givers Set 2 ",
+    Art: "Pixel Prism ",
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.zbx90490dwt8"
+  },
+  //The Tantabus
+  {
+    Image: "Images/Ponies/T/The Tantabus.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Tantabus" ,
+    Gender: "Genderless",
+    Species: "Non-Pony",
+    Timeline: "(None)",
+    Keywords: "Villain",
+    Character: "The Tantabus" ,
+    Power: "Night Terrors (Special): As long as The Tantabus is on the grid, at the end of each player’s turn, that player must discard a Pony card other than The Tantabus from the shipping grid. ",
+    Flavor: "The darkness crept in through the cracks in my consciousness, small tendrils of malice that sent feathers of icy terror skittering across the surface of my soul. At that moment, I wasn’t sure if I wanted to awake ever again. If such horrors lived in my dreams, what might be waiting for me when I open my eyes? - Dream Journal, Volume XIV ",
+    Set: "2015 Con Exclusives" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.gyt6873b7sfo"
+  },
+  //The Wonderbolts
+  {
+    Image: "Images/Ponies/T/The Wonderbolts.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "The Wonderbolts" ,
+    Gender: "Masc / Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Wonderbolt" ,
+    Character: "(None)",
+    Power: "Part of a Team (Special): The Wonderbolts may count as either (Masc) or (Femme) for all Goals, Ships, and powers. ",
+    Flavor: "Rainbow Dash had never been to the Wonderbolt Officers Lounge before. It was resplendent in shades of azure and citrine, but what really stood out was the cool, laid-back atmosphere. Rainbow Dash fidgeted fiercely, wishing she felt as laid-back as they did! - Hard Knocks and Soft Kisses ",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.3yjpvl6mt8mk"
+  },
+  //Thingpone
+  {
+    Image: "Images/Ponies/T/Thingpone.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Thingpone" ,
+    Gender: "Femme",
+    Species: "Non-Pony",
+    Timeline: "(None)",
+    Keywords: "OC, Villain" ,
+    Character: "Thingpone",
+    Power: "It Could Be Anyone (Shapeshift): Thingpone gains the name, symbols, and keywords of any [Earth Pony], [Pegasus], or [Unicorn] of your choice until the end of your turn. This power also activates when Thingpone is moved to a new place on the grid. This power cannot be copied. ",
+    Flavor: "“I’m sorry, Thing, but it could never work.” Anon declared sorrowfully. “I need someone more open, vulnerable. Someone who wears their heart on their sleeve.” Thingpone smiled coyly as she looked down at her foreleg, which began to quiver and grow... - I Discovered a #$(@# Right Before My Eyes ",
+    Set: "Card by Str8aura" ,
+    Art: "Str8aura" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.6dbbvhia3u51"
+  },
+  //Timmo Pony
+  {
+    Image: "Images/Ponies/T/Timmo Pony.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Timmo Pony" ,
+    Gender: "Masc",
+    Species: "Non-Pony",
+    Timeline: "(None)",
+    Keywords: "Not a Pony, OC ",
+    Character: "Timmo Pony" ,
+    Power: "Mysterious Fire (Special): Discard 1 Ship card from the shipping grid. ",
+    Flavor: "“He had wanted to set their hearts on fire, but not like this!” - Forever Not a Pony, Chapter 7 ",
+    Set: "No Holds Barred: Card by Timmo Warner" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.62jf50oiks6s"
+  },
+  //TJPones
+  {
+    Image: "Images/Ponies/T/TJPones.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "TJPones" ,
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Internet Weirdo, OC",
+    Character: "TJPones" ,
+    Power: "Too Many OCs (Special): You may return any number of Pony cards with the OC keyword from the grid to your hand, or you may search the Pony discard pile for any number of Pony cards with the OC keyword and put them into your hand. If any of those cards are still in your hand at the end of your turn, discard them. This power cannot be copied.",
+    Flavor: "“I’m enjoying doing laundry, and you can’t stop me.” - Strange Horse Strange Art ",
+    Set: "WEB CARD" ,
+    Art: "TJPones" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.6lo9an4sho99"
+  },
+  //Tom
+  {
+    Image: "Images/Ponies/T/Tom.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Tom" ,
+    Gender: "Masc",
+    Species: "Non-Pony",
+    Timeline: "(None)",
+    Keywords: "Object",
+    Character: "Tom" ,
+    Power: "Here Comes Tom! (Replace): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place. ",
+    Flavor: "He was strong. Sturdy. Dependable. Loyal. Trustworthy. Simply put: Amazing. Everything a mare could ask for. Certainly better than any stallion! - My Neighbor Tom ",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.kxvjzza2y20h"
+  },
+  //Top Bat Echo
+  {
+    Image: "Images/Ponies/T/Top Bat Echo.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Top Bat Echo" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Batpony, OC, Top Bat",
+    Character: "Echo" ,
+    Power: "Top Bat (Replace): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place. ",
+    Flavor: "The True Top Bat. - Top of the Top ",
+    Set: "Nocturnal Adventures ",
+    Art: "Koonzy" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.4funuvhshi3v"
+  },
+  //Topsy-Turvy Mosina
+  {
+    Image: "Images/Ponies/T/Topsy-Turvy Mosina.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Topsy-Turvy Mosina" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Batpony, OC" ,
+    Character: "Mosina" ,
+    Power: "East? I Thought You Said Weast! (Swap): You may swap 2 Pony cards on the shipping grid. ",
+    Flavor: "“Where are we going?” - The Great Outdoors ",
+    Set: "Nocturnal Adventures" ,
+    Art: "Koonzy" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.6fkhnx7a29yf"
+  },
+  //Tour Bus Driver Aria Blaze
+  {
+    Image: "Images/Ponies/T/Tour Bus Driver Aria Blaze.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Tour Bus Driver Aria Blaze" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "Dazzlings, Siren ",
+    Character: "Aria Blaze",
+    Power: "Rockin’ Ride (Special): Choose either left or right. Starting with you, each player in turn order randomly gives 1 card in their hand to the player in that direction relative to them. This power cannot be copied. ",
+    Flavor: "I don’t get paid enough to say anything to these people. - The Odyssey ",
+    Set: "Siren’s Song ",
+    Art: "Ashley Nichols ",
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.r6tdql2tjnh5"
+  },
+  //Traveler Abroad Twist
+  {
+    Image: "Images/Ponies/T/Traveler Abroad Twist.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Traveler Abroad Twist" ,
+    Gender: "Femme",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "(None)",
+    Character: "Twist" ,
+    Power: "Globetrotter (Special): Whenever a player achieves a Goal, they may swap Traveler Abroad Twist with another Pony card on the shipping grid. ",
+    Flavor: "Canterlot, Manehattan, Appleloosa, Fillydelphia, Las Pegasus, Baltimare, Griffonstone. She had been all over Equestria and then some. Now, she was ready to go back. She checked the train schedule for that familiar name, the place she called home... Playgroundville? - Twist of Fate ",
+    Set: "Made Our Mark" ,
+    Art: "Arcadian Phoenix" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.tg71xapil9jp"
+  },
+  //Trick Candle
+  {
+    Image: "Images/Ponies/T/Trick Candle.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Trick Candle ",
+    Gender: "Masc",
+    Species: "Earth Pony",
+    Timeline: "(None)",
+    Keywords: "OC, #horsefamous" ,
+    Character: "Trick Candle",
+    Power: "Hat Trick (Special): While Trick Candle is on the grid, if a player achieves 3 active Goals during a single turn, they earn an extra 3 points. This power cannot be copied. ",
+    Flavor: "“ALL SHALL KNEEL BEFORE ME AND DESPAIR!” cackled the crazed genius. The electric yellow-and-blue pony laughed madly, over the ponies strewn across the battlefield, razed by his mighty intellect! - Meeting of the Masters ",
+    Set: "No Holds Barred: Card by the Shpfic Crew" ,
+    Art: "Pixel Prism ",
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.9px4vnyvrsyk"
+  },
+  //Trixie, Element of Humility
+  {
+    Image: "Images/Ponies/T/Trixie, Element Of Humility.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Trixie, Element of Humility" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "Mirror-Universe",
+    Keywords: "Mirror 5, Princess, Trixie Lulamoon" ,
+    Character: "Trixie Lulamoon",
+    Power: "Starshine Starshine (Special): You may search the Ship and/or Pony discard piles for up to 2 cards of your choice and put them into your hand. If either of those cards is still in your hand at the end of your turn, discard them. ",
+    Flavor: "Trixie laughed delightedly as Chyrssi and she recited the lyrics to their old song: “Starshine, starshine; lightning bugs alight! Stomp your hooves and shake with all your might!” It reminded her just how precious Chryssi was to her. - Shattered Reflections, Part 3, Chapter 2 ",
+    Set: "Panel of Ponies ",
+    Art: "Pony-Berserker" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.guxiei5ug4hm"
+  },
+  //Tsun-Eyes Dere Dragon
+  {
+    Image: "Images/Ponies/T/Tsun-Eyes Dere Dragon.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Tsun-Eyes Dere Dragon", 
+    Gender: "Femme",
+    Species: "Alicorn",
+    Timeline: "(None)",
+    Keywords: "Dragon, Ember, Princess" ,
+    Character: "Ember" ,
+    Power: "White Day Lightning (Special): Discard a number of Pony cards from the shipping grid equal to the number of points you have. This power cannot be copied. ",
+    Flavor: "This legendary dragon is a powerful engine of emotion. Virtually undateable, very few have asked her out and lived to tell the tale. - Legend of Tsun-Eyes Dere Dragon ",
+    Set: "Happy Hearts and Hooves Day! ",
+    Art: "Twisted Sketch" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.sdenqnyzzzh"
+  },
+  //Tsundere Rainbow Dash
+  {
+    Image: "Images/Ponies/T/Tsundere Rainbow Dash.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Tsundere Rainbow Dash" ,
+    Gender: "Femme",
+    Species: "Pegasus",
+    Timeline: "(None)",
+    Keywords: "Mane 6",
+    Character: "Rainbow Dash",
+    Power: "Bento Box (Draw): You may draw 1 card from the Ship or Pony deck. ",
+    Flavor: "“I-It’s not like I like you or anything!” stammered Rainbow as she blushed furiously. “I just had extra left over, is all!” - Cherry Blossoms Underhoof, Chapter 3 ",
+    Set: "Core Deck" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.elv71pg8f4py"
+  },
+  //Twilight Velvet
+  {
+    Image: "Images/Ponies/T/Twilight Velvet.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Twilight Velvet" ,
+    Gender: "Femme",
+    Species: "Unicorn",
+    Timeline: "(None)",
+    Keywords: "(None)",
+    Character: "Twilight Velvet",
+    Power: "Book Trade (Swap): You may swap 2 Pony cards on the shipping grid. ",
+    Flavor: "Twilight Velvet, who is not Twilight Sparkle, made eyes at Pony Joe, who blushed and hid behind his hat. He did not know what to do with the eyes Twilight Velvet was making, because they were very serious eyes. - A Donut A Day" ,
+    Set: "Hearth’s Warming" ,
+    Art: "Pixel Prism" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.66zucljgjfb8"
+  },
+  //Twilight, Spa Manager
+  {
+    Image: "Images/Ponies/T/Twilight, Spa Manager.webp",
+    Type: "Pony",
+    MultiplePonies: "No / False",
+    Name: "Twilight, Spa Manager" ,
+    Gender: "Femme",
+    Species: "Alicorn",
+    Timeline: "(None)",
+    Keywords: "Mane 6, Spa Pony, Twilight Sparkle" ,
+    Character: "Twilight Sparkle",
+    Power: "Relocated Employees (Special): If this card is in your hand, you may discard your hand and draw an equal number of cards from the Ship and/or Pony decks. If you draw a Pony card with the Spa Pony keyword this way, you may play this card from the Pony discard pile onto the grid using a Ship card in your hand. ",
+    Flavor: "“Please, we need more personnel in this place!!! And some... stallions” - Special Treatment ",
+    Set: "An Extra Special Spa Day" ,
+    Art: "AsajioPie01" ,
+    Link: "https://docs.google.com/document/d/1KLEXGao1Ckhagpm91eMo14ClqNMqVK77sVMHAkBj16o/edit?tab=t.axe4nreiraa2"
+  },
+  
+
+
+
+  //#endregion
+
+
 
   //#endregion
   /*
