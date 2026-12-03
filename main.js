@@ -224,12 +224,12 @@ nameInput.addEventListener("keypress", function(event){
                   if(!(cardsList[i].Keywords == "(None)")){
                     splitNumKeywords = cardsList[i].Keywords.split(",");
                   }
-                  if((!cardsList[i].Keywords.toLowerCase().includes("oc") && !cardsList[i].Keywords.toLowerCase().includes("mane 6") && splitNumKeywords.length < 2) && notOperator == false){
+                  if((!cardsList[i].Keywords.toLowerCase().includes("oc") && !cardsList[i].Keywords.toLowerCase().includes("mane 6")) && notOperator == false){
                     if(notOperator == false){
                       foundCriteria = true;
                     }
                   }
-                  else if(!(!cardsList[i].Keywords.toLowerCase().includes("oc") && !cardsList[i].Keywords.toLowerCase().includes("mane 6") && splitNumKeywords.length < 2) && notOperator == true){
+                  else if(!(!cardsList[i].Keywords.toLowerCase().includes("oc") && !cardsList[i].Keywords.toLowerCase().includes("mane 6")) && notOperator == true){
                     foundCriteria = true;
                   }
                   newSearchTerm = orSearchTerms[j];
