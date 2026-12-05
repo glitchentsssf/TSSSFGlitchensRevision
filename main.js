@@ -10,9 +10,9 @@ cardCount.textContent = shownCards;
 let numerator = document.getElementById("card-percent-numerator");
 numerator.textContent = cardsList.length;
 let denominator = document.getElementById("card-percent-denominator");
-denominator.textContent = 1023;
+denominator.textContent = 1026;
 let percentage = document.getElementById("percent-done");
-percentage.textContent = ((cardsList.length / 1023)*100).toFixed(2);
+percentage.textContent = ((cardsList.length / 1026)*100).toFixed(2);
 
 //Create the cardsContainer div
 const cardsContainer = document.getElementById("cards-container");
@@ -224,12 +224,12 @@ nameInput.addEventListener("keypress", function(event){
                   if(!(cardsList[i].Keywords == "(None)")){
                     splitNumKeywords = cardsList[i].Keywords.split(",");
                   }
-                  if((!cardsList[i].Keywords.toLowerCase().includes("oc") && !cardsList[i].Keywords.toLowerCase().includes("mane 6")) && notOperator == false){
+                  if((!cardsList[i].Keywords.toLowerCase().includes("oc") && !cardsList[i].Keywords.toLowerCase().includes("mane 6")) && notOperator == false && ((cardsList[i].Type.toLowerCase() == "pony") || (cardsList[i].Type.toLowerCase() == "start"))){
                     if(notOperator == false){
                       foundCriteria = true;
                     }
                   }
-                  else if(!(!cardsList[i].Keywords.toLowerCase().includes("oc") && !cardsList[i].Keywords.toLowerCase().includes("mane 6")) && notOperator == true){
+                  else if(!(!cardsList[i].Keywords.toLowerCase().includes("oc") && !cardsList[i].Keywords.toLowerCase().includes("mane 6")) && notOperator == true && ((cardsList[i].Type.toLowerCase() == "pony") || (cardsList[i].Type.toLowerCase() == "start"))){
                     foundCriteria = true;
                   }
                   newSearchTerm = orSearchTerms[j];
