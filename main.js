@@ -6,13 +6,63 @@ let cardCount = document.getElementById("card-count");
 let shownCards = cardsList.length;
 cardCount.textContent = shownCards;
 
-//For me during the development. Current number of imported cards divided by the total goal and then display it as a percentage
+
+const dialog = document.getElementById("dialog-box");
+const openButtonDesktop = document.getElementById("open-syntax-desktop");
+const closeButton = document.getElementById("close");
+
+
+// Open button opens a modal dialog
+openButtonDesktop.addEventListener("click", () => {
+  dialog.showModal();
+  document.body.classList.add("no-scroll");
+  dialog.scrollTop = 0;
+});
+
+dialog.addEventListener("close", () => {
+    document.body.classList.remove("no-scroll");
+});
+
+dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) {
+        dialog.close();
+    }
+});
+
+// Close button closes the dialog box
+closeButton.addEventListener("click", () => {
+  dialog.close();
+});
+
+const openButtonMobile = document.getElementById("open-syntax-mobile");
+openButtonMobile.addEventListener("click", () => {
+  dialog.showModal();
+  document.body.classList.add("no-scroll");
+  dialog.scrollTop = 0;
+});
+
+const mobileMenu = document.getElementById("mobile-menu");
+const mobileMenuButton = document.getElementById("menu-button");
+const mobileMenuButtons = document.getElementById("mobile-menu-buttons");
+mobileMenuButton.addEventListener("click", () => {
+  mobileMenu.classList.toggle("mobile-menu-open");
+  mobileMenuButtons.classList.toggle("hidden");
+  
+});
+
+
+
+
+
+/*
+//Tool for me during the development. Current number of imported cards divided by the total number of cards I need to import and then display it as a percentage
 let numerator = document.getElementById("card-percent-numerator");
 numerator.textContent = cardsList.length;
 let denominator = document.getElementById("card-percent-denominator");
 denominator.textContent = 1026;
 let percentage = document.getElementById("percent-done");
 percentage.textContent = ((cardsList.length / 1026)*100).toFixed(2);
+*/
 
 //Create the cardsContainer div
 const cardsContainer = document.getElementById("cards-container");
@@ -60,8 +110,8 @@ nameInput.addEventListener("keypress", function(event){
         if(searchTerms == ""){
           for(let i = 0; i < cardsList.length; i++){
               currentCard = document.getElementById("card-" + String(i));
-              if((currentCard.classList.contains("hidden-card"))){
-                currentCard.classList.toggle("hidden-card");
+              if((currentCard.classList.contains("hidden"))){
+                currentCard.classList.toggle("hidden");
               }
             }
         }
@@ -69,8 +119,8 @@ nameInput.addEventListener("keypress", function(event){
           //Firstly we reveal all the cards so we can hide the ones we don't want later
           for(let i = 0; i < cardsList.length; i++){
                 currentCard = document.getElementById("card-" + String(i));
-                if((currentCard.classList.contains("hidden-card"))){
-                  currentCard.classList.toggle("hidden-card");
+                if((currentCard.classList.contains("hidden"))){
+                  currentCard.classList.toggle("hidden");
                 }
               }
           //We split the search into seperate terms so we search each one individually. The OR operator is " / " and the AND operator is " | ". We split by the AND operator first, then the OR operator
@@ -381,8 +431,8 @@ nameInput.addEventListener("keypress", function(event){
                     
                     
               }
-              if(foundCriteria == false && !(currentCard.classList.contains("hidden-card"))){
-                currentCard.classList.toggle("hidden-card");
+              if(foundCriteria == false && !(currentCard.classList.contains("hidden"))){
+                currentCard.classList.toggle("hidden");
                 shownCards--;
               }
             }

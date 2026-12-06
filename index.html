@@ -4,7 +4,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- REQUIRED. Do not modify, move, or delete these <link> or <script> tags. -->
     <link rel="stylesheet" href="styles.css">
     <!--Font Links-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,39 +12,54 @@
         href="https://fonts.googleapis.com/css2?family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
         rel="stylesheet">
     <script type=module src="main.js" defer></script>
-    <!-- Add additional <link> or <script> tags here if needed. -->
     <title>Card Database</title>
-    <h3>Glitchen's Secret Shipfic Folder</h3>
+    <!--Menu Links for Desktop-->
+    <div id = "header-buttons-desktop">
+        <h3>Glitchen's Secret Shipfic Folder</h3>
+        <h3 id = "open-syntax-desktop" class = "hover-button">Search Syntax</h3>
+        <h3 class = "hover-button"><a href = "https://docs.google.com/spreadsheets/d/1emv2CTp-SKvPsE3bJ9HwocJ03fDuno6Kn3h61RzdPcM/edit?gid=594994280#gid=594994280" target="_blank">Link to Spreadsheet</a></h3>
+    </div>
+    <!--Menu Links for Mobile-->
+    <div id = "mobile-menu">
+        <div id = "menu-button">
+            <!--Menu Icon-->
+            <div id = "menu-icon-big">
+                <div class = "menu-icon"></div>
+                <div class = "menu-icon"></div>
+                <div class = "menu-icon"></div>
+            </div>
+            <h3>Menu</h3>
+        </div>
+        <div id = "mobile-menu-buttons" class = "hidden">
+            <h3 id = "open-syntax-mobile">Search Syntax</h3>
+            <h3><a href = "https://docs.google.com/spreadsheets/d/1emv2CTp-SKvPsE3bJ9HwocJ03fDuno6Kn3h61RzdPcM/edit?gid=594994280#gid=594994280" target="_blank">Link to Spreadsheet</a></h3>
+        </div>
+    </div>
 </head>
 
 
 <body>
+    
     <main>
-        
-        <h1>Card Reference (<span id = card-count></span>) Cards</h1>
-        <h2>Progress: <span id = card-percent-numerator></span> / <span id = card-percent-denominator></span> (<span id = percent-done></span>% Done)</h2>
-        <form id="profile-form" method="dialog">
-            <input type="text" id="name" placeholder="Enter Text">
+        <dialog id="dialog-box">
+            <div id = "syntax-sheet">
+            <img src = "Images/Search Syntax Name.png" id = "syntax-image">
+            <h2>Tips:</h2>
+            <p>Make sure to not put a space between the colon and your search term.<br>Yes - Keywords:OC<br>No -- Keywords: OC</p>
+            <p><span class = "bold">Some Examples: </span><br>Twilight - Shows cards with "Twilight" in their name.<br> Type:Pony - Shows only Pony cards.<br> Keyword:OC - Shows cards with the OC keyword.<br>Power:draw - Shows cards with the word "draw" in their power.</p>
+            <p><span class = "bold">Goal Search Terms:</span><br>Points: / pt: - Searches for Goals of that point value. 1, 2, 2-3, 3, 3-4, 4,<br>Requirements: / rq: - Searches the requirements of a Goal. The equivalent of searching the power of a Ship or Pony.</p>
+            <p><span class = "bold">Advanced Search Terms:</span><br>MultiplePonies / mp: - Yes / True shows Pony cards that count as multiple Ponies. No / False shows cards that are not multiple Ponies.<br>Character: / ch: - Shows Pony or Start cards labelled as that character. ch:Twilight Sparkle would bring up Start and Pony cards with "Twilight Sparkle" in their name, and cards with the Twilight Sparkle keyword.<br>&& - searches for cards matching two criteria. k:Mane 6 && t:Start would search cards that have the Mane 6 keyword and whose type is Start.<br>|| - searches for cards matching either of two criteria. k:Mane 6 || t:Start would search cards that have the Mane 6 keyword or whose type is Start.<br>- Excludes cards that match the follwing criteria. -k:OC wold only show cards that do not have the OC keyword.</p>
+            <button id = "close">Close</button>
+        </div>
+        </dialog>
+        <div id = "header-info">
+            <h1>Card Reference (<span id = card-count></span>) Cards</h1>
+            <p>Click on a card to go to its database entry</p>
+        </div>
+        <!--<h2>Progress: <span id = card-percent-numerator></span> / <span id = card-percent-denominator></span> (<span id = percent-done></span>% Done)</h2>-->
+        <form method="dialog">
+            <input type="text" id="name" placeholder="Seach name, type, gender, species, keywords, power, etc">
         </form>
-        <!--<p>Search Terms:<br>
-            | to separate multiple search terms<br>
-            / to divide search terms using OR<br>
-            Type: / t:<br>
-            Name / n:<br>
-            Gender / g:<br>
-            Species / spe:<br>
-            Timeline / time:<br>
-            Multiple Ponies: / mp:<br>
-            Keyword / key:<br>
-            Points<br>
-            Character / char:<br>
-            Power / p:<br>
-            Requirements: req<br>
-            Flavor / f:<br>
-            Set:<br>
-            Art:<br>
-        </p>
-    -->
         <div id="cards-container"></div>
     </main>
     

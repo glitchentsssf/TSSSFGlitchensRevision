@@ -2786,7 +2786,7 @@ export const cardsList = [
   },
   //Derpy, Element of Wisdom
   {
-    Image: "Images/Ponies/D/Derpy, Element of Wisdom.webp",
+    Image: "Images/Ponies/D/Derpy, Element Of Wisdom.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
     Name: "Derpy, Element of Wisdom",
@@ -4558,7 +4558,7 @@ export const cardsList = [
     Gender: "Femme",
     Species: "Alicorn",
     Timeline: "(None)",
-    Keywords:  "OC",
+    Keywords: "OC",
     Character: "Kefentse",
     Power: "Overpowered Self-Insert (Copy): You may copy the power of any Pony card currently on the shipping grid.",
     Flavor: "Kefentse gazed down into her dark, crimson wine, sighing dejectedly in the shadows of the unsavory bar. The daughter of a friendly pony-raised dragon and a zebra sage... but she had been utterly shamed. No. She had been framed! There was no blood on her claws! - Blood and Darkness, Chapter 4",
@@ -4575,7 +4575,7 @@ export const cardsList = [
     Gender: "Femme",
     Species: "Alicorn",
     Timeline: "(None)",
-    Keywords:  "G3, OC",
+    Keywords: "G3, OC",
     Character: "Kefentse",
     Power: "Mary Sue (Copy): You may copy the power of any Pony card currently on the shipping grid.",
     Flavor: "Kefentse gazed down into her bright, berry cordial, sighing dejectedly in the rainbow shadows of the bright and sparkly bar. The daughter of a friendly pony-raised dragon and a zebra sage... but she had been utterly shamed. No. She had been framed! There was no cake on her claws! - Cake and Darkness, Chapter 4",
@@ -4592,7 +4592,7 @@ export const cardsList = [
     Gender: "Masc",
     Species: "Earth Pony",
     Timeline: "(None)",
-    Keywords:  "Draft Horses, OC",
+    Keywords: "Draft Horses, OC",
     Character: "Kettle Master",
     Power: "Extremely British Move (Replace): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place.",
     Flavor: "\"I don't even remember what happened this morning.\"  - BobTheDalek Artists Draw Random Ships from Twilight Sparkle's Secret Shipfic Folder",
@@ -4609,7 +4609,7 @@ export const cardsList = [
     Gender: "Masc",
     Species: "Unicorn",
     Timeline: "(None)",
-    Keywords:  "Deer, King",
+    Keywords: "Deer, King",
     Character: "Aspen",
     Power: "The Forest Heart (Search): You may search the Ship or Pony discard pile for 1 card of your choice and put it into your hand. If that card is still in your hand at the end of your turn, discard it.",
     Flavor: "\"I'll do anything for my people,\" Aspen growled at the alabaster Alicorn. \"Just as you would. Now... what must I do to end this madness?\" Celestia only smiled. - Deerly Beloved",
@@ -4626,7 +4626,7 @@ export const cardsList = [
     Gender: "Masc",
     Species: "Changeling",
     Timeline: "(None)",
-    Keywords:  "King",
+    Keywords: "King",
     Character: "Thorax",
     Power: "Long Live the King (Shapeshift): King Thorax gains the name, symbols, and keywords of any Non-Pony of your choice until the end of your turn. This power also activates when King Thorax is moved to a new place on the grid. This power cannot be copied.",
     Flavor: "\"I hate to be the one to tell you this, Your Majesty...\" The changeling advisor who had once been Chrysalis' gulped. \"But while the title of 'King' may be slightly more fitting to you in particular, you're still expected to take on the maternal duties...\" - El Goonish Hive",
@@ -4643,7 +4643,7 @@ export const cardsList = [
     Gender: "Masc",
     Species: "Changeling",
     Timeline: "(None)",
-    Keywords:  "OC",
+    Keywords: "OC",
     Character: "Vespid",
     Power: "This Form is Nice (Special): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place. If you do, King Vespid gains the name, symbols, and keywords of the card he replaced until the end of your turn.",
     Flavor: "Only a smirk revealed Vespid's true nature. - Torn",
@@ -4660,7 +4660,7 @@ export const cardsList = [
     Gender: "Masc",
     Species: "Unicorn",
     Timeline: "(None)",
-    Keywords:  "Celebrity, Kirin, OC",
+    Keywords: "Celebrity, Kirin, OC",
     Character: "Kirinu Leaves",
     Power: "Wyld Stallyn (Special): Until the end of your turn, you may play [Alicorns] or Pony cards with the Princess keyword from the Pony discard pile onto the grid using Ship cards in your hand.",
     Flavor: "\"You're breathtaking!\" - A Long Night in Night City",
@@ -9224,7 +9224,7 @@ export const cardsList = [
     Species: "Pegasus",
     Timeline: "(None)",
     Keywords: "Villain",
-    Character:  "Flash Sentry",
+    Character: "Flash Sentry",
     Power: "Stealing Your Waifu (Special): When Waifu Thief Flash Sentry is removed from the grid, you may choose a Pony card on the shipping grid and remove both Waifu Thief Flash Sentry and the chosen card from the game.",
     Flavor: "\"But Twilight is MY waifu!\" - She Was My Everything",
     Set: "No Holds Barred: Card by Preston Moore",
@@ -9241,7 +9241,7 @@ export const cardsList = [
     Species: "Earth Pony",
     Timeline: "(None)",
     Keywords: "(None)",
-    Character:  "Wheat Grass",
+    Character: "Wheat Grass",
     Power: "A Day at the Wellness Center (Draw): You may draw 1 card from the Ship or Pony deck.",
     Flavor: "Rarity had asked why in Equestria she stayed with him. Wheat simply blushed and said she had her reasons. - What's Not to Like about Like?",
     Set: "Panel of Ponies",
@@ -9258,7 +9258,7 @@ export const cardsList = [
     Species: "Earth Pony",
     Timeline: "(None)",
     Keywords: "Coyote, Looney Tune, Toon",
-    Character:  "Wile E. Coyote",
+    Character: "Wile E. Coyote",
     Power: "Fast and Furry-ous (Special): On your third turn after activating this power, discard all Ship cards from the grid.",
     Flavor: "It's a limited number of signs. - Coyote vs. Acme",
     Set: "Watch Coyote vs. Acme",
@@ -9275,7 +9275,7 @@ export const cardsList = [
     Species: "Pegasus",
     Timeline: "(None)",
     Keywords: "Mane 6, Wonderbolt",
-    Character:  "Rainbow Dash",
+    Character: "Rainbow Dash",
     Power: "16.5 Wing Pony Power (Special): You may randomly take 1 card from the player to your right's hand and put it into your own hand. This power cannot be copied.",
     Flavor: "\"Listen up, Soarin! I may know absolutely nothing about dating, but I do know about competition! Those stallions out there are your competition, and you need to do whatever it takes to make sure they won't be dating anypony anytime soon! The way I see it, if you get with every stallion first, then all the mares will be single and ready to date you! Now get out there and date some guys!\" - Playing the Field",
     Set: "Wonderbolt Nights",
@@ -9292,7 +9292,7 @@ export const cardsList = [
     Species: "Unicorn",
     Timeline: "(None)",
     Keywords: "OC",
-    Character:  "Wishy-Washy",
+    Character: "Wishy-Washy",
     Power: "Wishing is the Boring Way Out! (Special): Whenever Wishy-Washy is shipped with 3 Ponies, you may discard her from the shipping grid and achieve an active Goal that is worth 1 point regardless of its requirements.",
     Flavor: "\"I told you, master! I cannot force ponies to fall in love with my magic!\" The Saddle Arabian looked truly downtrodden for not being able to grant Twilight Sparkle's wish... \"Can I at least wish for a date that would put any other royal advances to shame?\" the lavender mare replied with a hint of annoyance in her tone... - Wishes Do Come True",
     Set: "Gracious Givers Set 1",
@@ -9309,7 +9309,7 @@ export const cardsList = [
     Species: "Unicorn",
     Timeline: "(None)",
     Keywords: "OC",
-    Character:  "Wishy-Washy",
+    Character: "Wishy-Washy",
     Power: "Your Wish is My Command (Search): You may search the Ship or Pony discard pile for 1 card of your choice and put it into your hand. If that card is still in your hand at the end of your turn, discard it.",
     Flavor: "\"So I can truly ask for anything my heart desires?\" The Dracozebris gave the disembodied Saddle Arabian quite the hopeful stare. Her broken horn, her tarnished honor... it could all go away with a few simple words. \"Yes, my mistress. Anything you desire.\" \"Then I wish for your unyielding love and affection!\" Wishy's ears folded in response to this wish. - Blood and Darkness: Gaiden",
     Set: "Wish Upon a Star",
@@ -9326,7 +9326,7 @@ export const cardsList = [
     Species: "Earth Pony",
     Timeline: "(None)",
     Keywords: "Mane 6, Witch",
-    Character:  "Pinkie Pie",
+    Character: "Pinkie Pie",
     Power: "Bake a Portal (Special): You may draw 3 cards from the Ship and/or Pony decks, then discard 2 cards from your hand.",
     Flavor: "The tent reeked of incense, cardamom, cinnamon, and just a dash of chocolate icing. - Of Ponies and Peril, Prologue",
     Set: "Core Deck",
@@ -9343,7 +9343,7 @@ export const cardsList = [
     Species: "Pegasus",
     Timeline: "(None)",
     Keywords: "Wonderbolt",
-    Character:  "Spitfire",
+    Character: "Spitfire",
     Power: "Yes, Ma'am (Special): You may swap 2 [Pegasi] on the shipping grid.",
     Flavor: "Spitfire glanced down the list of cadets that she had been given. She was expecting the same type of wannabe Wonderbolts that usually come to the academy. She was right, but that was right until the moment she saw a very familiar name listed. \"Hmmm, she will make things interesting at the academy for a while.\" - Underneath the Uniform",
     Set: "Gracious Givers Set 1",
@@ -9360,7 +9360,7 @@ export const cardsList = [
     Species: "Unicorn",
     Timeline: "(None)",
     Keywords: "OC",
-    Character:  "Work Horse",
+    Character: "Work Horse",
     Power: "With Friends Like These (Special): You may discard Work Horse from the grid and play a Pony card with the #horsefamous keyword from the Pony discard pile in her place.",
     Flavor: "\"HAHA CAMELTOE RIGHT??? Leek and Pixel chortled. Work Horse could feel rage swelling deep inside her. She knew their time would come. Maybe not today. Maybe not tomorrow, but soon and for the rest of their lives...\" - 50 Shades of Camel",
     Set: "WEB CARD",
@@ -9377,7 +9377,7 @@ export const cardsList = [
     Species: "Earth Pony",
     Timeline: "(None)",
     Keywords: "OC",
-    Character:  "Cambium Root",
+    Character: "Cambium Root",
     Power: "Too Busy for Romance (Special): Work Mare Cambium Root cannot have more than 1 Ship card attached to her.",
     Flavor: "\"Stop lookin' and get ta' shovelin'.\" - All in a Day's Work",
     Set: "Card by Koonzy",
@@ -9394,7 +9394,7 @@ export const cardsList = [
     Species: "Pegasus",
     Timeline: "(None)",
     Keywords: "Daring Do",
-    Character:  "A.K. Yearling / Daring Do",
+    Character: "A.K. Yearling / Daring Do",
     Power: "Major Edits (Replace): While this card is in your hand, you may discard a Pony card from the grid and play this card in its place.",
     Flavor: "She called my prose purple! Of course the prose is purple! I'm purple!! - Twilight's Secret Diary, Volume XXIII",
     Set: "Adventure Pack",
@@ -9411,7 +9411,7 @@ export const cardsList = [
     Species: "Earth Pony",
     Timeline: "Dystopian Future",
     Keywords: "Villain, Vinyl Scratch, Witch",
-    Character:  "Vinyl Scratch",
+    Character: "Vinyl Scratch",
     Power: "Helpless (Special): Each player must discard all of their achieved Goals. Remove Wubpurgisnacht from the game afterwards. This power cannot be copied.",
     Flavor: "If everything is shipped, no unhappy things will exist. It may be a tragedy, but it'll all be part of the script. - I Won't Depend on Anyone Anymore",
     Set: "Pony Magi Octavia Magica",
@@ -9842,7 +9842,7 @@ export const cardsList = [
   },
   //Apple in the Orchard
   {
-    Image: "Images/Ships/A/Apple In The Orchard.webp",
+    Image: "Images/Ships/A/Apple in the Orchard.webp",
     Type: "Ship",
     Name: "Apple in the Orchard",
     Keywords: "Gender Change",
@@ -13133,39 +13133,2159 @@ export const cardsList = [
   //#endregion
   //#endregion
   //#region Goal Cards
-  //#endregion
-
-  /*
-  //Template
+  //#region Goal - 0-9
+  //"Just Experimenting"
   {
-    Image: "",
-    Type: "Ship",
-    
-    Link: ""
-  },
-  */
-  
-  /*
-  {
-    Image: "Images/Ships/Cabin in the Woods, Awooo!.png",
-    Type: "Ship",
-    Name: "Cabin in the Woods, Awooo!",
-    Keywords: "Play From Discard",
-    Power: "You may play the top card of the Pony discard pile using this Ship, rather than playing a Pony card from your hand.",
-    Flavor: "Rarity's heart pounded. If the spooky noises outside didn't get to her, the romantic tension would! - Night Fright",
+    Image: "Images/Goals/0-9/“Just Experimenting”.webp",
+    Type: "Goal",
+    Name: "\"Just Experimenting\"",
+    Points: "2",
+    Requirements: "Rainbow Dash is shipped with 3 [Femme] Ponies.",
+    Flavor: "Sure, she had several different mares on the hook right now, but weren't a mare's preferences fluid anyway? - Rock and Roll All Night",
     Set: "Core Deck",
-    Art: "Pixel Prism "
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1EDVlLImf4rwCR2F7G1eoXOSwLe-4yY3DQK_Y77gW48Y/edit?tab=t.axe4nreiraa2"
   },
+  //#endregion
+  //#region Goal - A
+  //A Blessing of Alicorns
   {
-    Image: "Images/Goals/Go Forth and Multiply.png",
+    Image: "Images/Goals/A/A Blessing of Alicorns.webp",
+    Type: "Goal",
+    Name: "A Blessing of Alicorns",
+    Points: "2",
+    Requirements: "There are 5 [Alicorns] on the grid.",
+    Flavor: "They glimmered in her beautiful sun, sparkling and pristine. All at once, Berry remembered some factoid that alicorns never poop. And especially now, watching their parade, she could believe it was true. - Sparkle Like the Wind",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1aVEqAAeVN0EM2kqEuY6CUXHdbjk3G8uRms9bm-oPU9c/edit?tab=t.tluyfeh5mg57"
+  },
+  //A Formal Affair
+  {
+    Image: "Images/Goals/A/A Formal Affair.webp",
+    Type: "Goal",
+    Name: "A Formal Affair",
+    Points: "2-3",
+    Requirements: "2 Raritys are shipped together. This Goal is worth 3 points if a [Masc] Rarity is shipped with a [Femme] Rarity.",
+    Flavor: "This was just like her fantasy: a handsome white stallion at an elegant ball. But instead of the boorish, cowardly \"Prince\" Blueblood, she had the elegant Elusive, the stallion she loved. Who cares what dimension he's from, or whose alternate he is? - The 63rd Dimension",
+    Set: "The 63rd Dimension",
+    Art: "jaquelindreamz",
+    Link: "https://docs.google.com/document/d/1aVEqAAeVN0EM2kqEuY6CUXHdbjk3G8uRms9bm-oPU9c/edit?tab=t.wmgv0kd0mnwl"
+  },
+  //A Hoard of Princesses
+  {
+    Image: "Images/Goals/A/A Hoard of Princesses.webp",
+    Type: "Goal",
+    Name: "A Hoard of Princesses",
+    Points: "3",
+    Requirements: "A Pony with the Dragon keyword is shipped with 3 Ponies with the Princess keyword.",
+    Flavor: "Celestia looked up with dread and indignation as the terrifying, large dragon leaned down, his jaw cracked in a grin of victory that carried the smell of embers and smoke on his teeth. And then he held up a puffy pink dress and a golden brush. It was going to be a long day. - An Alabaster Statuette",
+    Set: "Gracious Givers Set 1",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1aVEqAAeVN0EM2kqEuY6CUXHdbjk3G8uRms9bm-oPU9c/edit?tab=t.se0yj29is7nu"
+  },
+  //A Perfect World
+  {
+    Image: "Images/Goals/A/A Perfect World.webp",
+    Type: "Goal",
+    Name: "A Perfect World",
+    Points: "3",
+    Requirements: "There are no [Masc] Ponies or [Alicorns] on the grid.",
+    Flavor: "\"Men will be swallowed by the abyss, for they have no place in paradise. The blight known as Alicorns will be purged. For my world has no need for thrones. Because every little pony will be treated as equals because I say they are. No more gods and no more kings. My beautiful world. A world where women never have to fear again.\" - MY LITTLE PONY - THE ABYSS",
+    Set: "Tamersverse",
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1aVEqAAeVN0EM2kqEuY6CUXHdbjk3G8uRms9bm-oPU9c/edit?tab=t.jkbos0ake3za"
+  },
+  //After This, We'll Need Rehab
+  {
+    Image: "Images/Goals/A/After This, We'll Need Rehab.webp",
+    Type: "Goal",
+    Name: "After This, We'll Need Rehab",
+    Points: "2",
+    Requirements: "2 Ponies with the #horsefamous keyword are shipped together.",
+    Flavor: "The ritual shipping was complete. Damp with exhaustion, they scrawled the final words, dotted their t's, and crossed their i's. \"It is done,\" wheezed Mwai. \"God help us all.\" - Meeting of the Masters",
+    Set: "No Holds Barred: Card by the Shipfic Crew",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1aVEqAAeVN0EM2kqEuY6CUXHdbjk3G8uRms9bm-oPU9c/edit?tab=t.xbqgzjn5ahfd"
+  },
+  //Ain't No Party Like a Pinkie Pie Party
+  {
+    Image: "Images/Goals/A/Ain't No Party Like A Pinkie Pie Party.webp",
+    Type: "Goal",
+    Name: "Ain't No Party Like a Pinkie Pie Party",
+    Points: "1",
+    Requirements: "Pinkie Pie is shipped with 4 Ponies.",
+    Flavor: "\"It never ends,\" sobbed Pinkie as her cracked hooves danced precariously across the floor. She suddenly began to headbang. \"I can't make it stop! Please, Twilight! Please help me!\" But Twilight only shook her head. \"I'm sorry, Pinkie. Pinkie Pie parties...\" Her eyes hardened. \"Don't stop.\" - Party Hardy: Party in Hell",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1aVEqAAeVN0EM2kqEuY6CUXHdbjk3G8uRms9bm-oPU9c/edit?tab=t.mk7gvwiao411"
+  },
+  //All Straight Ponies Go to Hell
+  {
+    Image: "Images/Goals/A/All Straight Ponies Go to Hell.webp",
+    Type: "Goal",
+    Name: "All Straight Ponies Go to Hell",
+    Points: "1",
+    Requirements: "You discard a [Masc]/[Femme] Ship from the shipping grid.",
+    Flavor: "\"As it turns out, gay ponies like Sky Wishes are reborn again as ponies. Forced to live in Equestria as a pony for all eternity. A fate far worse than hell because they are a pony.\" - My Little Pony X DBZ X Sonic Underground - The Tournament of Power!!",
+    Set: "Tamersverse",
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1aVEqAAeVN0EM2kqEuY6CUXHdbjk3G8uRms9bm-oPU9c/edit?tab=t.klr31rh58yoy"
+  },
+  //Alone at the End of Time
+  {
+    Image: "Images/Goals/A/Alone at the End of Time.webp",
+    Type: "Goal",
+    Name: "Alone at the End of Time",
+    Points: "0",
+    Requirements: "There are no cards on the grid except the Start card. When you achieve this Goal, you may remove the Start card from the game and replace it with a Start card from your collection.",
+    Flavor: "\"A single choice can lead you into an eternity of love or loneliness. I've lived for so long that I've forgotten Braeburn's face, and Big Mac's, and everypony else's. If I could go back to choose all over again, what do you think I would choose?\" - MY LITTLE PONY THE MOVIE: INFECTION",
+    Set: "Tamersverse",
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1aVEqAAeVN0EM2kqEuY6CUXHdbjk3G8uRms9bm-oPU9c/edit?tab=t.e1fu4i2ry29"
+  },
+  //An Eclectic Cast
+  {
+    Image: "Images/Goals/A/An Eclectic Cast.webp",
+    Type: "Goal",
+    Name: "An Eclectic Cast",
+    Points: "1",
+    Requirements: "3 Ponies that are each a different species and do not share any keywords are shipped in a chain.",
+    Flavor: "\"You guys are really fine with calling yourselves outcasts on purpose?\" - MY LITTLE PONY: MONSTER SCHOOL!!",
+    Set: "Tamersverse",
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1aVEqAAeVN0EM2kqEuY6CUXHdbjk3G8uRms9bm-oPU9c/edit?tab=t.135qhqnaef0e"
+  },
+  //And We're Here Too
+  {
+    Image: "Images/Goals/A/And We're Here Too.webp",
+    Type: "Goal",
+    Name: "And We're Here Too",
+    Points: "1",
+    Requirements: "2 Background Ponies are shipped together. (Ponies that don't have the Mane 6 or OC keyword are Background Ponies.)",
+    Flavor: "\"Don't you think this fic is a little too mainstream? Surely we can dig deeper.\" - Never Back Down",
+    Set: "Card by Glitchen",
+    Art: "Shivall",
+    Link: "https://docs.google.com/document/d/1aVEqAAeVN0EM2kqEuY6CUXHdbjk3G8uRms9bm-oPU9c/edit?tab=t.pvrvj0qg0aw6"
+  },
+  //At the Gala
+  {
+    Image: "Images/Goals/A/At the Gala.webp",
+    Type: "Goal",
+    Name: "At the Gala",
+    Points: "2",
+    Requirements: "3 Ponies with the CMC keyword are shipped in a chain.",
+    Flavor: "\"And we had the best night EVER!\" - Having a Ball",
+    Set: "Gone But Not Forgotten",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1aVEqAAeVN0EM2kqEuY6CUXHdbjk3G8uRms9bm-oPU9c/edit?tab=t.p253vnawhj9o"
+  },
+  //Awkward Love
+  {
+    Image: "Images/Goals/A/Awkward Love.webp",
+    Type: "Goal",
+    Name: "Awkward Love",
+    Points: "2-3",
+    Requirements: "2 Fluttershys are shipped together. This Goal is worth 3 points if a [Masc] Fluttershy is shipped with a [Femme] Fluttershy.",
+    Flavor: "\"Um, do you want to take a walk in the woods? I hear the robins' eggs have hatched,\" Butterscotch asked. \"Um, I guess so. I mean, if you want to...\" she answered nervously. \"AARRGH!\" Rainbow Blitz yelled from his overlook, clearly annoyed. \"JUST BANG ALREADY!\" - The 63rd Dimension",
+    Set: "The 63rd Dimension",
+    Art: "bystarry-bat1",
+    Link: "https://docs.google.com/document/d/1aVEqAAeVN0EM2kqEuY6CUXHdbjk3G8uRms9bm-oPU9c/edit?tab=t.rrmeugs8fnvp"
+  },
+  //#endregion
+  //#region Goal - B
+  //Bang Velvet
+  {
+    Image: "Images/Goals/B/Bang Velvet.webp",
+    Type: "Goal",
+    Name: "Bang Velvet",
+    Points: "2",
+    Requirements: "You play 3 OC/non-OC Ships in a single turn.",
+    Flavor: "\"That's what I'm trying to do!\" - fizzlefer Artists Draw Random Self-Insert Shipping",
+    Set: "youtube.com/@DraftHorses",
+    Art: "Timsplosion",
+    Link: "https://docs.google.com/document/d/1ngMN9OhlQW6_ne8GyxAysNjTI1GvJyIRQUKKuf80hyg/edit?tab=t.4h68z2ql270j"
+  },
+  //Besties!
+  {
+    Image: "Images/Goals/B/Besties!.webp",
+    Type: "Goal",
+    Name: "Besties!",
+    Points: "2",
+    Requirements: "2 Ponies with the Uni keyword are shipped together.",
+    Flavor: "Silver Spoon had proven herself in every way that could have mattered. Sweetie Belle had to admit, any remaining traces of the cruel filly she'd known before had long ago been washed away by time. - Emerging Harmony",
+    Set: "Ponyville University",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1ngMN9OhlQW6_ne8GyxAysNjTI1GvJyIRQUKKuf80hyg/edit?tab=t.qtpkffblq61j"
+  },
+  //Better Together
+  {
+    Image: "Images/Goals/B/Better Together.webp",
+    Type: "Goal",
+    Name: "Better Together",
+    Points: "3",
+    Requirements: "Brownie Bun and Richard are shipped together.",
+    Flavor: "\"I didn't marry just any pony,\" Richard laughed. \"I married my best friend.\" - Say Yes to the Dress",
+    Set: "Horse Wife Pack",
+    Art: "TJPones",
+    Link: "https://docs.google.com/document/d/1ngMN9OhlQW6_ne8GyxAysNjTI1GvJyIRQUKKuf80hyg/edit?tab=t.7g8hi2hgpqtn"
+  },
+  //Beware the Groove
+  {
+    Image: "Images/Goals/B/Beware the Groove.webp",
+    Type: "Goal",
+    Name: "Beware the Groove",
+    Points: "2",
+    Requirements: "You break up a Ship between an  [Alicorn] and a Pony with the Elder keyword.",
+    Flavor: "Granny laid in the mud, rain spattering across her face as she stared up at the grey skies and the castle ramparts. Celestia, her dearest and oldest friend, had had her defenestrated, but that didn't hurt nearly as much as the betrayal... - A Wrinkle in Time",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1ngMN9OhlQW6_ne8GyxAysNjTI1GvJyIRQUKKuf80hyg/edit?tab=t.9t8bvpljxowg"
+  },
+  //Big Mac Is Big Mackin'
+  {
+    Image: "Images/Goals/B/Big Mac Is Big Mackin'.webp",
+    Type: "Goal",
+    Name: "Big Mac Is Big Mackin'",
+    Points: "2",
+    Requirements: "Big Mac is shipped with 3 [Femme] Ponies.",
+    Flavor: "He couldn't deny it: he was the talk of the town with his muscular flanks and his strong plot. His strong plot to take over as mayor! - Electoral College Girls",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1ngMN9OhlQW6_ne8GyxAysNjTI1GvJyIRQUKKuf80hyg/edit?tab=t.8nn312ljjf"
+  },
+  //Bonus Stage 
+  {
+    Image: "Images/Goals/B/Bonus Stage.webp",
+    Type: "Goal",
+    Name: "Bonus Stage",
+    Points: "2",
+    Requirements: "Button Mash is shipped with Sweetie Belle.",
+    Flavor: "\"Please, Sweetie, just one more game! One more! I almost had the high score! Come on! I promise! It won't take long! Just ten more minutes! Five? One? I'll do anything!\" Button's pleas finally reached her ears. \"Anything? Let's play a new game!\" - Press Heart to Continue",
+    Set: "Made Our Mark",
+    Art: "Arcadian Phoenix",
+    Link: "https://docs.google.com/document/d/1ngMN9OhlQW6_ne8GyxAysNjTI1GvJyIRQUKKuf80hyg/edit?tab=t.6x09ut9sg8xe"
+  },
+  //Book Club
+  {
+    Image: "Images/Goals/B/Book Club.webp",
+    Type: "Goal",
+    Name: "Book Club",
+    Points: "3",
+    Requirements: "Twilight Sparkle is shipped with 5 Ponies.",
+    Flavor: "\"Now,\" Twilight said, smiling at the attentive, happy faces around her. \"Next we're going to read A Critical Study of Ancient Influences from the Neighji Period!\" The crowd cheered! They loved learning!! - Twilight's Super Successful Book Club!",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1ngMN9OhlQW6_ne8GyxAysNjTI1GvJyIRQUKKuf80hyg/edit?tab=t.qze5vgw9tnmy"
+  },
+  //Buck to the Rainboom
+  {
+    Image: "Images/Goals/B/Buck to the Rainboom.webp",
+    Type: "Goal",
+    Name: "Buck to the Rainboom",
+    Points: "3",
+    Requirements: "Scootaloo is shipped with a [Dystopian Future] Rainbow Dash.",
+    Flavor: "\"Dash, what have you done? You burst Winona!\" Scootaloo cried. \"No one is burst, Scootie! Winona set off to the future in one minute and twenty seconds flat!\" - Buck To The Rainboom, Chapter 2",
+    Set: "WEB CARD",
+    Art: "Rainihorn",
+    Link: "https://docs.google.com/document/d/1ngMN9OhlQW6_ne8GyxAysNjTI1GvJyIRQUKKuf80hyg/edit?tab=t.m4yhvk5omonq"
+  },
+  //Budding Curiosity
+  {
+    Image: "Images/Goals/B/Budding Curiosity.webp",
+    Type: "Goal",
+    Name: "Budding Curiosity",
+    Points: "3",
+    Requirements: "A Pony is shipped with an opposite-gendered version of themself.",
+    Flavor: "Applebrandy blushed as Applejack circled him, eyeing him up and down. \"So it worked,\" she said, mostly to herself. \"And here ah thought it was just a silly myth...\" - Brandywine",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1ngMN9OhlQW6_ne8GyxAysNjTI1GvJyIRQUKKuf80hyg/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - C
+  //Cargo Ship
+  {
+    Image: "Images/Goals/C/Cargo Ship.webp",
+    Type: "Goal",
+    Name: "Cargo Ship",
+    Points: "3",
+    Requirements: "2 Ponies with the Object keyword are shipped together.",
+    Flavor: "He was her rock. She gave him endless comfort. It was a match made in heaven. - Diamond in the Rough",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.gwlbatfrlacv"
+  },
+  //Carpe Diem
+  {
+    Image: "Images/Goals/C/Carpe Diem.webp",
+    Type: "Goal",
+    Name: "Carpe Diem",
+    Points: "2",
+    Requirements:" A Pony with the Kirin keyword is shipped with Celestia.",
+    Flavor: "It had been so long since Princess Celestia had a saucer of the amazing neightpon drink called \"sake.\" Her face flushed with excitement; she couldn't help but wrap her hoof around the Shrine Priestess, Lady Snow. This would be a day they would never forget. - Snow Day",
+    Set: "Equestria Expanded: Neighpon",
+    Art: "MingRaine",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.8g774b4x446t"
+  },
+  //Caught and Candy
+  {
+    Image: "Images/Goals/C/Caught and Candy.webp",
+    Type: "Goal",
+    Name: "Caught and Candy",
+    Points: "3",
+    Requirements: "A Pony with the Kirin keyword is shipped with Discord.",
+    Flavor: "The others gasped as the lovestruck Kirin took a bite of the chaotic candy. Twilight had tried to warn her, but the dragon half of her body could not deny her feelings for the draconequus. - Tales of the Priestess",
+    Set: "Equestria Expanded: Neighpon",
+    Art: "MingRaine",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.6kbxssq1bxtj"
+  },
+  //Chancellor Puddinghead's Entourage
+  {
+    Image: "Images/Goals/C/Chancellor Puddinghead's Entourage.webp",
+    Type: "Goal",
+    Name: "Chancellor Puddinghead's Entourage",
+    Points: "2",
+    Requirements: "You play 3 [Earth Ponies] in a single turn.",
+    Flavor: "The ponies came together nigh, prancing hooves and heads held high; for everypony knew for sure that horns and wings were not the cure! - Hearth's Warming: A Detailed Account",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.zr8xhaszgvu"
+  },
+  //Charity Auction
+  {
+    Image: "Images/Goals/C/Charity Auction.webp",
+    Type: "Goal",
+    Name: "Charity Auction",
+    Points: "3",
+    Requirements: "2 gender-swapped Ponies are shipped together.",
+    Flavor: "Bluebell caught Elusive's glance as she shifted uncomfortably on the stage. They really didn't want to spend more time together than they had to, but fate had thrown them together tonight... - Canterlot Miracles",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.bwly531n05ar"
+  },
+  //Cider Squeezin'
+  {
+    Image: "Images/Goals/C/Cider Squeezin'.webp",
+    Type: "Goal",
+    Name: "Cider Squeezin'",
+    Points: "1",
+    Requirements: "Applejack is shipped with 4 Ponies.",
+    Flavor: "\"Well, git along, l'il doggies!\" Applejack said, a coy smile for the strapping stallions flanking her as they hauled barrels into the dense, shaded orchard in a deep, distant corner of Sweet Apple Acres. \"Time to make hay while th' sun's still shinin', y'hear?\" - Applebuckin' Season",
+    Set: "Extra Credit", 
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.zapsjd9fp3i5"
+  },
+  //Clown College
+  {
+    Image: "Images/Goals/C/Clown College.webp",
+    Type: "Goal",
+    Name: "Clown College",
+    Points: "3",
+    Requirements: "There are 4 Ponies with the Clown keyword on the grid.",
+    Flavor: "\"No, clowns may not be a protected minority group, but they are still my people.\" - MY LITTLE PONY: REAL HOUSEWIVES OF PONYVILLE",
+    Set: "Tamersverse",
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.kzb65017z2uz"
+  },
+  //Commander Hurricane's Army
+  {
+    Image: "Images/Goals/C/Commander Hurricane's Army.webp",
+    Type: "Goal",
+    Name: "Commander Hurricane's Army",
+    Points: "2",
+    Requirements: "You play 3 [Pegasi] in a single turn.",
+    Flavor: "Can't you see we're left behind? We've got to sail into the sky! We'll make the air and land our own and kick that snobby Plat'num throne! - Hearth's Warming: A Detailed Account",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.hxndmb73e7lo"
+  },
+  //Costume Change
+  {
+    Image: "Images/Goals/C/Costume Change.webp",
+    Type: "Goal",
+    Name: "Costume Change",
+    Points: "1",
+    Requirements: "When this Goal is drawn, if Fanfic Detective Rarity is the Start card, she wins this Goal immediately. You swap two versions of the same Pony.",
+    Flavor: "\"Is she talking to herself?\" Rarity asked. \"Yeah, she's been doing it for about a minute now. She just barged in here, threw up a curtain, and started changing.\" Twilight replied. \"I can't say that's the strangest thing I've seen in my shop, but it's definitely in the top five.\" - The Mare in White",
+    Set: "Crusader! Promo #4",
+    Art: "Darelith",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.7kjao8k1ca72"
+  },
+  //Coup D'etat
+  {
+    Image: "Images/Goals/C/Coup D'etat.webp",
+    Type: "Goal",
+    Name: "Coup D'etat",
+    Points: "3",
+    Requirements: "You replace 4 Pony cards in a single turn.",
+    Flavor: "There was no menace in Rarity's voice. That was the worst thing. She was calm. She was at peace, and even seemed to think her actions were kind. \"We shall do things rather differently from now on,\" she said. \"And some ponies will not like it, I expect. But you cannot make a fine garment without making a few cuts, and either their objections will have to go, or they will.\" - Of Ponies and Peril, Chapter 3",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.6hx5a6lgaaal"
+  },
+  //Creative Differences
+  {
+    Image: "Images/Goals/C/Creative Differences.webp",
+    Type: "Goal",
+    Name: "Creative Differences",
+    Points: "2",
+    Requirements: "You break up a Ship between 2 Ponies with the Dazzlings keyword.",
+    Flavor: "\"Okay, girls. Hayburgers are ten bits apiece, so I'll just order us some for the road,\" Adagio said with an eye-roll. \"Ugh, again? That's the third night in a row! Why don't we get some pizza?\" Aria replied. \"That's a funny way to say tacos! Looks like it's two to one, Dagi!\" Sonata exclaimed. - The Odyssey ",
+    Set: "Siren's Song",
+    Art: "Ashley Nichols",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.hhktvpnimpdb"
+  },
+  //Crisis Crossover
+  {
+    Image: "Images/Goals/C/Crisis Crossover.webp",
+    Type: "Goal",
+    Name: "Crisis Crossover",
+    Points: "2",
+    Requirements: "2 Ponies with the G5 keyword are shipped with a Pony without that keyword.",
+    Flavor: "\"Whoa, whoa, whoa!\" Hitch sputtered, pulling his lips away from Fluttershy. \"I still don't know how we're connected in canon!\" \"What does that matter?\" Discord asked from the sidelines, chucking popcorn. \"We pick and choose the canon we like anyway!\" - Blurring the Line",
+    Set: "Card by Str8aura",
+    Art: "Str8aura",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.evtq8x3pjv1n"
+  },
+  //Cross-Generational Appeal
+  {
+    Image: "Images/Goals/C/Cross-Generational Appeal.webp",
+    Type: "Goal",
+    Name: "Cross-Generational Appeal",
+    Points: "2",
+    Requirements: "A Pony with the G3 or G5 keyword is shipped with a Pony without that respective keyword.",
+    Flavor: "\"My name is Sunny Starscout. We've heard so much about you, oh Great Purple One.\" - My Little Pony: Pinkie Pie Participates In A Joke-Off",
+    Set: "Tamersverse",
+    Art: "Tamers12345", 
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.fskofwoe1650"
+  },
+  //Cutie Mark Courtship
+  {
+    Image: "Images/Goals/C/Cutie Mark Courtship.webp",
+    Type: "Goal",
+    Name: "Cutie Mark Courtship",
+    Points: "2",
+    Requirements: "2 Ponies with the CMC keyword are shipped together.",
+    Flavor: "\"You've always got me,\" Babs said to Scootaloo, and there could be no doubt that she would. Their noses touched, and almost in a whisper, Scootaloo said, \"Cutie Mark Crusaders stick together.\" - Emerging Harmony",
+    Set: "Ponyville University",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.1a5u00e4t8f2"
+  },
+  //Cutie Mark Crusaders Forever!
+  {
+    Image: "Images/Goals/C/Cutie Mark Crusaders Forever!.webp",
+    Type: "Goal",
+    Name: "Cutie Mark Crusaders Forever!",
+    Points: "3",
+    Requirements: "You discard 3 Pony cards with the CMC keyword from the shipping grid in a single turn.",
+    Flavor: "They say the spirit of Old Man McCutiemark haunts this very clubhouse. His ghost gives cutie marks to little fillies in need, and by the look of things, the legends are true after all! - Ghosts of Fillies Past",
+    Set: "Made Our Mark",
+    Art: "Arcadian Phoenix",
+    Link: "https://docs.google.com/document/d/1F45HOZ6gsx-zK1V9EBIFIsZf78i0wRyGknfuTFwWTm8/edit?tab=t.gnuvz5vdxxyk"
+  },
+  //#endregion
+  //#region Goal - D
+  //Daring Don't
+  {
+    Image: "Images/Goals/D/Daring Don't.webp",
+    Type: "Goal",
+    Name: "Daring Don't",
+    Points: "2",
+    Requirements: "Daring Do is shipped with Twilight Sparkle and Rainbow Dash.",
+    Flavor: "Daring Do smiled super big at Twilight and said, \"Of course you can come on my adventure! You're the best pony ever!\" And then she gave her the biggest hug! Oh, and Rainbow Dash came too. - The Mists of Alki Tumba",
+    Set: "Adventure Pack",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1OLocYE4eZVRiibEIdPasMjdroFbL00_xk8NU_1Nc2pY/edit?tab=t.frveb7g7aoh0"
+  },
+  //Dark Horse Dance Card
+  {
+    Image: "Images/Goals/D/Dark Horse Dance Card.webp",
+    Type: "Goal",
+    Name: "Dark Horse Dance Card",
+    Points: "3",
+    Requirements: "You play 2 OC/OC Ships in a single turn. When you achieve this Goal, you may swap any number of OCs used to achieve this Goal with other Pony cards on the shipping grid.",
+    Flavor: "Artrageous winked, then smiled at Cheesecake. \"Detective, Ladybug and Nightguard Reluctance are my alibis. We were dancing. I'm willing to show you what I learned\" - Kiss Kiss, Clop Clop",
+    Set: "No Holds Barred: Card by Johanu Boulton",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1OLocYE4eZVRiibEIdPasMjdroFbL00_xk8NU_1Nc2pY/edit?tab=t.dru71u4dfntb"
+  },
+  //Darkest Day
+  {
+    Image: "Images/Goals/D/Darkest Day.webp",
+    Type: "Goal",
+    Name: "Darkest Day",
+    Points: "2",
+    Requirements: "3 Ponies with the Nightmare keyword are shipped in a chain.",
+    Flavor: "Fire crackled as the night-twisted creatures faced each other in the ruins of Ponyville. They stared into each other's eyes, flicking from monster to monster. Once, they had been close. But now they could not remember why. The one that had once been Rarity stepped back, then turned. \"Useless,\" she muttered. The group departed. - Cry for Nopony, Chapter 3",
+    Set: "The Mean Six",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1OLocYE4eZVRiibEIdPasMjdroFbL00_xk8NU_1Nc2pY/edit?tab=t.pzlr8aws3s9m"
+  },
+  //Deep Cover
+  {
+    Image: "Images/Goals/D/Deep Cover.webp",
+    Type: "Goal",
+    Name: "Deep Cover",
+    Points: "3",
+    Requirements: "2 [Changelings] are shipped together.",
+    Flavor: "Clypeus preened in the mirror, making certain her violet mane was just so and that her white-clad figure was trim and perfect. Unwittingly, Halteres was doing the same. - Switcheroo",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1OLocYE4eZVRiibEIdPasMjdroFbL00_xk8NU_1Nc2pY/edit?tab=t.5p4gctx3oo2k"
+  },
+  //Diplomatic Relations
+  {
+    Image: "Images/Goals/D/Diplomatic Relations.webp",
+    Type: "Goal",
+    Name: "Diplomatic Relations",
+    Points: "3",
+    Requirements: "Shining Armor is shipped with Cadance and Chrysalis.",
+    Flavor: "\"Diplomacy achieved.\" \"Treaty approved.\" - MY LITTLE PONY THE MOVIE: SWEETIE BELLE IN LOVE",
+    Set: "Tamersverse",
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1OLocYE4eZVRiibEIdPasMjdroFbL00_xk8NU_1Nc2pY/edit?tab=t.1kp580pma7ys"
+  },
+  //Doctor, Doctor
+  {
+    Image: "Images/Goals/D/Doctor, Doctor.webp",
+    Type: "Goal",
+    Name: "Doctor, Doctor",
+    Points: "2",
+    Requirements: "2 Ponies with the Nurse keyword are shipped with a Pony without that keyword.",
+    Flavor: "\"Patient reports ‘many ouchies.' Administering kisses to her boo-boos has been advised.\" - Get Back Up Again",
+    Set: "Card by Glitchen",
+    Art: "nekocrispy",
+    Link: "https://docs.google.com/document/d/1OLocYE4eZVRiibEIdPasMjdroFbL00_xk8NU_1Nc2pY/edit?tab=t.nxx67lxre697"
+  },
+  //#endregion
+  //#region Goal - E
+  //Enjoying the Scenery
+  {
+    Image: "Images/Goals/E/Enjoying the Scenery.webp",
+    Type: "Goal",
+    Name: "Enjoying the Scenery",
+    Points: "1",
+    Requirements: "Rarity is shipped with 4 Ponies.",
+    Flavor: "\"But Rarity,\" Caramel whined, trying to get used to the weird garment, \"why can't I just be naked like usual?\" Rarity snapped her fan shut. \"Because, darling, this is much nicer to look at.\" Caramel didn't get it, but whatever Rarity wants, Rarity gets. - Pool Toys",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1r5-bMQ73j0EUgmBjBskA-3XsvnVVgPSaKnbShDJSmPU/edit?tab=t.6p2yfsyskd5x"
+  },
+  //Epidemic
+  {
+    Image: "Images/Goals/E/Epidemic.webp",
+    Type: "Goal",
+    Name: "Epidemic",
+    Points: "3",
+    Requirements: "You play 2 Love Poisons in a single turn.",
+    Flavor: "The crusaders nailed the last board to the window and cringed, trading terrified glances. Outside, the shrieking, clamoring cries of \"sugar pie\" and \"cuddle-wuddle boopy bear\" were the clarion call of the apocalypse. - Last Days in Ponyville",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1r5-bMQ73j0EUgmBjBskA-3XsvnVVgPSaKnbShDJSmPU/edit?tab=t.z0kbyl2afndl"
+  },
+  //Evil Society of Evil
+  {
+    Image: "Images/Goals/E/Evil Society of Evil.webp",
+    Type: "Goal",
+    Name: "Evil Society of Evil",
+    Points: "3",
+    Requirements: "6 Ponies with the Villain keyword are shipped in a chain.",
+    Flavor: "Nightmare Moon blushed. \"Why, Chrysalis, that wasn't necessary; it's not even my birthday.\" The burlap sack made angry Celestia noises. Discord scoffed. \"I helped too, which you'd notice if you weren't so lovey-dovey over Princess Blackened Swiss Cheese.\" - Dark Council",
+    Set: "Extra Credit", 
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1r5-bMQ73j0EUgmBjBskA-3XsvnVVgPSaKnbShDJSmPU/edit?tab=t.fcvv5hytk5lz"
+  },
+  //Expanding the Dating Pool
+  {
+    Image: "Images/Goals/E/Expanding the Dating Pool.webp",
+    Type: "Goal",
+    Name: "Expanding the Dating Pool", 
+    Points: "3",
+    Requirements: "A Pony with the Batpony keyword is shipped with 4 Ponies with a species keyword other than Batpony. (Dragon, Griffin, and Zebra are examples of species keywords.)",
+    Flavor: "He stared up at the stallion standing above him. Were those... fangs? - First Encounter",
+    Set: "Nocturnal Adventures",
+    Art: "Koonzy",
+    Link: "https://docs.google.com/document/d/1r5-bMQ73j0EUgmBjBskA-3XsvnVVgPSaKnbShDJSmPU/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - F
+  //Fabulosity
+  {
+    Image: "Images/Goals/F/Fabulosity.webp",
+    Type: "Goal",
+    Name: "Fabulosity",
+    Points: "2",
+    Requirements: "2 Raritys are shipped together.",
+    Flavor: "\"I do believe you'd look better with a hat,\" Rarity said to Rarity. \"A fabulous idea. But I think you'd look better WITHOUT it,\" Rarity replied with a sly smile. - Kiss and Tell",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1nu5w8rP9X7TpxVA17V9r1ky0mcjEuuSS_8lP_L-xW0g/edit?tab=t.hj64ht83ml1v"
+  },
+  //Family Appreciation Day
+  {
+    Image: "Images/Goals/F/Family Appreciation Day.webp",
+    Type: "Goal",
+    Name: "Family Appreciation Day",
+    Points: "2",
+    Requirements: "4 Ponies with the Apple keyword are shipped in a chain.",
+    Flavor: "Big Mac was as sturdy as an ancient oak. Applejack had enough smarts for a whole herd of sheep. And Granny was as wise as the earth itself. But those aren't the only things that set the Apple Family apart from every other family in Ponyville... - Passion in Cider", 
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1nu5w8rP9X7TpxVA17V9r1ky0mcjEuuSS_8lP_L-xW0g/edit?tab=t.ntprlm6jskdv"
+  },
+  //Fate Breakers
+  {
+    Image: "Images/Goals/F/Fate Breakers.webp",
+    Type: "Goal",
+    Name: "Fate Breakers",
+    Points: "2",
+    Requirements: "Logic Gate is shipped with Flickering Oracle.",
+    Flavor: "\"You're not a customer, you fool.\" Oracle snapped back at the behatted time auditor. \"You don't get to hear what you want to hear, wrapped in some vague platitude. I don't care what you've seen or how inevitable you think it is! We can change the future.\" - No Time Like the Present",
+    Set: "No Holds Barred: Card by Makuru",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1nu5w8rP9X7TpxVA17V9r1ky0mcjEuuSS_8lP_L-xW0g/edit?tab=t.npny2rehx48t"
+  },
+  //Filling up the Man Bag
+  {
+    Image: "Images/Goals/F/Filling up the Man Bag.webp",
+    Type: "Goal",
+    Name: "Filling up the Man Bag",
+    Points: "2",
+    Requirements: "You replace 5 Pony cards in a single turn.",
+    Flavor: "\"It's not a purse! It's a man bag!!!\" - Packrat",
+    Set: "WEB CARD",
+    Art: "Arcadian Phoenix",
+    Link: "https://docs.google.com/document/d/1nu5w8rP9X7TpxVA17V9r1ky0mcjEuuSS_8lP_L-xW0g/edit?tab=t.7jcn6rgoopc4"
+  },
+  //Fleet Admiral
+  {
+    Image: "Images/Goals/F/Fleet Admiral.webp",
+    Type: "Goal",
+    Name: "Fleet Admiral",
+    Points: "3",
+    Requirements: "You play 7 Ship cards in a single turn.",
+    Flavor: "Major General Rainbow Dash stamped her hoof on the mithril airship floor. \"Celestia H. Faust, what is that airmare trying to pull?\" First Mate Thunderlane looked up from his console nervously. \"I... I think she's trying to corral them into formation.\" - Of Ponies and Peril, Chapter 48",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1nu5w8rP9X7TpxVA17V9r1ky0mcjEuuSS_8lP_L-xW0g/edit?tab=t.y7icmqdtw5zq"
+  },
+  //Fluttershy's Home for Redeemed Evil-Doers
+  {
+    Image: "Images/Goals/F/Fluttershy's Home for Redeemed Evil-Doers.webp",
+    Type: "Goal",
+    Name: "Fluttershy's Home for Redeemed Evil-Doers",
+    Points: "2",
+    Requirements: "Fluttershy is shipped with 3 Ponies with the Villain keyword.",
+    Flavor: "By now, Fluttershy had gotten very good at analyzing, manipulating, and, where necessary, ignoring seething, impotent rage. If she ever got time to write a textbook on her process, that would, indeed, be the first chapter. - Healing Song",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1nu5w8rP9X7TpxVA17V9r1ky0mcjEuuSS_8lP_L-xW0g/edit?tab=t.3uqzfa4xafmn"
+  },
+  //For My Country
+  {
+    Image: "Images/Goals/F/For My Country.webp",
+    Type: "Goal",
+    Name: "For My Country",
+    Points: "3",
+    Requirements: "A [Masc] Pony is shipped with 2 [Femme] Ponies with the Duchess, Queen, and/or Princess keyword.",
+    Flavor: "\"Tonight, I stand between two powerful forces that ought to be united, for diplomacy, no, for Equestria. I will have lots of heterosexual sex with not one, but two of Equestria's ruling monarchs, after we get back from Red Lobster. In hopes that together we can build better and forge a most beautiful future for those who come after.\" - MY LITTLE PONY THE MOVIE: SWEETIE BELLE IN LOVE",
+    Set: "Tamersverse",
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1nu5w8rP9X7TpxVA17V9r1ky0mcjEuuSS_8lP_L-xW0g/edit?tab=t.rxeqhsiufmsa"
+  },
+  //For the Love of Fruit
+  {
+    Image: "Images/Goals/F/For the Love of Fruit.webp",
+    Type: "Goal",
+    Name: "For the Love of Fruit",
+    Points: "2",
+    Requirements: "5 Ponies with a Fruit keyword are shipped in a chain. (Apple, Mango, and Pear are Fruit keywords.)",
+    Flavor: "\"The one fruit to rule them all.\" - Lord of the Things",
+    Set: "Nocturnal Adventures",
+    Art: "Koonzy",
+    Link: "https://docs.google.com/document/d/1nu5w8rP9X7TpxVA17V9r1ky0mcjEuuSS_8lP_L-xW0g/edit?tab=t.d0drdwspv6m"
+  },
+  //Frankenstein Self-Fellatio
+  {
+    Image: "Images/Goals/F/Frankenstein Self-Fellatio.webp",
+    Type: "Goal",
+    Name: "Frankenstein Self-Fellatio",
+    Points: "1",
+    Requirements: "A Pony with the #horsefamous keyword is shipped with a Pony with the OC keyword. Alternatively, slip this into a Cards Against Humanity deck and see if anyone notices.",
+    Flavor: "\"Oh, Candymare... You're so... scrumptious...\" - Knackerman's Diary, Entry 10",
+    Set: "Card by Str8aura", 
+    Art: "Str8aura",
+    Link: "https://docs.google.com/document/d/1nu5w8rP9X7TpxVA17V9r1ky0mcjEuuSS_8lP_L-xW0g/edit?tab=t.d8clo7nfm11d"
+  },
+  //Friends in High Places
+  {
+    Image: "Images/Goals/F/Friends in High Places.webp",
+    Type: "Goal",
+    Name: "Friends in High Places",
+    Points: "3",
+    Requirements: "A Pony with the OC keyword is shipped with 2 Ponies with the Princess keyword.",
+    Flavor: "Fluffle Puff blushed as she walked through the hallways with her beautiful, illustrious teacher, Princess Celestia! She was so amazed at all the things she saw! Then Luna came to walk next to her, and she felt her smile get really big. She was making so many friends, and she was a brand-new Alicorn!! - Blood and Darkness, Chapter 2",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1nu5w8rP9X7TpxVA17V9r1ky0mcjEuuSS_8lP_L-xW0g/edit?tab=t.ka8crze2vp5k"
+  },
+  //Friendship is Benefits
+  {
+    Image: "Images/Goals/F/Friendship is Benefits.webp",
+    Type: "Goal",
+    Name: "Friendship is Benefits",
+    Points: "3-4",
+    Requirements: "6 Ponies with the Mane 6 keyword are shipped in a chain. This Goal is worth 4 points if none of those Ponies are a different version of another Pony in the chain.",
+    Flavor: "As they all settled into bed that night, they couldn't help but ruminate on the fact that they had all found each other... and maybe it was worth something more than just s'mores and ghost stories. - The Week-Long Sleepover",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1nu5w8rP9X7TpxVA17V9r1ky0mcjEuuSS_8lP_L-xW0g/edit?tab=t.rl05sp52l914"
+  },
+  //From Foreign Lands
+  {
+    Image: "Images/Goals/F/From Foreign Lands.webp",
+    Type: "Goal",
+    Name: "From Foreign Lands",
+    Points: "2",
+    Requirements: "2 Ponies with different species keywords are shipped together. Ponies with the Object keyword do not count towards this Goal. (Dragon, Griffin, and Zebra are examples of species keywords.)",
+    Flavor: "A quiet chirrup of joy warbled from the changeling's throat as her zebra love nuzzled her cheek. To be accepted for what she was, nay, to be loved all the more for it, was something she hadn't considered possible in even her wildest dreams! - One Night at the Mirage",
+    Set: "No Holds Barred: Card by Makuru",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1nu5w8rP9X7TpxVA17V9r1ky0mcjEuuSS_8lP_L-xW0g/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - G
+  //Genocide
+  {
+    Image: "Images/Goals/G/Genocide.webp",
+    Type: "Goal",
+    Name: "Genocide",
+    Points: "4 4 4 4 4 4 4 4 4",
+    Requirements: "When this Goal is drawn, if one of the current players is Str8aura, the original creator of this card, that player wins the game. If none of the current players is Str8aura, remove this Goal from the game.",
+    Flavor: "\"I lied\" - Str8aura",
+    Set: "Card by Str8aura",
+    Art: "Str8aura",
+    Link: "https://docs.google.com/document/d/1MTgUsYZwISu98xtS7SqBg0y01CA2N3avqPs6PPwg68w/edit?tab=t.cyn8q0jqgklz"
+  },
+  //Get a Room!
+  {
+    Image: "Images/Goals/G/Get a Room!.webp",
+    Type: "Goal",
+    Name: "Get a Room!",
+    Points: "3",
+    Requirements: "You play 5 Ships in a chain in a single turn.",
+    Flavor: "\"Some would call six ponies in a hotel room a ‘germ factory,' but we call it friendship\" - Con Tales",
+    Set: "Equestria LA Hotel Promos",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1MTgUsYZwISu98xtS7SqBg0y01CA2N3avqPs6PPwg68w/edit?tab=t.648s4yx5qk0o"
+  },
+  //Girl's Night
+  {
+    Image: "Images/Goals/G/Girl's Night.webp",
+    Type: "Goal",
+    Name: "Girl's Night",
+    Points: "3",
+    Requirements: "6 [Femme] Ponies and a [Masc] Pony are shipped in a chain.",
+    Flavor: "\"Apple Bottom is our new gay friend. Every girl group needs one of those, and Applejack's brother Big Mac is always too busy to hang out with us.\" - My Little Pony: The Wedding of Soarin and Braeburn",
+    Set: "Tamersverse",
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1MTgUsYZwISu98xtS7SqBg0y01CA2N3avqPs6PPwg68w/edit?tab=t.r8d3r8ew7bc0"
+  },
+  //Go Forth and Multiply
+  {
+    Image: "Images/Goals/G/Go Forth and Multiply.webp",
     Type: "Goal",
     Name: "Go Forth and Multiply",
     Points: "1",
     Requirements: "You play 3 [Masc]/[Femme] Ships in a single turn.",
     Flavor: "I don't know, I just think het couples are boring… - Twilight's Secret Diary Volume XIX",
     Set: "Core Deck",
-    Art: "Pixel Prism "
-  }
-    */
-  
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1MTgUsYZwISu98xtS7SqBg0y01CA2N3avqPs6PPwg68w/edit?tab=t.i1kyg0spis71"
+  },
+  //Gone but Not Forgotten
+  {
+    Image: "Images/Goals/G/Gone but Not Forgotten.webp",
+    Type: "Goal",
+    Name: "Gone but Not Forgotten",
+    Points: "0",
+    Requirements: "You discard 2 shipped Pony cards from the grid at the same time. While this card is one of your achieved Goals, increase your hand size by 1.",
+    Flavor: "\"For what it's worth, he probably had the best last moments he could wish for, being with the pony he loved the most.\" - Final Days",
+    Set: "Commission for Maerken",
+    Art: "TJPones",
+    Link: "https://docs.google.com/document/d/1MTgUsYZwISu98xtS7SqBg0y01CA2N3avqPs6PPwg68w/edit?tab=t.axe4nreiraa2"
+  },
+  //Good Enough
+  {
+    Image: "Images/Goals/G/Good Enough.webp",
+    Type: "Goal",
+    Name: "Good Enough",
+    Points: "2",
+    Requirements: "Twilight Sparkle is shipped with Luna.",
+    Flavor: "Twilight stared at her gorgeous teacher's mare-next-door of a younger sister. Maybe she wasn't Celestia... but she was one step closer. - Arduous Anticipation",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1MTgUsYZwISu98xtS7SqBg0y01CA2N3avqPs6PPwg68w/edit?tab=t.y4z24nt7ki1t"
+  },
+  //Goodnight, Ponyville U, Goodnight
+  {
+    Image: "Images/Goals/G/Goodnight, Ponyville U, Goodnight.webp",
+    Type: "Goal",
+    Name: "Goodnight, Ponyville U, Goodnight",
+    Points: "2",
+    Requirements: "There are 5 Ponies with the PCC or Uni keyword on the grid, or there are 20 Ponies on the grid.",
+    Flavor: "\"Stay tuned for the sound of cardboard being placed on top of more cardboard.\" - Commonplace Book Number 13",
+    Set: "Card by Shipping & Handling",
+    Art: "Bobdude0",
+    Link: "https://docs.google.com/document/d/1MTgUsYZwISu98xtS7SqBg0y01CA2N3avqPs6PPwg68w/edit?tab=t.gro6dscomtkb"
+  },
+  //Grand Theft Waifu
+  {
+    Image: "Images/Goals/G/Grand Theft Waifu.webp",
+    Type: "Goal",
+    Name: "Grand Theft Waifu",
+    Points: "2",
+    Requirements: "You break up 3 or more Ships involving the same Pony card in a single turn.",
+    Flavor: "Fluttershy could see Mac giving chase, but she knew he'd never catch the vehicle she'd just been thrown into. \"R-Rainbow,\" she sobbed, \"why are you doing this?!\" She looked up just in time to catch Rainbow's crazed stare in the rearview mirror. \"Sorry, Shy, but we're an OTP. It's just the way it has to be.\" - One Ship To Rule Them All",
+    Set: "Custom Card for 8",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1MTgUsYZwISu98xtS7SqBg0y01CA2N3avqPs6PPwg68w/edit?tab=t.dmsqkj397kmc"
+  },
+  //#endregion
+  //#region Goal - H
+  //Heh. Peasants.
+  {
+    Image: "Images/Goals/H/Heh. Peasants..webp",
+    Type: "Goal",
+    Name: "Heh. Peasants.",
+    Points: "3",
+    Requirements: "You play 3 [Alicorns] in a single turn.",
+    Flavor: "More Alicorns marched through town, like a glistening, glittering tide. The crowd had seen what their gods had done to Applejack. They did not even breathe. - The Coming of Rudolph the Red",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1DTRnSJFF2erZ_3lS6NwcrYzOxpaSdQ_R4CvAuL67bX4/edit?tab=t.x98krcyqwax4"
+  },
+  //Help! I'm Trapped in a Shipping Card Game!
+  {
+    Image: "Images/Goals/H/Help! I'm Trapped in a Shipping Card Game!.webp",
+    Type: "Goal",
+    Name: "Help! I'm Trapped in a Shipping Card Game!",
+    Points: "0",
+    Requirements: "Cheerilee is shipped with anypony. Anypony at all. While this card is one of your achieved Goals, increase your hand size by 1.",
+    Flavor: "What are you doing? Put the card down and get me out of here! HELP!!! - Unknown",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1DTRnSJFF2erZ_3lS6NwcrYzOxpaSdQ_R4CvAuL67bX4/edit?tab=t.huxzaenrbzg3"
+  },
+  //Her Head Just Did That
+  {
+    Image: "Images/Goals/H/Her Head Just Did That.webp",
+    Type: "Goal",
+    Name: "Her Head Just Did That",
+    Points: "3",
+    Requirements: "Celestia is shipped with 4 Ponies with the Draft Horses keyword.",
+    Flavor: "\"This is where JFK was allegedly, big quote marks, shot, according to some.\" - Punkitt Artists Draw Episodes of My Little Pony They've Never Seen",
+    Set: "youtube.com/@DraftHorses",
+    Art: "Timsplosion",
+    Link: "https://docs.google.com/document/d/1DTRnSJFF2erZ_3lS6NwcrYzOxpaSdQ_R4CvAuL67bX4/edit?tab=t.y54yrqxgfkwp"
+  },
+  //Hold On; I Need to Make a Flow Chart
+  {
+    Image: "Images/Goals/H/Hold On; I Need To Make A Flow Chart.webp",
+    Type: "Goal",
+    Name: "Hold On; I Need to Make a Flow Chart",
+    Points: "3",
+    Requirements: "You swap 6 Pony cards in a single turn.",
+    Flavor: "Pinkie waves excitedly at the camera. \"Here! Okay! Spike is obviously sooOOOoo in love with Rarity, but Rarity is the big bad meanie queen of the new world! And Rarity actually likes Safflower, her hoofmaiden, but Safflower has a thing for Blueblood! And MEANWHILE, Twilight has a thing for the lone mercenary Applejack, but it's not meant to be...\" - OPAP Omake 2",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1DTRnSJFF2erZ_3lS6NwcrYzOxpaSdQ_R4CvAuL67bX4/edit?tab=t.fs49sjzdwp7o"
+  },
+  //Hostile Takeover
+  {
+    Image: "Images/Goals/H/Hostile Takeover.webp",
+    Type: "Goal",
+    Name: "Hostile Takeover",
+    Points: "3",
+    Requirements: "There are 3 [Changelings] on the grid.",
+    Flavor: "\"Come, my minions,\" purred Chrysalis in her lavender-coated form. \"Now that I have possessed the form of the most powerful mare in Ponyville, we are certain to take over without a hitch!\" - The Thatched Roof Hive",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1DTRnSJFF2erZ_3lS6NwcrYzOxpaSdQ_R4CvAuL67bX4/edit?tab=t.53nan5hrjwbc"
+  },
+  //Hot for Teacher
+  {
+    Image: "Images/Goals/H/Hot for Teacher.webp",
+    Type: "Goal",
+    Name: "Hot for Teacher",
+    Points: "2",
+    Requirements: "Twilight Sparkle is shipped with Celestia.",
+    Flavor: "At long last, Twilight felt her heart hammer as she stared through the crack in the doors. There she was. There was Celestia! Twilight was certain she was going to get her just rewards. - Arduous Anticipation",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1DTRnSJFF2erZ_3lS6NwcrYzOxpaSdQ_R4CvAuL67bX4/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - I
+  //I Can't Ask This of You
+  {
+    Image: "Images/Goals/I/I Can't Ask This of You.webp",
+    Type: "Goal",
+    Name: "I Can't Ask This of You",
+    Points: "3",
+    Requirements: "A [Masc] [Alicorn] Applejack is shipped with Rarity. If Applejack is discarded from the shipping grid while this is an active Goal, discard this Goal.",
+    Flavor: "\"I feel like I'm asking for your life when I ask for your help. Then you ask me what I want, and I'm just an animal. I just want to eat you alive.\" - The Princess of Gender Dysphoria",
+    Set: "The Princess of Gender Dysphoria",
+    Art: "Beluvbug",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.xph8kafnbz5d"
+  },
+  //I Guess You'll Do
+  {
+    Image: "Images/Goals/I/I Guess You'll Do.webp",
+    Type: "Goal",
+    Name: "I Guess You'll Do",
+    Points: "2",
+    Requirements: "Twilight Sparkle is shipped with Cheerilee.",
+    Flavor: "Cheerilee reminded her of Celestia, but only slightly, and in a rather homely way. If only she could use the mare to get closer to her desires. - Arduous Anticipation",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.l1ml6uq3phe3"
+  },
+  //I Really Like Her Mane!
+  {
+    Image: "Images/Goals/I/I Really Like Her Mane!.webp",
+    Type: "Goal",
+    Name: "I Really Like Her Mane!",
+    Points: "2",
+    Requirements: "You break up a Ship involving Smarty Pants.",
+    Flavor: "The screaming was loud and grating as they fought, and poor Smarty Pants cringed. Couldn't ponies just play nice?! - Scientific Progress Goes Bzap!",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.b853tvew94wy"
+  },
+  //I Swear I'm Not Gay
+  {
+    Image: "Images/Goals/I/I Swear I'm Not Gay.webp",
+    Type: "Goal",
+    Name: "I Swear I'm Not Gay",
+    Points: "1",
+    Requirements: "A [Masc] Pony is shipped with 3 [Masc] Ponies.", 
+    Flavor: "Truth be told, he had questioned before. Maybe a dirty little voice in his head kept telling him it was time to stop questioning... - New Experiences",
+    Set: "Core Deck", 
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.fpf32pw1t19k"
+  },
+  //Incur LeekFish's Wrath!
+  {
+    Image: "Images/Goals/I/Incur LeekFish's Wrath!.webp",
+    Type: "Goal",
+    Name: "Incur LeekFish's Wrath!",
+    Points: "2",
+    Requirements: "You break up a Ship between Fluttershy and Rainbow Dash.", 
+    Flavor: "\"You did not,\" Swift Sketch said, her voice a dangerous, angry purr, \"REALLY just,\" she continued, taking a step closer, \"BREAK UP MY OTP?!?\" CRASH! The table went flying. - Flipping Hearts",
+    Set: "Happy Birthday Leekfish",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.o4w8r3vhxncd"
+  },
+  //Internship
+  {
+    Image: "Images/Goals/I/Internship.webp",
+    Type: "Goal",
+    Name: "Internship",
+    Points: "2",
+    Requirements: "A Pony with the PCC or Uni keyword is shipped with a Pony with the Villain keyword.",
+    Flavor: "Discord steepled his fingers and tried not to chuckle too loudly. Putting the University and the Community College on the same campus had been his idea, but he hadn't expected it to work out so... delectably for the side of evil. - Love and Budgets",
+    Set: "Ponyville University",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.cu9qz3r8z26x"
+  },
+  //Invasive Species
+  {
+    Image: "Images/Goals/I/Invasive Species.webp",
+    Type: "Goal",
+    Name: "Invasive Species",
+    Points: "3",
+    Requirements: "There are 6 [Earth Pony]/[Earth Pony] Ships on the grid.",
+    Flavor: "The earth ponies were happy to slave away in the soil, creating food for their betters. As they should: no magic and no wings left them unfit for higher pursuits. - An Illustrated Sociological Study of Evolution",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.nz6na4ak7hon"
+  },
+  //Iron Pony Competition
+  {
+    Image: "Images/Goals/I/Iron Pony Competition.webp",
+    Type: "Goal",
+    Name: "Iron Pony Competition",
+    Points: "1",
+    Requirements: "Rainbow Dash is shipped with 4 Ponies.",
+    Flavor: "SLAM! Rainbow Dash threw another opponent's meaty hoof to the table and laughed with delight. \"Take that, Iron Will! I'M the Iron Pony now!\" But Iron Will was too exhausted to respond. What a bout that was! - Rock and Roll All Night",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.9uv7iiwho3ht"
+  },
+  //It Doesn't Hurt at All
+  {
+    Image: "Images/Goals/I/It Doesn't Hurt at All.webp",
+    Type: "Goal",
+    Name: "It Doesn't Hurt at All",
+    Points: "1",
+    Requirements: "You discard a Pony with the Witch keyword from the grid.",
+    Flavor: "\"Shipping's pretty easy once you get the hang of it!\" - I'm Such a Fool",
+    Set: "Pony Magi Octavia Magica",
+    Art: "BefishProductions",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.tivraobl8way"
+  },
+  //It's Magical: Horns Are Touching
+  {
+    Image: "Images/Goals/I/It's Magical_ Horns Are Touching.webp",
+    Type: "Goal",
+    Name: "It's Magical: Horns Are Touching",
+    Points: "1",
+    Requirements: "There are 3 [Unicorn]/[Unicorn] Ships on the grid. [Alicorns] count as [Unicorn] for this Goal.",
+    Flavor: "The magic arced between their horns, crackling with the smell of ozone. Their eyes met in the octarine glow, and something more than magic sparked that day… - Tawdry Terror",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.1oc1o52grjiq"
+  },
+  //It's Not Creepy!
+  {
+    Image: "Images/Goals/I/It's Not Creepy!.webp",
+    Type: "Goal",
+    Name: "It's Not Creepy!",
+    Points: "2",
+    Requirements: "Twilight Sparkle is shipped with Shining Armor.",
+    Flavor: "He kissed her forehead lightly and found the kiss lingering just a little bit too long. \"Love you... Twilie,\" he murmured. - Jitterbug",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.u5yf9hy24bhj"
+  },
+  //It's Not Evil!
+  {
+    Image: "Images/Goals/I/It's Not Evil!.webp",
+    Type: "Goal",
+    Name: "It's Not Evil!",
+    Points: "1",
+    Requirements: "You break up a Ship between Shining Armor and a [Femme] Pony other than Twilight Sparkle.",
+    Flavor: "The awful mare was sobbing, but the heroic Twilight didn't care! Shining no longer had a bride-to-be, and good riddance! - Jitterbug",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.axe4nreiraa2"
+  },
+  //It's Not EXACTLY Cheating...
+  {
+    Image: "Images/Goals/I/It's Not EXACTLY Cheating....webp",
+    Type: "Goal",
+    Name: "It's Not EXACTLY Cheating...",
+    Points: "2",
+    Requirements: "A Pony is shipped with 2 different versions of the same Pony.",
+    Flavor: "\"Wh...why're there two of ya?\" Berry slurred as she squinted at Luna, who stood aghast and hurt in the doorway. Nightmare Moon just threw back her head and laughed. - Night Terrors 2: Dead Scared",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.oewo1pyon9i7"
+  },
+  //It's Showtime!
+  {
+    Image: "Images/Goals/I/It's Showtime!.webp",
+    Type: "Goal",
+    Name: "It's Showtime!",
+    Points: "0",
+    Requirements: "When this Goal is drawn, discard all active Goals and draw an equal number of Goals to replace them.",
+    Flavor: "\"Forgive me, for I only use gimmicks and tricks!\" - Cutest Little Thief",
+    Set: "Magical Mares",
+    Art: "BefishProduction",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.wlacwh8b47tk"
+  },
+  //It's Your Funeral
+  {
+    Image: "Images/Goals/I/It's Your Funeral.webp",
+    Type: "Goal",
+    Name: "It's Your Funeral",
+    Points: "2",
+    Requirements: "2 Ponies with the Villain keyword are shipped together.",
+    Flavor: "\"The purpose of a funeral, my aesthetically overzealous friend, is collective lamentation and remembrance of those who have recently passed, not an occasion to flaunt your fashion sensibilities.\" - MY LITTLE PONY THE MOVIE: Bad Influence",
+    Set: "Tamersverse",
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.4lgtqr2acxju"
+  },
+  //Itadakimasu
+  {
+    Image: "Images/Goals/I/Itadakimasu!.webp",
+    Type: "Goal",
+    Name: "Itadakimasu!",
+    Points: "1",
+    Requirements: "A Pony with the Kirin keyword is shipped with a Pony with the Mane 6 keyword.",
+    Flavor: "\"Here, let me show you how to put this in your mouth, my little pony.\" The words seemed to unnerve Applejack as Lady Snow sidled up behind her, the kirin's hairy legs brushing up against her body. - The Fun with Chopsticks, Chapter 3",
+    Set: "Equestria Expanded: Neighpon",
+    Art: "MingRaine",
+    Link: "https://docs.google.com/document/d/1NNvjBDnM_QQVA1r6tqVtiInDa4Ns8vqKolLR77mmg_s/edit?tab=t.q9fxcu37wk9"
+  },
+  //#endregion
+  //#region Goal - J
+  //Je Suis Un Fruit
+  {
+    Image: "Images/Goals/J/Je Suis Une Fruits.webp",
+    Type: "Goal",
+    Name: "Je Suis Un Fruit",
+    Points: "2",
+    Requirements: "There are 3 Ponies on the grid that have both the Batpony keyword and a Fruit keyword. (Apple, Mango, and Pear are Fruit keywords.)",
+    Flavor: "\"I'm a banana!\" - Fruits of Our Labor",
+    Set: "Nocturnal Adventures",
+    Art: "Koonzy",
+    Link: "https://docs.google.com/document/d/19YV2txkqN7ZecL2Nc-OKq0M3hcDQ8m1X9sU8D6c74iU/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - K
+  //#endregion
+  //#region Goal - L
+  //Landslide
+  {
+    Image: "Images/Goals/L/Landslide.webp",
+    Type: "Goal",
+    Name: "Landslide",
+    Points: "0",
+    Requirements: "You achieve all other active Goals in a single turn. While this card is in your achieved Goals, whenever you activate a New Goal power, you may instead look at the top 2 cards of the Goal deck, choose one of them to become active, and then put the other one on the bottom of the Goal deck.",
+    Flavor: "It is not contrived! It's part of the theme! There's FORESHADOWING. - Responses to Feedback, Volume 87",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1nT4kMCArYfoexpiXlIDWvDRWYI96iifDMMJc-7fM3Fg/edit?tab=t.fe7um0l5m58t"
+  },
+  //Lavender Unicorn Syndrome
+  {
+    Image: "Images/Goals/L/Lavender Unicorn Syndrome.webp",
+    Type: "Goal",
+    Name: "Lavender Unicorn Syndrome",
+    Points: "3",
+    Requirements: "4 Twilight Sparkles are shipped together.",
+    Flavor: "Nothing escaped the plague cascading over the land like an ocean, and when the foul Smooze finally washed out, the victims' words escaped them; They had been robbed of all proper nouns! - Nonspecific",
+    Set: "Card by Str8aura",
+    Art: "Str8aura",
+    Link: "https://docs.google.com/document/d/1nT4kMCArYfoexpiXlIDWvDRWYI96iifDMMJc-7fM3Fg/edit?tab=t.4iswimst1t0a"
+  },
+  //Leave the Box
+  {
+    Image: "Images/Goals/L/Leave the Box.webp",
+    Type: "Goal",
+    Name: "Leave the Box",
+    Points: "3",
+    Requirements: "Pony Joe is shipped with Swift Sketch.",
+    Flavor: "\"You go sit over there; I don't care about you. I just want all these DONUTS! QuQ\" - Flipping Hearts",
+    Set: "Happy Birthday Leekfish",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1nT4kMCArYfoexpiXlIDWvDRWYI96iifDMMJc-7fM3Fg/edit?tab=t.fxvjxvwzzqp1"
+  },
+  //Living the Dream
+  {
+    Image: "Images/Goals/L/Living the Dream.webp",
+    Type: "Goal",
+    Name: "Living the Dream",
+    Points: "1",
+    Requirements: "A Pony with the OC keyword is shipped with a Pony with the Mane 6 keyword.",
+    Flavor: "He gazed at her from across the park. It was destiny. It had to be. - Hiccup and Friends: Pilot Script (Second Act)",
+    Set: "Card by RinMitzuki",
+    Art: "RinMitzuki",
+    Link: "https://docs.google.com/document/d/1nT4kMCArYfoexpiXlIDWvDRWYI96iifDMMJc-7fM3Fg/edit?tab=t.fy1j9i67wmtt"
+  },
+  //#endregion
+  //#region Goal - M
+  //Making Applesauce
+  {
+    Image: "Images/Goals/M/Making Applesauce.webp",
+    Type: "Goal",
+    Name: "Making Applesauce",
+    Points: "3",
+    Requirements: "2 Applejacks are shipped together. This Goal is worth 3 points if a [Masc] Applejack is shipped with a [Femme] Applejack.",
+    Flavor: "Applejack was never one to ponder great mysteries or understand magical hooey. All she needed to know was that stallion called Applejack was strong, honest, and unafraid to get his hooves dirty. What else really mattered? - The 63rd Dimension",
+    Set: "The 63rd Dimension",
+    Art: "kikirdcz",
+    Link: "https://docs.google.com/document/d/1tgvujadt_3jarqpvi55TwURPUoupXfbaz4Q16zGkpb8/edit?tab=t.1j0qdiy2c8pi"
+  },
+  //Material Girl
+  {
+    Image: "Images/Goals/M/Material Girl.webp",
+    Type: "Goal",
+    Name: "Material Girl",
+    Points: "0",
+    Requirements: "Twilight Sparkle is shipped with 3 Ponies with the Object keyword. When you achieve this Goal, you may return all [Changelings] on the grid to your hand.",
+    Flavor: "Twilight slumped with relief and gasped desperately for breath. Slowly, the hammering of her heart subsided, and she turned to her savior, the only friend who had stuck with her, faithful through it all. \"Thank you, Home Run,\" she whispered gratefully. - Reset With a Vengeance",
+    Set: "Gracious Givers Set 2",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1tgvujadt_3jarqpvi55TwURPUoupXfbaz4Q16zGkpb8/edit?tab=t.wom8zfuxo0jg"
+  },
+  //Ménage à Twi Menage a Twi
+  {
+    Image: "Images/Goals/M/Ménage à Twi.webp",
+    Type: "Goal",
+    Name: "Ménage à Twi Menage a Twi",
+    Points: "2-3",
+    Requirements: "Pirate Dash is shipped with 2 Twilight Sparkles. This Goal is worth 3 points if Bookworm is one of those Twilight Sparkles.",
+    Flavor: "Pirate Dash couldn't believe her non-eyepatched eye. Bookworm was talking to what appeared to be a twin. Could it be true? Another Twilight Sparkle? The captain wasn't tipsy on cider. And she was ready to make a double play. - The Pirate and Her Princess, Chapter 11",
+    Set: "Card by T.J. Carson",
+    Art: "T.J. Carson",
+    Link: "https://docs.google.com/document/d/1tgvujadt_3jarqpvi55TwURPUoupXfbaz4Q16zGkpb8/edit?tab=t.nutmhjynd72d"
+  },
+  //Midnight Skrees
+  {
+    Image: "Images/Goals/M/Midnight Skrees.webp",
+    Type: "Goal",
+    Name: "Midnight Skrees",
+    Points: "1",
+    Requirements: "3 Ponies with the Batpony keyword are shipped in a chain.",
+    Flavor: "\"EEEEEEEEEEEEEEEE!\" - Ancient Batpony War Chant",
+    Set: "Nocturnal Adventures",
+    Art: "Koonzy",
+    Link: "https://docs.google.com/document/d/1tgvujadt_3jarqpvi55TwURPUoupXfbaz4Q16zGkpb8/edit?tab=t.gb6v0wpl9udo"
+  },
+  //MLP if It Was Awesome
+  {
+    Image: "Images/Goals/M/MLP if It Was Awesome.webp",
+    Type: "Goal",
+    Name: "MLP if It Was Awesome",
+    Points: "2",
+    Requirements: "You play 3 [Masc]/[Masc] Ships in a single turn.",
+    Flavor: "\"Yaoi couple? Yuri couple? Normal couple? I see no difference. Love is love.\" - Edward Elricpony",
+    Set: "Card by Punkitt",
+    Art: "Punkitt",
+    Link: "https://docs.google.com/document/d/1tgvujadt_3jarqpvi55TwURPUoupXfbaz4Q16zGkpb8/edit?tab=t.bckn1cl3d3q8"
+  },
+  //Monster Fucker
+  {
+    Image: "Images/Goals/M/Monster Fucker.webp",
+    Type: "Goal",
+    Name: "Monster Fucker",
+    Points: "1",
+    Requirements: "A Pony with the Demon, Werewolf, Vampire, or Zombie keyword is shipped with a Pony without any of those keywords.",
+    Flavor: "\"Y'all run. I'll hold her back.\" - MY LITTLE PONY: Twilight Sparkle Becomes A Werewolf",
+    Set: "Tamersverse",
+    Art: "Pixel Prism",
+    Link: "Monster Fucker"
+  },
+  //My First Slash
+  {
+    Image: "Images/Goals/M/My First Slash.webp",
+    Type: "Goal",
+    Name: "My First Slash",
+    Points: "1",
+    Requirements: "Shining Armor is shipped with a [Masc] Pony.",
+    Flavor: "His heart pounded, and his coat felt clammy as he watched the other stallion go by. He had only ever felt this way about one other pony... He never thought he would feel this way again. - Forbidden Love",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1tgvujadt_3jarqpvi55TwURPUoupXfbaz4Q16zGkpb8/edit?tab=t.cj3xuuc3evfu"
+  },
+  //My Last Bow
+  {
+    Image: "Images/Goals/M/My Last Bow.webp",
+    Type: "Goal",
+    Name: "My Last Bow",
+    Points: "1",
+    Requirements: "You win the game. You may begin your next game with this Goal as one of your achieved Goals.",
+    Flavor: "\"But before I go, I have one last thing to say. No more tricks, no illusion, or deception. The truly great and powerful may no longer trot among us, but that doesn't mean they aren't with us in spirit. So remember to believe in yourselves. Believe in each other. And most of all, believe in the love that you all share. It's what she would have wanted.\" As Trixie turned to leave, she spoke once more, quietly, to nopony in particular. \"Isn't that right?\" - Element of Magic: An Epitaph",
+    Set: "Out of Ink",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1tgvujadt_3jarqpvi55TwURPUoupXfbaz4Q16zGkpb8/edit?tab=t.l5k8bjiivmhs"
+  },
+  //My Waifu
+  {
+    Image: "Images/Goals/M/My Waifu.webp",
+    Type: "Goal",
+    Name: "My Waifu",
+    Points: "2",
+    Requirements: "A Pony with the OC keyword is shipped with a Pony with the Mane 6 keyword.",
+    Flavor: "She no longer had wings; it was true. But Kefentse could make her own. She was a prodigy; they'd all said so. And with the help of her gorgeous new technologically savvy friend, Twilight, she knew they would be the best wings the world had EVER seen! - Blood and Darkness, Chapter 4",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1tgvujadt_3jarqpvi55TwURPUoupXfbaz4Q16zGkpb8/edit?tab=t.v3vpz97tsn6r"
+  },
+  //#endregion
+  //#region Goal - N
+  //Needs More Lesbians
+  {
+    Image: "Images/Goals/N/Needs More Lesbians.webp",
+    Type: "Goal",
+    Name: "Needs More Lesbians", 
+    Points: "1",
+    Requirements: "You play 3 [Femme]/[Femme] Ships in a single turn.",
+    Flavor: "I've been looking at the most popular fics, and I realized that the most popular ones have approximately seventy-two percent more lesbian presence than my own. I should remedy this. - Twilight's Secret Diary, Volume XIX",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1xDExkq32JVSedQVDZ-moqmGF5JvDgfEnlR9XLGe5qNY/edit?tab=t.sou3mahah317"
+  },
+  //No Ponies Can Pony Two Ponies to Pony
+  {
+    Image: "Images/Goals/N/No Ponies Can Pony Two Ponies to Pony.webp",
+    Type: "Goal",
+    Name: "No Ponies Can Pony Two Ponies to Pony",
+    Points: "4",
+    Requirements: "A Pony is shipped with 6 Ponies.",
+    Flavor: "Brave Trixie looked swiftly around the bright light room with a plainly surprised look on her soft, azure face: there were so very many ponies in this amazingly fancy, decorated, marble and velvet room! They were all gaily laughing and dancing, singing in melodic canary yellow voices, chattering like hapless cats. She wondered briefly how she would ever compare. - Canterlot Tails",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1xDExkq32JVSedQVDZ-moqmGF5JvDgfEnlR9XLGe5qNY/edit?tab=t.fqfnlagpg5sx"
+  },
+  //Nopony Stays Dead
+  {
+    Image: "Images/Goals/N/Nopony Stays Dead.webp",
+    Type: "Goal",
+    Name: "Nopony Stays Dead",
+    Points: "0",
+    Requirements: "You discard a Pony card from the shipping grid. When you achieve this Goal, you may play the discarded Pony card onto the grid using a Ship card in your hand.",
+    Flavor: "\"Bulk Biceps, I didn't know you that well, but you were big and loud and always flexing for some reason. You kinda looked like a marshmallow with hooves.\" - My Little Pony: Coco Pommel Has Her Heart Stolen",
+    Set: "Tamersverse",
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1xDExkq32JVSedQVDZ-moqmGF5JvDgfEnlR9XLGe5qNY/edit?tab=t.avbst4totxlr"
+  },
+  //#endregion
+  //#region Goal - O
+  //OBS Broke
+  {
+    Image: "Images/Goals/O/OBS Broke.webp",
+    Type: "Goal",
+    Name: "OBS Broke",
+    Points: "2",
+    Requirements: "You break up 4 Ships involving Graphite Sketch in a single turn.",
+    Flavor: "\"I just realized I forgot to do something very important.\" - Timsplosion Horsecomix Live: Everfree Northwest 2024",
+    Set: "youtube.com/@DraftHorses",
+    Art: "TheRealAkiNeko", 
+    Link: "https://docs.google.com/document/d/1W3roARz_nQCm7egLxa_uyQFvS8MT9wuHMMel4n0ST64/edit?tab=t.poak1tzgebb"
+  },
+  //Of Ponies and Peril: The Magnum Opus
+  {
+    Image: "Images/Goals/O/Of Ponies and Peril_ The Magnum Opus.webp",
+    Type: "Goal",
+    Name: "Of Ponies and Peril: The Magnum Opus",
+    Points: "2",
+    Requirements: "3 [Dystopian Future] Ponies are shipped in a chain.",
+    Flavor: "The shrieking, heart-wrenching cries of his beloved undone drew him like a missile across the crumbling ramparts. In the center of the throne room, Rarity curled in an elegant heap, wreathed in a halo of cornflower blue silk. As her head lifted, her gaze, full of terror and remorse, caught Spike's and pleaded with him. \"Please,\" she whispered, as diamonds crashed to the marble floor. \"Please, forgive me.\" - Of Ponies and Peril, Chapter 128",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1W3roARz_nQCm7egLxa_uyQFvS8MT9wuHMMel4n0ST64/edit?tab=t.3s3apblmd8um"
+  },
+  //Old Woman Yuri
+  {
+    Image: "Images/Goals/O/Old Woman Yuri.webp",
+    Type: "Goal",
+    Name: "Old Woman Yuri",
+    Points: "2",
+    Requirements: "2 [Femme] Ponies with the Elder keyword are shipped together.",
+    Flavor: "\"I mean, truly, what can anyone say when faced with divinity, y'know?\" - fizzlefer Artists Draw Random My Little Pony Ships",
+    Set: "youtube.com/@DraftHorses",
+    Art: "Punkitt",
+    Link: "https://docs.google.com/document/d/1W3roARz_nQCm7egLxa_uyQFvS8MT9wuHMMel4n0ST64/edit?tab=t.2xy71euupw3m"
+  },
+  //Omigosh #bughug!
+  {
+    Image: "Images/Goals/O/Omigosh bughug!.webp",
+    Type: "Goal",
+    Name: "Omigosh #bughug!",
+    Points: "2",
+    Requirements: "Starlit Dreams is shipped with Fanfic Author Twilight.",
+    Flavor: "\"Omigosh, that was super good! Is an octgarine some kind of eight-sided orange?\" - anonymous comment on Tawdry Terror",
+    Set: "No Holds Barred: Card by the Shipfic Crew",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1W3roARz_nQCm7egLxa_uyQFvS8MT9wuHMMel4n0ST64/edit?tab=t.xim80ncfwtm2"
+  },
+  //On Today's Episode
+  {
+    Image: "Images/Goals/O/On Today's Episode.webp",
+    Type: "Goal",
+    Name: "On Today's Episode",
+    Points: "3",
+    Requirements: "5 Ponies with the Draft Horses keyword are shipped in a chain.",
+    Flavor: "\"Nothing bad ever happens to the Draft Horses.\" - Punkitt Artists Draw Random My Little Pony Fusions",
+    Set: "youtube.com/@DraftHorses",
+    Art: "Timsplosion",
+    Link: "https://docs.google.com/document/d/1W3roARz_nQCm7egLxa_uyQFvS8MT9wuHMMel4n0ST64/edit?tab=t.x9qrxrft6n5b"
+  },
+  //Once You Go Bat, You Don't Go Back
+  {
+    Image: "Images/Goals/O/Once You Go Bat, You Don't Go Back.webp",
+    Type: "Goal",
+    Name: "Once You Go Bat, You Don't Go Back",
+    Points: "1",
+    Requirements: "Fluttershy is shipped with 2 Ponies with the Batpony keyword.",
+    Flavor: "\"Uh... ummm... skree...?\" - Going Batty",
+    Set: "Nocturnal Adventures",
+    Art: "Koonzy",
+    Link: "https://docs.google.com/document/d/1W3roARz_nQCm7egLxa_uyQFvS8MT9wuHMMel4n0ST64/edit?tab=t.un33chlbm0ui"
+  },
+  //Orphaned Fic
+  {
+    Image: "Images/Goals/O/Orphaned Fic.webp",
+    Type: "Goal",
+    Name: "Orphaned Fic",
+    Points: "2",
+    Requirements: "You discard a Ship card from the shipping grid.",
+    Flavor: "This is IT! I've been flying by the seat of my non-existent pants for 128 chapters now! You just keep asking and asking and asking! SOMEONE ELSE WRITE IT! - Of Ponies and Peril (Author's Notes)",
+    Set: "Card by Str8aura",
+    Art: "Str8aura",
+    Link: "https://docs.google.com/document/d/1W3roARz_nQCm7egLxa_uyQFvS8MT9wuHMMel4n0ST64/edit?tab=t.dlukakolp15z"
+  },
+  //OTP
+  {
+    Image: "Images/Goals/O/OTP.webp",
+    Type: "Goal",
+    Name: "OTP",
+    Points: "1",
+    Requirements: "2 Ponies with the Mane 6 keyword are shipped together.",
+    Flavor: "\"Now, Twilight, normally I don't bother worrying about what ya get up to in private,\" Applejack's muffled voice called out, \"but this is starting to get out of hoof.\" - Bed and Breakfast",
+    Set: "WEB CARD",
+    Art: "Muffinexplosion",
+    Link: "https://docs.google.com/document/d/1W3roARz_nQCm7egLxa_uyQFvS8MT9wuHMMel4n0ST64/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - P
+  //Paradox
+  {
+    Image: "Images/Goals/P/Paradox.webp",
+    Type: "Goal",
+    Name: "Paradox",
+    Points: "2",
+    Requirements: "2 Pinkie Pies are shipped together.",
+    Flavor: "\"Hey! You know what would be really fun?\" asked Pinkie Pie. \"Hopping dimensions so that we can star together in our very own overly sappy romantic fan fiction?!\" squealed the first. \"EXACTLY!!\" - Delving Deeper",
+    Set: "Core Deck", 
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1Y0xA8QYQsqX2X8mgbevCJ8ODKC6ST3xsSjRuHtcgdyA/edit?tab=t.eyravzgp0n24"
+  },
+  //Pardon Our Dust
+  {
+    Image: "Images/Goals/P/Pardon Our Dust.webp",
+    Type: "Goal",
+    Name: "Pardon Our Dust",
+    Points: "0.5",
+    Requirements: "You visit www.childrenofkefentse.com. When you achieve this Goal, draw a new Goal to replace it.",
+    Flavor: "They dream of a place where fans of a silly card game can come together to share ideas and make new cards. Together, they will make that dream a reality. - Gathering of the Guardians",
+    Set: "Children of Kefentse Promo #1",
+    Art: "Captain Mwai",
+    Link: "https://docs.google.com/document/d/1Y0xA8QYQsqX2X8mgbevCJ8ODKC6ST3xsSjRuHtcgdyA/edit?tab=t.7sij9ew6hjay"
+  },
+  //Passion in Pink
+  {
+    Image: "Images/Goals/P/Passion in Pink.webp",
+    Type: "Goal",
+    Name: "Passion in Pink",
+    Points: "2-3",
+    Requirements: "2 Pinkie Pies are shipped together. This Goal is worth 3 points if a [Masc] Pinkie Pie is shipped with a [Femme] Pinkie Pie.",
+    Flavor: "Unlike Rarity and Elusive, who purposefully took it slow, Bubble and Pinkie's love was fast, long, and often included cake and/or explosions. - The 63rd Dimension",
+    Set: "The 63rd Dimension",
+    Art: "Kikirdcz",
+    Link: "https://docs.google.com/document/d/1Y0xA8QYQsqX2X8mgbevCJ8ODKC6ST3xsSjRuHtcgdyA/edit?tab=t.p13yg8q69g4v"
+  },
+  //Picky Picky!
+  {
+    Image: "Images/Goals/P/Picky Picky!.webp",
+    Type: "Goal",
+    Name: "Picky Picky!",
+    Points: "1",
+    Requirements: "You break up 2 Ships involving the same Pony card in a single turn.",
+    Flavor: "\"Oh, what a pig!\" huffed Rarity in the direction of her date, Blueblood. Leaning in close to the heartbroken Daisy, she whispered, \"Let's get back at him, shall we?\" - Picking Daisies",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1Y0xA8QYQsqX2X8mgbevCJ8ODKC6ST3xsSjRuHtcgdyA/edit?tab=t.tuw4oji1entn"
+  },
+  //Playing the Game
+  {
+    Image: "Images/Goals/P/Playing the Game.webp",
+    Type: "Goal",
+    Name: "Playing the Game",
+    Points: "1",
+    Requirements: "A [Masc] Pony is shipped with 4 [Femme] Ponies.",
+    Flavor: "Blueblood watched impassively as his two dates tore each other apart. This was far more fun than the tedium of pretending he was only there for the one. - Picking Daisies",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1Y0xA8QYQsqX2X8mgbevCJ8ODKC6ST3xsSjRuHtcgdyA/edit?tab=t.lnroeg2p04bd"
+  },
+  //Plea to the Manufacturer
+  {
+    Image: "Images/Goals/P/Plea to the Manufacturer.webp",
+    Type: "Goal",
+    Name: "Plea to the Manufacturer",
+    Points: "1",
+    Requirements: "You discard Applejack from the shipping grid.",
+    Flavor: "\"I find that nowadays my fantasies and my Nightmares are the same: bad, bad things happening to me.\" - The Princess of Gender Dysphoria",
+    Set: "The Princess of Gender Dysphoria",
+    Art: "Beluvbug",
+    Link: "https://docs.google.com/document/d/1Y0xA8QYQsqX2X8mgbevCJ8ODKC6ST3xsSjRuHtcgdyA/edit?tab=t.86bpkqv2tt0j"
+  },
+  //Pomf!
+  {
+    Image: "Images/Goals/P/Pomf!.webp",
+    Type: "Goal",
+    Name: "Pomf!",
+    Points: "1",
+    Requirements: "There are 3 [Pegasus]/[Pegasus] Ships on the grid. [Alicorns] count as [Pegasi] for this Goal.",
+    Flavor: "Derpy gasped, hooves flung into the air. \"You have wings? I have wings too! Let's be friends!\" - Tuck and Roll",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1Y0xA8QYQsqX2X8mgbevCJ8ODKC6ST3xsSjRuHtcgdyA/edit?tab=t.1hnxovifxadr"
+  },
+  //Pretty Pretty Princess
+  {
+    Image: "Images/Goals/P/Pretty Pretty Princess.webp",
+    Type: "Goal",
+    Name: "Pretty Pretty Princess",
+    Points: "3",
+    Requirements: "You make Twilight Sparkle an [Alicorn].",
+    Flavor: "This was the way it should be, Twilight thought as she smiled serenely down at her subjects. Yes, now she could make them do anything. Anything at all. - Arduous Anticipation",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1Y0xA8QYQsqX2X8mgbevCJ8ODKC6ST3xsSjRuHtcgdyA/edit?tab=t.e6od9unvke6z"
+  },
+  //Princess Pile
+  {
+    Image: "Images/Goals/P/Princess Pile.webp",
+    Type: "Goal",
+    Name: "Princess Pile",
+    Points: "2",
+    Requirements: "3 Ponies with the Princess keyword are shipped in a chain. Twilight Sparkle doesn't count for this Goal. She gets to watch.",
+    Flavor: "\"Is it time?\" Cadance inquired as she trotted into the royal chambers. \"It absolutely is,\" Celestia replied, nodding imperiously. Luna squealed and leaped into the pillow pit. \"CUDDLE PILE!!!!!\" - The Royal Plot",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1Y0xA8QYQsqX2X8mgbevCJ8ODKC6ST3xsSjRuHtcgdyA/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - Q
+  //Queen Platinum's Court
+  {
+    Image: "Images/Goals/Q/Queen Platinum's Court.png",
+    Type: "Goal",
+    Name: "Queen Platinum's Court",
+    Points: "2",
+    Requirements: "You play 3 [Unicorns] in a single turn.",
+    Flavor: "The unicorns all shrieked and brayed, for summertime had been delayed. \"Go forth,\" the Queen demanded harsh, \"and end this all-demeaning farce!\" - Hearth's Warming: A Detailed Account",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1tCQLR3houZh6FlVcPxq7hGQ37tn5wDFgd5K1TfKzq_g/edit?tab=t.lk94fm1eycbk"
+  },
+  //Quite.
+  {
+    Image: "Images/Goals/Q/Quite..png",
+    Type: "Goal",
+    Name: "Quite.",
+    Points: "2",
+    Requirements: "You play 3 [Masc]/[Masc] Ships in a single turn.",
+    Flavor: "Braeburn looked around the Stallion's Lodge, at the monocles and mustaches. Sure, there was tea, doilies, and an inexplicable portrait of a dog, but it was all very MANLY. - Lodging a Complaint",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1tCQLR3houZh6FlVcPxq7hGQ37tn5wDFgd5K1TfKzq_g/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - R
+  //Rainbow Dash Fan Club
+  {
+    Image: "Images/Goals/R/Rainbow Dash Fan Club.webp",
+    Type: "Goal",
+    Name: "Rainbow Dash Fan Club",
+    Points: "2",
+    Requirements: "2 Rainbow Dashs are shipped together.",
+    Flavor: "\"I bet I could beat you at wrestling!\" shouted Rainbow Dash. The other Rainbow Dash pounced, wings flared. \"You're on!!\" - Rock and Roll All Night",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1G2EiDNd8xqmJhEdiFQ7N6VMTkhR3YgNSJHgFRhBh1qY/edit?tab=t.dp1f1ivuzxrk"
+  },
+  //Rainbow of Harmony
+  {
+    Image: "Images/Goals/R/Rainbow of Harmony.webp",
+    Type: "Goal",
+    Name: "Rainbow of Harmony",
+    Points: "2",
+    Requirements: "3 Ponies with Mane 6 and/or Mirror 5 keyword are shipped in a chain.",
+    Flavor: "The Elements were the most powerful magic known to ponykind. But no one talked about the strange attraction that always formed between the bearers... some things were better kept quiet... - War and Peace in Ponyville, Chapter 89",
+    Set: "Panel of Ponies",
+    Art: "Amy Mebberson",
+    Link: "https://docs.google.com/document/d/1G2EiDNd8xqmJhEdiFQ7N6VMTkhR3YgNSJHgFRhBh1qY/edit?tab=t.1l70yqf1n0dt"
+  },
+  //Rebranding Campaign
+  {
+    Image: "Images/Goals/R/Rebranding Campaign.webp",
+    Type: "Goal",
+    Name: "Rebranding Campaign",
+    Points: "2",
+    Requirements: "You replace 3 Pony cards in a single turn.",
+    Flavor: "How to tell HTML from HTML5: Try it out in Internet Explorer Did it work? No? It's HTML5 - Programming in HTML for Blank Flanks",
+    Set: "Browser Expansion",
+    Art: "10art1",
+    Link: "https://docs.google.com/document/d/1G2EiDNd8xqmJhEdiFQ7N6VMTkhR3YgNSJHgFRhBh1qY/edit?tab=t.6si4vybnl8ja"
+  },
+  //Recolor
+  {
+    Image: "Images/Goals/R/Recolor.webp",
+    Type: "Goal",
+    Name: "Recolor",
+    Points: "2",
+    Requirements: "You give a Pony the OC keyword.",
+    Flavor: "So, she's the daughter of Spike and Zecora, so of course she's black with zebra stripes, but since she's part dragon, there are purple stripes, obviously. And she's been betrayed, and Celestia took her horn away. Oh yeah, she was made an Alicorn for being so studious and smart! And she's naturally really wise too. I forgot to mention all that. Anyway, she's my OC, and I can't wait to write a story about her! - Twilight's Secret Diary, Volume IV",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1G2EiDNd8xqmJhEdiFQ7N6VMTkhR3YgNSJHgFRhBh1qY/edit?tab=t.vxbelycms9h"
+  },
+  //Recruitment
+  {
+    Image: "Images/Goals/R/Recruitment.webp",
+    Type: "Goal",
+    Name: "Recruitment",
+    Points: "1",
+    Requirements: "Fluttershy is shipped with 4 Ponies.",
+    Flavor: "Fluttershy didn't think of herself as greedy; in fact, she felt like she had an awful lot of love to give! - Wings of Love",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1G2EiDNd8xqmJhEdiFQ7N6VMTkhR3YgNSJHgFRhBh1qY/edit?tab=t.47xolmz5re1"
+  },
+  //Red Herring
+  {
+    Image: "Images/Goals/R/Red Herring.webp",
+    Type: "Goal",
+    Name: "Red Herring",
+    Points: "2",
+    Requirements: "You break up a Ship between Twilight Sparkle and a Pony with the Object keyword.",
+    Flavor: "Twilight always enjoyed the theory of dumpster diving. The remnants of past relationships always ended up in some dumpster, usually a physical one. She just wished the practice wasn't so disgusting. Fortunately, this particular dive proved to be rather fruitful. That terrible-sounding band had thrown away their matching necklaces. Their relationship may be over, but some of its magic might still remain in these. - Twilight's Research Notes, Volume 62",
+    Set: "Foreshadow Prep",
+    Art: "Ashley Nichols",
+    Link: "https://docs.google.com/document/d/1G2EiDNd8xqmJhEdiFQ7N6VMTkhR3YgNSJHgFRhBh1qY/edit?tab=t.qjwri4bx6k0k"
+  },
+  //Revenge of the Nerds
+  {
+    Image: "Images/Goals/R/Revenge of the Nerds.webp",
+    Type: "Goal",
+    Name: "Revenge of the Nerds",
+    Points: "1",
+    Requirements: "A Pony with the PCC and/or Uni keyword is shipped with a Pony with the Mane 6 keyword.",
+    Flavor: "Rarity concluded that the only rational explanation for essentially everything that had happened in the past two months was that she'd gone stark raving mad. - Razzle Dazzle Ricochet",
+    Set: "Ponyville University",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1G2EiDNd8xqmJhEdiFQ7N6VMTkhR3YgNSJHgFRhBh1qY/edit?tab=t.mgqgf0ufdt9a"
+  },
+  //Rock On!
+  {
+    Image: "Images/Goals/R/Rock On!.webp",
+    Type: "Goal",
+    Name: "Rock On!",
+    Points: "2",
+    Requirements: "2 Ponies with the Singer keyword are shipped together.",
+    Flavor: "Sing it loud, sing it strong, sing a pony song Shout it out to the break of dawn Crank it up, cause the mares are rockin' on Sing it all night long - Louder - BGM Pony Degeneracy",
+    Set: "Card by Glitchen",
+    Art: "Rodrigues404",
+    Link: "https://docs.google.com/document/d/1G2EiDNd8xqmJhEdiFQ7N6VMTkhR3YgNSJHgFRhBh1qY/edit?tab=t.sycdpu1h0bn9"
+  },
+  //Rodeo
+  {
+    Image: "Images/Goals/R/Rodeo.webp",
+    Type: "Goal",
+    Name: "Rodeo",
+    Points: "2",
+    Requirements: "2 Applejacks are shipped together.",
+    Flavor: "\"Ain't so bad,\" Applejack blushed and admitted. \"At least ah know what ah like.\" - Delving Deeper",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1G2EiDNd8xqmJhEdiFQ7N6VMTkhR3YgNSJHgFRhBh1qY/edit?tab=t.jszr4q6zdp3q"
+  },
+  //Roguish Charm
+  {
+    Image: "Images/Goals/R/Roguish Charm.webp",
+    Type: "Goal",
+    Name: "Roguish Charm", 
+    Points: "3-4",
+    Requirements: "Discord is shipped with a Pony with the Princess keyword. This Goal is worth 4 points if a [Femme] Discord is shipped with a [Masc] Pony with the Princess keyword.",
+    Flavor: "\"Really?\" Discord asked, \"You hooked up with Lu- I mean, Artemis?\" Eris looked confused. \"Why is that so hard to believe?\" Discord quickly replied, \"Well, it's just that you're me... and I went for the older one...\" ,- The 63rd Dimension",
+    Set: "The 63rd Dimension",
+    Art: "Jaquelindreamz",
+    Link: "https://docs.google.com/document/d/1G2EiDNd8xqmJhEdiFQ7N6VMTkhR3YgNSJHgFRhBh1qY/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - S
+  //Sadfic
+  {
+    Image: "Images/Goals/S/Sadfic.webp",
+    Type: "Goal",
+    Name: "Sadfic",
+    Points: "1",
+    Requirements: "You break up a Ship involving Twilight Sparkle.",
+    Flavor: "Trixie stood in the rain, lips trembling as she tried and failed to fight back tears. \"Twilight...\" she whimpered softly. \"Trixie can't lose you...\" But the mare was already gone... her body limp and broken. - Tearing Us Apart",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.lc4n7j71xdnq"
+  },
+  //Scavenger Hunt
+  {
+    Image: "Images/Goals/S/Scavenger Hunt.webp",
+    Type: "Goal",
+    Name: "Scavenger Hunt",
+    Points: "2",
+    Requirements: "5 Ponies that each have a different species symbol are shipped in a chain. (The species symbols are [Earth Pony], [Pegasus], [Unicorn], [Alicorn], [Changeling], and a lack of species symbol.)",
+    Flavor: "Legend tells of a secret chamber beneath the Castle of the Two Sisters, a strange and twisted realm where one can see into another's eyes and walk in another's horseshoes. They hadn't been looking for it... but they found it... for good or for ill. - War and Peace in Ponyville, Chapter 48",
+    Set: "Panel of Ponies",
+    Art: "Jenn Blake",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.ujnofzpt0bkj"
+  },
+  //Schoolwide Festivities
+  {
+    Image: "Images/Goals/S/Schoolwide Festivities.webp",
+    Type: "Goal",
+    Name: "Schoolwide Festivities",
+    Points: "3",
+    Requirements: "6 Ponies with the PCC or the Uni keyword are shipped in a chain.",
+    Flavor: "Sometimes we find what we need, right when we were sure we'd never find it. Sometimes the answers are beyond mortal ken, and we awaken, sweaty, lost, and hot under blankets that have forgotten how to breathe. But sometimes, you just need to reconnect with old friends. Goodnight, Ponyville U, goodnight. - Commonplace Book Number 13",
+    Set: "Ponyville University", 
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.fv9c311q5x0u"
+  },
+  //Self-Insertion
+  {
+    Image: "Images/Goals/S/Self-Insertion.webp",
+    Type: "Goal",
+    Name: "Self-Insertion",
+    Points: "2",
+    Requirements: "2 Twilight Sparkles other than the Start card are shipped together.",
+    Flavor: "The rift shimmered like a glittering ocean, but Twilight's other self shone like a gorgeous, awe-inspiring star, causing Twilight Prime's breath to catch and her heart to stop. - Narcissism? Ha!",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.8a7fsrq0v4na"
+  },
+  //Selfcest
+  {
+    Image: "Images/Goals/S/Selfcest.webp",
+    Type: "Goal",
+    Name: "Selfcest",
+    Points: "2",
+    Requirements: "A Pony is shipped with another version of themself.",
+    Flavor: "\"You think I don't know what love is?\" - My Little Pony: HUGE Fight Breaks Out At Chuck E Cheese",
+    Set: "Tamersverse",
+    Art: "Tamers12345",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.7b58ywgbjs5"
+  },
+  //She's Going Home With the Cellist
+  {
+    Image: "Images/Goals/S/She's Going Home With the Cellist.webp",
+    Type: "Goal",
+    Name: "She's Going Home With the Cellist",
+    Points: "3",
+    Requirements: "Vinyl Scratch is shipped with Octavia.",
+    Flavor: "Many hearts were broken that night at Club Crusader!. Every mare had left in a haze of jealousy and anger as their dates left them for a chance to get the attention of that beautiful white mare on stage. They had no idea that her heart was already stolen by the lone grey mare at the back of the room. - The Mare at the Discotheque",
+    Set: "Card by Darelith",
+    Art: "Darelith",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.2603m4q3ryrq"
+  },
+  //Shining Armor Approves of This Experiment!
+  {
+    Image: "Images/Goals/S/Shining Armor Approves of This Experiment!.webp",
+    Type: "Goal",
+    Name: "Shining Armor Approves of This Experiment!",
+    Points: "1",
+    Requirements: "Cadance is shipped with a [Femme] Pony.",
+    Flavor: "Shining Armor smiled at Cadance tenderly. \"I promise I won't get mad. You should explore what you need to explore.\" Inside, he was buzzing with excitement! - Secret Pictures",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.7jom4vwqwbn6"
+  },
+  //Shipwrecker
+  {
+    Image: "Images/Goals/S/Shipwrecker.webp",
+    Type: "Goal",
+    Name: "Shipwrecker",
+    Points: "2",
+    Requirements: "You break up 12 Ships in a single turn.",
+    Flavor: "I'm just going to burn it all. I can't stand to read even a word of anything I've written. It's all just utter crap! How could I have ever thought I could be a writer? - Twilight's Secret Diary, Volume XXXV",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.tvr5sui4jdpz"
+  },
+  //Sidelined
+  {
+    Image: "Images/Goals/S/Sidelined.webp",
+    Type: "Goal",
+    Name: "Sidelined",
+    Points: "1",
+    Requirements: "You discard a Pony card with the Uni keyword from the shipping grid.",
+    Flavor: "As the final goal was scored, the crowd began chanting. \"Dabs Seed! Dabs Seed! Dabs Seed!\" With a glorious motion, Babs Seed struck a victorious pose. The crowd went insane, the sounds of hooves crashing against the bleachers and cheers flooding the air. - Buckball Dreams",
+    Set: "BuckBallers",
+    Art: "Darelith Darelith",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.m7494pi6f9lc"
+  },
+  //So Long, and Thanks For All the Ships
+  {
+    Image: "Images/Goals/S/So Long, And Thanks For All the Ships.webp",
+    Type: "Goal",
+    Name: "So Long, and Thanks For All the Ships",
+    Points: "0",
+    Requirements: "When this Goal is drawn, remove the Start Card from the game and replace it with this card. This card cannot be moved or removed from the grid. This power cannot be copied.",
+    Flavor: "\"I have to go now, my planet needs me.\"¹ -------------------------------------------- ¹Twilight died on the way back to her home planet. - Element of Magic: An Epitaph",
+    Set: "Out of Ink",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.8wg9x0mp91d"
+  },
+  //Spa Day
+  {
+    Image: "Images/Goals/S/Spa Day.webp",
+    Type: "Goal",
+    Name: "Spa Day",
+    Points: "2",
+    Requirements: "A Pony with the Mane 6 keyword is shipped with Aloe and Lotus.",
+    Flavor: "\"Applejack!!\" Granny Smith stared, agape, at Applejack sprawled in the spa chair. She sat upright like a lightning bolt, gasping over her clean and shiny hooves. \"Granny!\" she cried. \"It ain't what you think!\" But her Granny just glared and turned on her hoof. \"No farmin' granddaughter o' mine gets hooficures!!\" - Strawberry Passion",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.1o9fzbx25en"
+  },
+  //Stand-In
+  {
+    Image: "Images/Goals/S/Stand-In.webp",
+    Type: "Goal",
+    Name: "Stand-In",
+    Points: "1",
+    Requirements: "The Mystery Mare and Cherilee are shipped together.",
+    Flavor: "They found her. I tried to keep her out of it... But can they even tell the difference? Another desperate attempt at escape awaits me. But I don't know if I can save Cherry. But could I forgive myself for dooming her to such a horrific fate as being stuck in this nightmare of a card game? - Crumpled Note Found in the Mystery Mare's Locker Room",
+    Set: "Panel of Ponies",
+    Art: "Jay Fosgitt",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.f5uf7in7jubw"
+  },
+  //Start an Ask Blog
+  {
+    Image: "Images/Goals/S/Start an Ask Blog.webp",
+    Type: "Goal",
+    Name: "Start an Ask Blog",
+    Points: "2",
+    Requirements: "2 Ponies with the OC keyword are shipped with a Pony without that keyword.",
+    Flavor: "xXIgnosKingOfVolcanosXx said: Hi i love ur art XD would you lik to go out my oc is king od volcanos",
+    Set: "Card by EmkayMLP",
+    Art: "EmkayMLP",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.ykgvas4vvx5j"
+  },
+  //Steam Sale
+  {
+    Image: "Images/Goals/S/Steam Sale.webp",
+    Type: "Goal",
+    Name: "Steam Sale",
+    Points: "3",
+    Requirements: "Luna or Button Mash is shipped with Silver Spoon, Diamond Tiara, Flim, or Flam.",
+    Flavor: "\"No shame, brother. You walk side by side with the rest of us. Lord GabeN doesn't judge us by numbers at the end of our graphics card, nor the cleanliness of our cable management. He doesn't judge us by the price tags of our shrines. He simply looks upon us and smiles, happy to see our allegiance to the superior gaming platform.\" - Mustard Rays, \"On Personal Computers\"",
+    Set: "Browser Expansion",
+    Art: "10art1",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.sngakmcd24o9"
+  },
+  //Template
+  {
+    Image: "Images/Goals/S/Stop the Bats.webp",
+    Type: "Goal",
+    Name: "Stop the Bats",
+    Points: "2",
+    Requirements: "You break up 10 Ships involving Ponies with the Batpony keyword in a single turn.",
+    Flavor: "\"And thus my nocturnal kingdom falls.\" - No Going Bat",
+    Set: "Nocturnal Adventures",
+    Art: "Koonzy",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.rufxozu8798x"
+  },
+  //Swinging
+  {
+    Image: "Images/Goals/S/Swinging.webp",
+    Type: "Goal",
+    Name: "Swinging",
+    Points: "3",
+    Requirements: "A Pony is shipped with Mr. Cake and Mrs. Cake.",
+    Flavor: "Mrs. Cake collapsed on their hotel room bed with a puff of breath, exhausted from the week-long bake-off. They'd made new memories, new recipes...and new friends. - Sprinkles On Top",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1_sJ5PRWXBOu_YHXFKUgFXa54B6FFsTSgeUbHb70RIdw/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - T
+  //That's an Academy Record
+  {
+    Image: "Images/Goals/T/That's an Academy Record.webp",
+    Type: "Goal",
+    Name: "That's an Academy Record",
+    Points: "2-3",
+    Requirements: "2 Ponies with the Wonderbolt keyword are shipped together. This Goal is worth 3 points if it is achieved in the first round of the game.",
+    Flavor: "\"Better luck next time, kids,\" Spitfire said to Rainbow Dash and Lightning Dust. \"There's going to be a next time? Awesome!\" shouted Rainbow Dash. Lightning Dust just lay there, unsure of how she got here or what had just happened. - Fast & Furious",
+    Set: "Wonderbolt Nights",
+    Art: "Arcadian Phoenix",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.vqtx2bxiqy10"
+  },
+  //That's My Waifu!
+  {
+    Image: "Images/Goals/T/That's My Waifu!.webp",
+    Type: "Goal",
+    Name: "That's My Waifu!",
+    Points: "2",
+    Requirements: "You break up 12 Ships in a single turn, starting with a Ship involving Twilight Sparkle.",
+    Flavor: "\"Your ship is trash.\" - Anonymous",
+    Set: "TSSSmutficF",
+    Art: "Bakki",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.cv0pi1glj9le"
+  },
+  //The Double Rainboom
+  {
+    Image: "Images/Goals/T/The Double Rainboom.webp",
+    Type: "Goal",
+    Name: "The Double Rainboom",
+    Points: "2-3",
+    Requirements: "2 Rainbow Dashs are shipped together. This Goal is worth 3 points if a [Masc] Rainbow Dash is shipped with a [Femme] Rainbow Dash.",
+    Flavor: "Dash and Blitz flew in perfect harmony. Both in the air... and in the bedroom. - The 63rd Dimension",
+    Set: "The 63rd Dimension",
+    Art: "CyberPanda2000",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.on4j20g04lut"
+  },
+  //The Fun Cave
+  {
+    Image: "Images/Goals/T/The Fun Cave.webp",
+    Type: "Goal",
+    Name: "The Fun Cave",
+    Points: "3",
+    Requirements: "Fluffle Puff is shipped with Chrysalis.",
+    Flavor: "\"You took my pillow.\" \"Thpppt.\" \"You took everyone's pillow.\" \"Thpppt.\" \"You're a menace to society.\" \"... <3\" - What Beats Within a Cold Heart",
+    Set: "Fluffle Puff Pack",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.qkl3s55cbmwb"
+  },
+  //The Morning After
+  {
+    Image: "Images/Goals/T/The Morning After.webp",
+    Type: "Goal",
+    Name: "The Morning After",
+    Points: "2",
+    Requirements: "LittlePip is shipped with Blackjack.",
+    Flavor: "Her head was pounding, her mouth was dry, and the lights were entirely too bright. More importantly, where the heck were her clothes? Then the mare in bed next to her groaned and rolled over, and she knew she was in deep trouble. - Fallout: Equestria, Double Crossover",
+    Set: "Fallout: Equestria Fanfic",
+    Art: "Boiler3",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.vthiuu2aa7lr"
+  },
+  //The Quiet Game
+  {
+    Image: "Images/Goals/T/The Quiet Game.webp",
+    Type: "Goal",
+    Name: "The Quiet Game",
+    Points: "2",
+    Requirements: "2 Fluttershys are shipped together.",
+    Flavor: "\"Um...\" whimpered Fluttershy. \"That's not... I don't...\" The other version of herself, wreathed in flowers, strokes her cheek. \"Don't worry... It's only natural...\" - Delving Deeper",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.kn4ijst9s4rj"
+  },
+  //The Top Bat
+  {
+    Image: "Images/Goals/T/The Top Bat.webp",
+    Type: "Goal",
+    Name: "The Top Bat",
+    Points: "2",
+    Requirements: "There are 3 Ponies with the Top Bat keyword on the grid.",
+    Flavor: "\"Top Bat wears the Top Hat.\" - Top of the Morning",
+    Set: "Nocturnal Adventures",
+    Art: "Koonzy",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.vjnvw2gtz4mm"
+  },
+  //The Wheel Has Spoken
+  {
+    Image: "Images/Goals/T/The Wheel Has Spoken.webp",
+    Type: "Goal",
+    Name: "The Wheel Has Spoken",
+    Points: "2",
+    Requirements: "You play 3 Ponies with the Draft Horses keyword in a single turn.",
+    Flavor: "\"I saw that name on the wheel, and as it was getting closer, I was like, ‘No, NO, you can't do this to me! Do you know how much I sacrificed?'\" - Ronin20181 Artists Draw Random Self-Insert Shipping",
+    Set: "youtube.com/@DraftHorses",
+    Art: "Timsplosion",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.2u0i1hb56az5"
+  },
+  //There's No Thrill Like Iron Will
+  {
+    Image: "Images/Goals/T/There's No Thrill Like Iron Will.webp",
+    Type: "Goal",
+    Name: "There's No Thrill Like Iron Will",
+    Points: "2",
+    Requirements: "Iron Will is shipped with a Pony with the Villain keyword.",
+    Flavor: "As Iron Will looked in the mirror that morning, he couldn't help but utter a wistful sigh. He had everything: a handsome face, a winning personality, and this killer bod. But one thing he did not have... was love. - Quixotics Exotics",
+    Set: "Extra Credit",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.magbff67eezh"
+  },
+  //This Ship is DELICIOUS!
+  {
+    Image: "Images/Goals/T/This Ship is DELICIOUS!.webp",
+    Type: "Goal",
+    Name: "This Ship is DELICIOUS!",
+    Points: "4",
+    Requirements: "Pinkie Pie is shipped with Twilight Sparkle, Applejack, and Luna.",
+    Flavor: "\"All the choices are so good! How am I supposed to choose?\" Pinkie asked. The three other mares shared a smile. \"Choose?\" Luna repeated. \"We never expected you to choose,\" Twilight continued. \"The Pinkie I know would just have all three at once,\" Applejack finished. - The Heart of a Baker",
+    Set: "No Holds Barred: Card by Alexander Krizak",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.v7ouvcf44r9k"
+  },
+  //Time Travelers Among Us 
+  {
+    Image: "Images/Goals/T/Time Travelers Among Us.webp",
+    Type: "Goal",
+    Name: "Time Travelers Among Us",
+    Points: "3",
+    Requirements: "There are 5 [Dystopian Future] Ponies on the grid.",
+    Flavor: "\"Quick, I need to find a cyber computational machine!\" Twilight gasped to Pinkie, but Pinkie just shrugged. \"They don't exist yet, Twilight. We'll have to find something else.\" - Currents Through Time",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.3i2qan632ejd"
+  },
+  //Toxic Yuri
+  {
+    Image: "Images/Goals/T/Toxic Yuri.webp",
+    Type: "Goal",
+    Name: "Toxic Yuri",
+    Points: "1",
+    Requirements: "A [Femme] Pony with the Villain keyword is shipped with a [Femme] Pony with the Villain and/or Princess keyword.",
+    Flavor: "\"We can't both be yanderes, god!\" - TheRealAkiNeko Artists Draw Random Ships From Twilight Sparkle's Secret Shipfic Folder",
+    Set: "youtube.com/@DraftHorses",
+    Art: "TheRealAkiNeko",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.bu5u4d7s3hgz"
+  },
+  //Transdimensional Research
+  {
+    Image: "Images/Goals/T/Transdimensional Research.webp",
+    Type: "Goal",
+    Name: "Transdimensional Research",
+    Points: "2-3",
+    Requirements: "2 Twilight Sparkles, other than the Start card, are shipped together. This Goal is worth 3 points if a [Masc] Twilight Sparkle is shipped with a [Femme] Twilight Sparkle.",
+    Flavor: "\"Who are you?\" they both said, until Twilight signaled he should start. \"My name is Dusk Shine. I take it that you are me from another dimension?\" Twilight nodded in response. \"I think I have a book about this!\" - The 63rd Dimension",
+    Set: "The 63rd Dimension",
+    Art: "Kikirdcz",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.1hhp3n3fb4yl"
+  },
+  //Tsunami
+  {
+    Image: "Images/Goals/T/Tsunami.webp",
+    Type: "Goal",
+    Name: "Tsunami",
+    Points: "2",
+    Requirements: "Aria Blaze, Ember, Limestone Pie, Rainbow Dash, Sugarcoat, or Trixie Lulamoon is shipped with Aria Blaze, Ember, Limestone Pie, Rainbow Dash, Sugarcoat, or Trixie Lulamoon.",
+    Flavor: "Wave after wave of insults lashed against the shore. Citizens ran for cover, but they soon realized they could never escape how stupid they really were. - The Dummy After Tomorrow",
+    Set: "Card by Shipping & Handling",
+    Art: "BefishProductions",
+    Link: "https://docs.google.com/document/d/1GwOqAbrZeGjyzknjHoxCWMwGFZ30BTEOhxEp1PFAtOM/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - U
+  //Usurping Authority
+  {
+    Image: "Images/Goals/U/Usurping Authority.webp",
+    Type: "Goal",
+    Name: "Usurping Authority",
+    Points: "1",
+    Requirements: "A Pony with the Villain keyword is shipped with a Pony with the Princess keyword.",
+    Flavor: "Sweetie Belle's breath caught in her throat as she lifted the golden crown in her hooves. Months of careful conniving had finally led to this. \"Sleep tight, Princess,\" she whispered with a grin. \"And don't worry; I'll take care of everything.\" - White Collar Ch 9: Elements of Treachery",
+    Set: "Cutie Mark Criminals",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1yQu_YRScT7dOzXtCWGdzhaDO9Vavk-AxLxZYORc2geA/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - V
+  //Vampire Bats
+  {
+    Image: "Images/Goals/V/Vampire Bats.webp",
+    Type: "Goal",
+    Name: "Vampire Bats",
+    Points: "3",
+    Requirements: "You give 3 Ponies the Batpony keyword in a single turn.",
+    Flavor: "\"I do not go ‘bleh bleh bleh.'\" - Potel Transylvania",
+    Set: "Nocturnal Adventures",
+    Art: "Koonzy",
+    Link: "https://docs.google.com/document/d/1Bj-iNYfr69Rk5vy0nDyA4aPQFIY2sB605MNaIKUNjtk/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - W
+  //Wasteland Soul
+  {
+    Image: "Images/Goals/W/Wasteland Soul.webp",
+    Type: "Goal",
+    Name: "Wasteland Soul",
+    Points: "2",
+    Requirements: "There are 3 Ponies with the Wastelander keyword on the grid.",
+    Flavor: "\"Look, there are a few things you're going to need if you want to survive out here. A weapon, or at least more ammo for the one you have, armored barding, a bit of guidance, and most importantly, you need to make some friends.\" - Ch. 3, Fallout: Equestria",
+    Set: "Card by DJ Jack",
+    Art: "Nightflyer22",
+    Link: "https://docs.google.com/document/d/1-1BBlaTw-obgXyg0O4WtpWvng_Q-oiSm6XSLVqOMsHc/edit?tab=t.u0b2p5rjy5bf"
+  },
+  //Well... Maybe
+  {
+    Image: "Images/Goals/W/Well... Maybe.webp",
+    Type: "Goal",
+    Name: "Well... Maybe",
+    Points: "2",
+    Requirements: "Twilight Sparkle is shipped with Zecora.",
+    Flavor: "Twilight knew she couldn't get to Celestia just yet, but the zebra was an okay substitute. But only with a few adjustments. - Arduous Anticipation",
+    Set: "Core Deck",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1-1BBlaTw-obgXyg0O4WtpWvng_Q-oiSm6XSLVqOMsHc/edit?tab=t.2nrywad6vhbp"
+  },
+  //Wherefore Art Thou, Poneo?
+  {
+    Image: "Images/Goals/W/Wherefore Art Thou, Poneo_.webp",
+    Type: "Goal",
+    Name: "Wherefore Art Thou, Poneo?",
+    Points: "2",
+    Requirements: "A Pony with the Uni keyword is shipped with a Pony with the PCC keyword.",
+    Flavor: "Skyla slumped in the dark, empty street, abandoned by everyone. A single tear dampened her cheek, just as a bright light flicked on above her and Pumpkin threw open the balcony windows above her. \"There you are! I've been looking for you everywhere! You'll never GUESS what's happened!\" - Friction Fricassee",
+    Set: "Ponyville University",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1-1BBlaTw-obgXyg0O4WtpWvng_Q-oiSm6XSLVqOMsHc/edit?tab=t.p33qov70aktr"
+  },
+  //Womn
+  {
+    Image: "Images/Goals/W/Womn.webp",
+    Type: "Goal",
+    Name: "Womn",
+    Points: "3",
+    Requirements: "Zeedee Scribblez is shipped with 4 [Femme] Ponies.",
+    Flavor: "\"Oh yeah, you love women? Name every woman ever.\" - Ravenpuff Artists Draw Random Ships from Twilight Sparkle's Secret Shipfic Folder",
+    Set: "youtube.com/@DraftHorses",
+    Art: "AnxietyMonstrr",
+    Link: "https://docs.google.com/document/d/1-1BBlaTw-obgXyg0O4WtpWvng_Q-oiSm6XSLVqOMsHc/edit?tab=t.1wybsm5bp49q"
+  },
+  //Wizard's Duel
+  {
+    Image: "Images/Goals/W/Wizard's Duel.webp",
+    Type: "Goal",
+    Name: "Wizard's Duel",
+    Points: "2",
+    Requirements: "Twilight Sparkle is shipped with Trixie Lulamoon.",
+    Flavor: "Magical blasts weren't the only sparks that were flying that day. - A Battle of Wits",
+    Set: "Gone But Not Forgotten",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1-1BBlaTw-obgXyg0O4WtpWvng_Q-oiSm6XSLVqOMsHc/edit?tab=t.adaebr5lilr7"
+  },
+  //World Wide Wall
+  {
+    Image: "Images/Goals/W/World Wide Wall.webp",
+    Type: "Goal",
+    Name: "World Wide Wall",
+    Points: "2",
+    Requirements: "There are 10 Pony cards in a single row or column of the grid.",
+    Flavor: "\"You can only let someone throw so many stones at you before you put them together and build a great wall to keep them from doing it again!\" - Friedrich Neightzsche, \"Beyond Hoof and Evil\"",
+    Set: "Browser Expansion",
+    Art: "10art1",
+    Link: "https://docs.google.com/document/d/1-1BBlaTw-obgXyg0O4WtpWvng_Q-oiSm6XSLVqOMsHc/edit?tab=t.a9cuewhzg236"
+  },
+  //Wow! Glimmer
+  {
+    Image: "Images/Goals/W/Wow! Glimmer.webp",
+    Type: "Goal",
+    Name: "Wow! Glimmer",
+    Points: "1",
+    Requirements: "You play Starlight Glimmer onto the grid.",
+    Flavor: "Time seemed to stop as Maud looked at Starlight standing on the grassy hill. Nopony cared what she had done or what she might do. Right now, she just was. And what she was was something special. There was only one word to describe her: \"Wow!\" - Shock and Awe",
+    Set: "Card by Shipping & Handling",
+    Art: "BefishProductions",
+    Link: "https://docs.google.com/document/d/1-1BBlaTw-obgXyg0O4WtpWvng_Q-oiSm6XSLVqOMsHc/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - X
+  //#endregion
+  //#region Goal - Y
+  //You Meet in a Tavern
+  {
+    Image: "Images/Goals/Y/You Meet in a Tavern.webp",
+    Type: "Goal",
+    Name: "You Meet in a Tavern",
+    Points: "1",
+    Requirements: "2 Ponies with the RPG keyword are shipped together.",
+    Flavor: "The lights are dim, flickering with lamplight. You settle into your seat at the bar, nursing your cider, when all of a sudden you notice another pony eyeing you from across the way. She looks battle-worn, tough, but perhaps a little sensitive as well. Your eyes meet. Her head tilts up, and she beckons you over, a lilt in her eye. What do you do? - The Bloody Spires of X'natka'rak",
+    Set: "Dungeon Delvers",
+    Art: "Pixel Prism",
+    Link: "https://docs.google.com/document/d/1ih7W0nWUX3jOAYwCsOy--JhCCvw_A36DIunBBZlrvHw/edit?tab=t.axe4nreiraa2"
+  },
+  //#endregion
+  //#region Goal - Z
+  //#endregion
+  //#endregion
 ];
