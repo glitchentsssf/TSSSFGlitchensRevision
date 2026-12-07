@@ -8,3 +8,6 @@ The first release of the database. Should be up and functional.
 
 1.0.1 Release (12/7/26)
 Added Icon to website, fixed menu spacing on mobile
+
+1.0.2 Release (12/7/26)
+Added link to rulebook
