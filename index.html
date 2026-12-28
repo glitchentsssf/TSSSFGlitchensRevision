@@ -17,9 +17,14 @@
     <!--Menu Links for Desktop-->
     <div id = "header-buttons-desktop">
         <h3>Glitchen's Secret Shipfic Folder</h3>
+        <!--Syntax-->
         <h3 id = "open-syntax-desktop" class = "hover-button">Search Syntax</h3>
+        <!--Rulebook-->
         <h3 class = "hover-button"><a href = "https://docs.google.com/document/d/1976A8cHFJ5RL-abj-a2CcowZlyy5PGkEyN8plrPHoRo/edit?tab=t.0#heading=h.ayv847qmyr9i" target="_blank">Rulebook</a></h3>
+        <!--Spreadsheet-->
         <h3 class = "hover-button"><a href = "https://docs.google.com/spreadsheets/d/1emv2CTp-SKvPsE3bJ9HwocJ03fDuno6Kn3h61RzdPcM/edit?gid=594994280#gid=594994280" target="_blank">Spreadsheet</a></h3>
+        <!--Index-->
+        <h3 class = "hover-button"><a href = "https://docs.google.com/document/d/1XcIOfPeNu0jYISy8MzmWwNVUrgqJtd1fauMQxKIffRE/edit?tab=t.t8ln85ga0p0p" target="_blank">Index</a></h3>
     </div>
     <!--Menu Links for Mobile-->
     <div id = "mobile-menu">
@@ -32,10 +37,15 @@
             </div>
             <h3>Menu</h3>
         </div>
-        <div id = "mobile-menu-buttons" class = "hidden">
+        <div id = "menu-links" class = "hidden">
+            <!--Search Syntax-->
             <h3 id = "open-syntax-mobile">Search Syntax</h3>
+            <!--Rulebook-->
             <h3 class = "hover-button"><a href = "https://docs.google.com/document/d/1976A8cHFJ5RL-abj-a2CcowZlyy5PGkEyN8plrPHoRo/edit?tab=t.0#heading=h.ayv847qmyr9i" target="_blank">Rulebook</a></h3>
+            <!--Spreadsheet-->
             <h3><a href = "https://docs.google.com/spreadsheets/d/1emv2CTp-SKvPsE3bJ9HwocJ03fDuno6Kn3h61RzdPcM/edit?gid=594994280#gid=594994280" target="_blank">Spreadsheet</a></h3>
+            <!--Index-->
+            <h3 class = "hover-button"><a href = "https://docs.google.com/document/d/1XcIOfPeNu0jYISy8MzmWwNVUrgqJtd1fauMQxKIffRE/edit?tab=t.t8ln85ga0p0p" target="_blank">Index</a></h3>
         </div>
     </div>
 </head>
@@ -44,25 +54,32 @@
 <body>
     
     <main>
+        <!--Dialog Box Shwoing Search Syntax-->
         <dialog id="dialog-box">
             <div id = "syntax-sheet">
-            <img src = "Images/Search Syntax Name.png" id = "syntax-image">
+            <img src = "Images/Search Syntax Diagram.png" id = "syntax-image">
             <h2>Tips:</h2>
-            <p>Make sure to not put a space between the colon and your search term.<br>Yes - Keywords:OC<br>No -- Keywords: OC</p>
-            <p><span class = "bold">Some Examples: </span><br>Twilight - Shows cards with "Twilight" in their name.<br> Type:Pony - Shows only Pony cards.<br> Keyword:OC - Shows cards with the OC keyword.<br>Power:draw - Shows cards with the word "draw" in their power.</p>
-            <p><span class = "bold">Goal Search Terms:</span><br>Points: / pt: - Searches for Goals of that point value. 1, 2, 2-3, 3, 3-4, 4,<br>Requirements: / rq: - Searches the requirements of a Goal. The equivalent of searching the power of a Ship or Pony.</p>
-            <p><span class = "bold">Advanced Search Terms:</span><br>MultiplePonies / mp: - Yes / True shows Pony cards that count as multiple Ponies. No / False shows cards that are not multiple Ponies.<br>Character: / ch: - Shows Pony or Start cards labelled as that character. ch:Twilight Sparkle would bring up Start and Pony cards with "Twilight Sparkle" in their name, and cards with the Twilight Sparkle keyword.<br>&& - searches for cards matching two criteria. k:Mane 6 && t:Start would search cards that have the Mane 6 keyword and whose type is Start.<br>|| - searches for cards matching either of two criteria. k:Mane 6 || t:Start would search cards that have the Mane 6 keyword or whose type is Start.<br>- Excludes cards that match the follwing criteria. -k:OC wold only show cards that do not have the OC keyword.</p>
+            <!--General Tips-->
+            <p><span class = "bold italics underline">General Tip:</span><br>Make sure to not put a space between the colon and your search term.<br>(Good Search) Keywords:OC<br>(Bad Search) Keywords: OC</p>
+            <p><span class = "bold italics underline">Some Examples: </span><br><span class = "bold">Twilight</span> Shows cards with "Twilight" in their name.<br> <span class = "bold">Type:Pony</span> Shows only Pony cards.<br> <span class = "bold">Keyword:OC</span> Shows cards with the OC keyword.<br><span class = "bold">Power:draw</span> Shows cards with the word "draw" in their power.</p>
+            <!--Goal Search Terms-->
+            <p><span class = "bold italics underline">Goal Search Terms:</span><br><span class = "bold">Points: / pt: </span> Searches for Goals of that point value. 1, 2, 2-3, 3, 3-4, 4,<br><span class = "bold">Requirements: / rq:</span> Searches the requirements of a Goal. The equivalent of searching the power of a Ship or Pony.</p>
+            <!--Advanced Search Terms-->
+            <p><span class = "bold italics underline">Advanced Search Terms:</span><br><span class = "bold">MultiplePonies / mp:</span> Yes / True shows Pony cards that count as multiple Ponies. No / False shows cards that are not multiple Ponies.<br><span class = "bold">Character: / ch:</span> Shows Pony or Start cards labelled as that character. ch:Twilight Sparkle would bring up Start and Pony cards with "Twilight Sparkle" in their name, and cards with the Twilight Sparkle keyword.<br><span class = "bold">&&</span> searches for cards matching two criteria. k:Mane 6 && t:Start would search cards that have the Mane 6 keyword and whose type is Start.<br><span class = "bold">||</span> searches for cards matching either of two criteria. k:Mane 6 || t:Start would search cards that have the Mane 6 keyword or whose type is Start.<br><span class = "bold">--</span> Excludes cards that match the follwing criteria. -k:OC wold only show cards that do not have the OC keyword.<br>numk - Shows cards with the specified number of keywords. nukk:2 would show cards with two keywords<br><span class = "bold">is:background-pony</span> Shows Pony and Start cards that do not have the Mane 6 or OC keyword.<br><span class = "bold">is:official</span> Shows cards officially made and published by Horrible People Games</p>
             <button id = "close">Close</button>
         </div>
         </dialog>
+        <!--Header-->
         <div id = "header-info">
             <h1>Card Reference (<span id = card-count></span>) Cards</h1>
             <p>Click on a card to go to its database entry</p>
         </div>
+        <!--Was used during development as a progress checker-->
         <!--<h2>Progress: <span id = card-percent-numerator></span> / <span id = card-percent-denominator></span> (<span id = percent-done></span>% Done)</h2>-->
         <form method="dialog">
             <input type="text" id="name" placeholder="Seach name, type, gender, species, keywords, power, etc">
         </form>
+        <!--Container Showing the Cards-->
         <div id="cards-container"></div>
     </main>
     

@@ -6,52 +6,57 @@ let cardCount = document.getElementById("card-count");
 let shownCards = cardsList.length;
 cardCount.textContent = shownCards;
 
-
+//Get the dialog box, open button for desktop, open button for mobile, and the close button inside the dialog box
 const dialog = document.getElementById("dialog-box");
+const openButtonMobile = document.getElementById("open-syntax-mobile");
 const openButtonDesktop = document.getElementById("open-syntax-desktop");
 const closeButton = document.getElementById("close");
 
-
-// Open button opens a modal dialog
-openButtonDesktop.addEventListener("click", () => {
+//Add listener to the open button on mobile
+openButtonMobile.addEventListener("click", () => {
   dialog.showModal();
+  //Make it so the user can't scroll the main page while in the dialog box
   document.body.classList.add("no-scroll");
   dialog.scrollTop = 0;
 });
 
+//Add listener to the open button on desktop
+openButtonDesktop.addEventListener("click", () => {
+  dialog.showModal();
+  document.body.classList.add("no-scroll");
+  //Make it so the user can't scroll the main page while in the dialog box
+  dialog.scrollTop = 0;
+});
+
+//Add listener to the dialog box close button
 dialog.addEventListener("close", () => {
     document.body.classList.remove("no-scroll");
 });
 
+// Add lister to the dialog box that removes the inability to scroll the main page once the dialog box is closed
+closeButton.addEventListener("click", () => {
+  dialog.close();
+});
+
+//Add listener to the dialog box so if the user clicks outside of it it closes
 dialog.addEventListener("click", (event) => {
     if (event.target === dialog) {
         dialog.close();
     }
 });
 
-// Close button closes the dialog box
-closeButton.addEventListener("click", () => {
-  dialog.close();
-});
 
-const openButtonMobile = document.getElementById("open-syntax-mobile");
-openButtonMobile.addEventListener("click", () => {
-  dialog.showModal();
-  document.body.classList.add("no-scroll");
-  dialog.scrollTop = 0;
-});
-
+//Get the mobile menu, button to open the mobile menu, and the links in the mobile menu
 const mobileMenu = document.getElementById("mobile-menu");
 const mobileMenuButton = document.getElementById("menu-button");
-const mobileMenuButtons = document.getElementById("mobile-menu-buttons");
+const mobileMenuButtons = document.getElementById("menu-links");
+
+//Add listener to the open menu button on mobile so that when it's clicked the mobile menu links are shown
 mobileMenuButton.addEventListener("click", () => {
   mobileMenu.classList.toggle("mobile-menu-open");
   mobileMenuButtons.classList.toggle("hidden");
   
 });
-
-
-
 
 
 /*
@@ -139,9 +144,11 @@ nameInput.addEventListener("keypress", function(event){
                 orSearchTerms[j] = orSearchTerms[j].toLowerCase()
                 let newSearchTerm = orSearchTerms[j];
                 let notOperator = false;
-                let checkNot = newSearchTerm.substring(1, -1);
-                if(checkNot == "-"){
-                  newSearchTerm = orSearchTerms[j].substring(1,orSearchTerms[j].length);
+                let checkNot = newSearchTerm.substring(2, -1);
+                console.log(checkNot);
+                if(checkNot == "--"){
+                  newSearchTerm = orSearchTerms[j].substring(2,orSearchTerms[j].length);
+                  console.log(newSearchTerm);
                   notOperator = true;
                 }
                 //Type

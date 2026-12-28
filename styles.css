@@ -25,6 +25,17 @@ main {
   font-weight: bold;
 }
 
+/* Italics tag for Span tags */
+.italics{
+  font-style: italic;
+}
+
+/* Underline tag for Span tags */
+.underline{
+  text-decoration: underline;
+}
+
+
 /* Default Image setting */
 img {
   max-width: 100%;
@@ -137,6 +148,7 @@ input{
       padding:0.5% 2%;
       font-size:110%;
       color: #fff;
+      outline:none;
       background-color:#4A2500;
       text-decoration: none;
       border: none;
