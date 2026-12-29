@@ -3,6 +3,20 @@ My own personal heavily edited and revised version of TSSSF and a card search en
 
 Rulebook (Slightly Revised Version of the TSSSF Rulebook) https://docs.google.com/document/d/1976A8cHFJ5RL-abj-a2CcowZlyy5PGkEyN8plrPHoRo/edit?tab=t.0
 
+2.0.2 Release (12/29/26)
+
+    Edited Cards
+        Pony:
+            Swift Sketch (Corrected the pluralization of Rainbow Dash and Fluttershy)
+        
+        Goal:
+            A Formal Affair (Corrected the pluralization of Rarity)
+            Awkward Love (Corrected the pluralization of Fluttershy)
+            Fabulosity (Corrected the pluralization of Rarity)
+            Rainbow Dash Fan Club (Corrected the pluralization of Rainbow Dash)
+            The Double Rainboom (Corrected the pluralization of Rainbow Dash)
+            The Quiet Game (Corrected the pluralization of Fluttershy)
+
 2.0.1 Release (12/29/26)
 
     Overhauled the search system.
@@ -28,7 +42,6 @@ Rulebook (Slightly Revised Version of the TSSSF Rulebook) https://docs.google.co
         Goal:
             Looking Glass (Simplified text to be more clear)
             Scavenger Hunt (Simplified text to not mention Species symbols)
-
 
 1.1.1 Release (12/27/26)
 
@@ -210,8 +223,6 @@ Rulebook (Slightly Revised Version of the TSSSF Rulebook) https://docs.google.co
             We Saw You From Across the Bar...
             Will It Fit?
 
-
-
     Edited Cards
 
         Start:
@@ -271,7 +282,6 @@ Rulebook (Slightly Revised Version of the TSSSF Rulebook) https://docs.google.co
             Orphaned Fic
             Roguish Charm
             So Long, and Thanks For All the Ships
-
 
 1.0.2 Release (12/7/26)
 Added link to rulebook
