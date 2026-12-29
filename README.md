@@ -3,7 +3,34 @@ My own personal heavily edited and revised version of TSSSF and a card search en
 
 Rulebook (Slightly Revised Version of the TSSSF Rulebook) https://docs.google.com/document/d/1976A8cHFJ5RL-abj-a2CcowZlyy5PGkEyN8plrPHoRo/edit?tab=t.0
 
-1.1.1 Release (12/7/26)
+2.0.1 Release (12/29/26)
+
+    Overhauled the search system.
+        and operator is implicit
+        or operator is now the word or
+        quotation marks can be used to search fo full strings
+        Added new syntax diagram and instruction
+    
+    Edited Cards
+        Pony:
+            Cheerilee, Exhausted Schoolteacher (Made image slightly larger)
+            Comic Artist Spike (Species changed to Non-Pony)
+            Everypony Loves Spike (Species changed to Non-Pony)
+            Fashion Icon Steven Magnet (Species changed to Non-Pony)
+            Jim the Dog (Species changed to Non-Pony)
+            Meet-Cute Spike (Species changed to Non-Pony)
+            Nightmare Spike (Species changed to Non-Pony)
+            Road Warrior Spike (Species changed to Non-Pony)
+            Spike the Kingmaker (Species changed to Non-Pony)
+            Spike, Maintainance Team (Species changed to Non-Pony)
+            Wile E. Coyote (Species changed to Non-Pony)
+
+        Goal:
+            Looking Glass (Simplified text to be more clear)
+            Scavenger Hunt (Simplified text to not mention Species symbols)
+
+
+1.1.1 Release (12/27/26)
 
     Added Cards
 

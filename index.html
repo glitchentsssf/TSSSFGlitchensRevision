@@ -57,15 +57,42 @@
         <!--Dialog Box Shwoing Search Syntax-->
         <dialog id="dialog-box">
             <div id = "syntax-sheet">
-            <img src = "Images/Search Syntax Diagram.png" id = "syntax-image">
+            <img src = "Images/Search Syntax Diagram.webp" id = "syntax-image" alt = "Diagram showing the different search terms and where you can see those criterion on the physical cards">
             <h2>Tips:</h2>
             <!--General Tips-->
-            <p><span class = "bold italics underline">General Tip:</span><br>Make sure to not put a space between the colon and your search term.<br>(Good Search) Keywords:OC<br>(Bad Search) Keywords: OC</p>
-            <p><span class = "bold italics underline">Some Examples: </span><br><span class = "bold">Twilight</span> Shows cards with "Twilight" in their name.<br> <span class = "bold">Type:Pony</span> Shows only Pony cards.<br> <span class = "bold">Keyword:OC</span> Shows cards with the OC keyword.<br><span class = "bold">Power:draw</span> Shows cards with the word "draw" in their power.</p>
+            <p><span class = "bold italics underline">
+                General Tips:</span><br>
+                Capitalization does not matter for search terms<br>
+                Make sure to not put a space between the colon and your search term.<br>
+                <span class = "bold">Keywords:OC</span> (Good Search)<br>
+                <span class = "bold">Keywords: OC</span> (Bad Search)<br>
+                <br>
+                Quotation marks can be used to search for whole strings<br>
+                <span class = "bold">k:Mane 6</span> searches for cards with the Mane keyword and with 6 in their name.<br>
+                <span class = "bold">k:"Mane 6"</span> searches for cards with the Mane 6 keyword.
+            </p>
+            <p><span class = "bold italics underline">
+                Some Examples: </span><br>
+                <span class = "bold">Twilight Sparkle</span>
+                Shows cards with "Twilight Sparkle" in their name.<br> 
+                <span class = "bold">Type:Pony</span> Shows only Pony cards.<br> 
+                <span class = "bold">Keyword:OC</span> Shows cards with the OC keyword.<br>
+                <span class = "bold">Power:draw</span> Shows cards with the word "draw" in their power.</p>
             <!--Goal Search Terms-->
-            <p><span class = "bold italics underline">Goal Search Terms:</span><br><span class = "bold">Points: / pt: </span> Searches for Goals of that point value. 1, 2, 2-3, 3, 3-4, 4,<br><span class = "bold">Requirements: / rq:</span> Searches the requirements of a Goal. The equivalent of searching the power of a Ship or Pony.</p>
+            <p><span class = "bold italics underline">Goal Search Terms:</span><br>
+                <span class = "bold">Points: / pt: </span> Searches for Goals of that point value. 1, 2, 2-3, 3, 3-4, 4,<br>
+                <span class = "bold">Requirements: / rq:</span> Searches the requirements of a Goal. The equivalent of searching the power of a Ship or Pony.
+            </p>
             <!--Advanced Search Terms-->
-            <p><span class = "bold italics underline">Advanced Search Terms:</span><br><span class = "bold">MultiplePonies / mp:</span> Yes / True shows Pony cards that count as multiple Ponies. No / False shows cards that are not multiple Ponies.<br><span class = "bold">Character: / ch:</span> Shows Pony or Start cards labelled as that character. ch:Twilight Sparkle would bring up Start and Pony cards with "Twilight Sparkle" in their name, and cards with the Twilight Sparkle keyword.<br><span class = "bold">&&</span> searches for cards matching two criteria. k:Mane 6 && t:Start would search cards that have the Mane 6 keyword and whose type is Start.<br><span class = "bold">||</span> searches for cards matching either of two criteria. k:Mane 6 || t:Start would search cards that have the Mane 6 keyword or whose type is Start.<br><span class = "bold">--</span> Excludes cards that match the follwing criteria. -k:OC wold only show cards that do not have the OC keyword.<br>numk - Shows cards with the specified number of keywords. nukk:2 would show cards with two keywords<br><span class = "bold">is:background-pony</span> Shows Pony and Start cards that do not have the Mane 6 or OC keyword.<br><span class = "bold">is:official</span> Shows cards officially made and published by Horrible People Games</p>
+            <p><span class = "bold italics underline">Advanced Search Terms:</span><br>
+                <span class = "bold">MultiplePonies / mp:</span> Yes / True shows Pony cards that count as multiple Ponies. No / False shows cards that are not multiple Ponies.<br>
+                <span class = "bold">Character: / ch:</span> Shows Pony or Start cards labelled as that character. ch:"Twilight Sparkle" would bring up Start and Pony cards with Twilight Sparkle in their name, and cards with the Twilight Sparkle keyword.<br>
+                <span class = "bold">AND Operator</span> typing in two search terms brings up cards that fit both of those criteria. <span class = "bold">k:"Mane 6" t:Start</span> would search cards that have the Mane 6 keyword and whose type is Start.<br>
+                <span class = "bold">OR Operator</span> You can search for cards that meet either of two cirteria by putting the word or between the search terms. <span class = "bold">k:"Mane 6" or t:Start</span> would search cards that have the Mane 6 keyword or whose type is Start. You can disable the or operator by putting it in quotation marks. k:"Mane 6" "or" t:Start would bring up cards with the Mane 6 keyword, whose name inludes "or" and whose type is Start.<br>
+                <span class = "bold">NOT Operator</span> You can exclude cards of the selected criteria by putting a hyphen in front of the term. <span class = "bold">-k:OC</span> wold only show cards that do not have the OC keyword.<br>
+                numk - Shows cards with the specified number of keywords. nukk:2 would show cards with two keywords<br>
+                <span class = "bold">is:background-pony</span> Shows Pony and Start cards that do not have the Mane 6 or OC keyword.<br>
+                <span class = "bold">is:official</span> Shows cards officially made and published by Horrible People Games</p>
             <button id = "close">Close</button>
         </div>
         </dialog>
