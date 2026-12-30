@@ -3,6 +3,17 @@ My own personal heavily edited and revised version of TSSSF and a card search en
 
 Rulebook (Slightly Revised Version of the TSSSF Rulebook) https://docs.google.com/document/d/1976A8cHFJ5RL-abj-a2CcowZlyy5PGkEyN8plrPHoRo/edit?tab=t.0
 
+2.0.3 Release (12/29/26)
+
+    Edited Cards
+        Pony:
+            Gilda (Changed Villain keyword to Jerk)
+            Major General Dash: Hug Inspector (Removed the Villain keyword and Dystopian Future symbol)
+            Queen Bee Sunset Shimmer (Changed Villain keyword to Jerk)
+            Sonata Dusk (Removed Villain keyword)
+            The Grand and Mighty Tristan (Removed Villain keyword)
+            The Great and Powerful Trixie (Removed Villain keyword)
+
 2.0.2 Release (12/29/26)
 
     Edited Cards
