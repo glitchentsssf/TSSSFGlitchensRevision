@@ -3,6 +3,18 @@ My own personal heavily edited and revised version of TSSSF and a card search en
 
 Rulebook (Slightly Revised Version of the TSSSF Rulebook) https://docs.google.com/document/d/1976A8cHFJ5RL-abj-a2CcowZlyy5PGkEyN8plrPHoRo/edit?tab=t.0
 
+
+2.0.4 Release (12/31/26)
+
+    Edited Cards
+        Pony:
+            Alcoholicorn (Changed name from Alcoholicorn Berry Punch, added Berry Punch keyword, removed Elder keyword, changed falvor text)
+            Jim the Dog (Corrected Art information)
+            Littlepip, Wasteland Survivor (Corrected Set information)
+            Morning Glory (Reworded effect, Corrected Set information)
+            P-21 (Corrected Set information)
+
+
 2.0.3 Release (12/29/26)
 
     Edited Cards

@@ -551,19 +551,19 @@ export const cardsList = [
     Art: "Pixel Prism",
     Link: "https://docs.google.com/document/d/1qvRWtGuBPBBRmH-rW9zpW0VHJLUqBFfTRg0PlqhXbcY/edit?tab=t.cr4dwy6ymdwb"
   },
-  //Alcoholicorn Berry Punch
+  //Alcoholicorn
   {
-    Image: "Images/Ponies/A/Alcoholicorn Berry Punch.webp",
+    Image: "Images/Ponies/A/Alcoholicorn.webp",
     Type: "Pony",
     MultiplePonies: "No / False",
-    Name: "Alcoholicorn Berry Punch",
+    Name: "Alcoholicorn",
     Gender: "Femme",
     Species: "Alicorn",
     Timeline: "(None)",
-    Keywords: "Elder, Princess",
+    Keywords: "Berry Punch, Princess",
     Character: "Berry Punch",
-    Power: "Join the Party (Draw): You may draw 1 card from the Ship or Pony deck.",
-    Flavor: "As the magic surrounded her and flowed through her, she learned that wine wasn't the only thing that was intoxicating. - Immortality is a Pinot Noir Away",
+    Power: "Join the Party (Special): You may draw 1 card from the Ship or Pony deck, swap 2 Pony cards on the grid, and discard 1 active Goal and draw 1 new one to replace it.",
+    Flavor: "As the magic surrounded her and flowed through her, she learned that wine wasn't the only thing that was intoxicating. - Immortality in a Glass",
     Set: "Brony Brewer Con Exclusive",
     Art: "BerryPAWNCH",
     Link: "https://docs.google.com/document/d/1qvRWtGuBPBBRmH-rW9zpW0VHJLUqBFfTRg0PlqhXbcY/edit?tab=t.pbl4332nll91"
@@ -4935,7 +4935,7 @@ export const cardsList = [
     Power: "Loyal Service (Draw): You may draw 1 card from the Ship or Pony deck.",
     Flavor: "He served his queen with undying devotion. They had never had one like her before... and will never have one again. She was more beautiful than the greatest diamond, more precious than an entire horde of gems. And yet...he knew in the depths of his aching soul that Queen Trixianna would never be his. - A Dog's Life, A Dog's Love",
     Set: "Panel of Ponies",
-    Art: "Pony-Berserker",
+    Art: "Agnes Garbowska",
     Link: "https://docs.google.com/document/d/1n5ZQsGhBEwThwx8C1KlCmLRxUDDewAE5JtLJNVNMOkc/edit?tab=t.e33qier9hrgw"
   },
   //Jobless Derpy
@@ -5383,7 +5383,7 @@ export const cardsList = [
     Character: "Littlepip",
     Power: "Wasteland Heroine (Special): Draw 1 new Temporary Goal. (Temporary Goals do not prevent regular Goals from being drawn at start of turn and are not replaced after being achieved.) At the end of this turn, if that Goal is still active, discard it.",
     Flavor: "\"Gooooood evening, wastelanders! It's DJ Pon-3 bringin' you the truth, no matter how bad it hurts...\" - Fallout: Equestria, Behind the Radio",
-    Set: "Card by Hobbes_maxwell",
+    Set: "Fallout: Equestria",
     Art: "Boiler3",
     Link: "https://docs.google.com/document/d/1mvDBcvrTatB9LZM-DdGNng4WPLf6OKJu00ofoeWuO8Y/edit?tab=t.v5v0hp7th51n"
   },
@@ -6250,9 +6250,9 @@ export const cardsList = [
     Timeline: "Dystopian Future",
     Keywords: "OC, Wastelander",
     Character: "Morning Glory",
-    Power: "Smart Scavenging (Special): Look at the top 2 cards of the Ship and/or Pony decks. Put 1 of those cards into your hand and discard the other.",
+    Power: "Smart Scavenging (Special): Look at the top 2 cards of the Ship or Pony deck. Put 1 of those cards into your hand and discard the other.",
     Flavor: "It wasn't so much that she was \"mad\" at Blackjack as it was that the reckless unicorn needed to be taught a lesson. Punished. Disciplined. Glory shifted in her seat, aware of how tight her clothes suddenly felt... - Fallout: Equestria, Expanded Horizons",
-    Set: "WEB CARD",
+    Set: "Fo:E Project Horizons",
     Art: "Boiler3",
     Link: "https://docs.google.com/document/d/1SzovYmGzxaTdnEzmB5Tz40tDtf9RAxZ8h3YcYwMRdkI/edit?tab=t.fzli9wy9v9m2"
   },
@@ -6837,7 +6837,7 @@ export const cardsList = [
     Character: "P-21",
     Power: "Playing the Angles (Swap): You may swap 2 Pony cards on the shipping grid.",
     Flavor: "P-21 excused himself and trotted away from the party, glancing back just long enough to get a look at Calamity. His glorious mane, his tight-muscled flanks, his... marefriend. Ugh, could this day get any worse? - Fallout: Equestria, Double Crossover",
-    Set: "WEB CARD",
+    Set: "Fo:E Project Horizons",
     Art: "Boiler3",
     Link: "https://docs.google.com/document/d/1_7RN4fJ6D_J7bJBZWSjEqxK5OX1bX8O44U0-jA0kA2Q/edit?tab=t.8f763ubpxxbz"
   },
